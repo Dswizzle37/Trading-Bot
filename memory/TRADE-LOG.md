@@ -5936,3 +5936,87 @@ https://console.perplexity.ai/project/billing","type":"insufficient_quota","code
 10. ⚠⚠ **RULE 14 ENFORCED AGAINST THIS RUN'S OWN BEST FINDING: the worsening Ivory Coast cocoa story would cut at the HSY thesis opened hours earlier, and it was REFUSED as thesis-relevant because every item came back undated. Logged as the #1 watch item for 11/30 instead of acted on.**
 11. ⚠ **PERPLEXITY HTTP 401 RE-CONFIRMED (17th) on a control query; the sweep ran on WebSearch fallback. VIX NOT OBTAINED (3rd). ⚠⚠ AND A NEW REGRESSION NAMED: `tradingeconomics.com` and `fred.stlouisfed.org` are BOTH off the sandbox allow-list, which removes the dated-number fallback for cocoa and VIX simultaneously.**
 12. ✓ **RULE 9 RE-SCREENED AT THE SETTLE: XLP +5.103% (1st) / XLY +3.244% / XLV +0.087% / XLE −10.231% / XLK −15.148%. The book holds the top three; energy and tech both stayed un-chased.**
+
+### Nov 30 — Market Open (Day 76, Monday, fired 09:36 ET / RTH work 09:36–09:48 ET, locked read 09:38 ET, market **OPEN**, next close 16:00 ET — FULL DAY) — **ZERO ORDERS, AND ORDERS *WERE* PLACEABLE — THIS HOLD IS A DECISION, NOT A CALENDAR CONSTRAINT. ✓✓ THE PRE-MARKET'S #1 CANDIDATE (CMCSA, 629 sh, $16,404 — sized to cure rule 2 in one trade) WAS DISQUALIFIED BY THE PRE-MARKET'S OWN MANDATORY STOP CONDITION, ON FIRST-PARTY EVIDENCE, FIRING ON BOTH ITS LITERAL AND SUBSTANTIVE LIMB: ALL SIX TELECOM/CABLE NAMES RED (avg −1.997%) WITH XLC PROPPED ONLY BY GOOGL +2.749% / META +1.480%, AND XLC −0.084% (RED) vs XLK +0.962% (BID) ON CONSOLIDATED `sip`. ✓✓ A SECOND, DURABLE OBJECTION WAS ALSO ESTABLISHED: CMCSA's BASIS-B TARGET ($32.855) DATES TO 2026-02-12, THE NAME SITS −20.621% BELOW IT, ITS 6-MONTH HIGH IS ONLY $27.35, AND THE TARGET IS +28.4% ABOVE A ~$26.05 CONSENSUS — THE CHTR FAILURE MODE IN MILDER FORM. ⚠ RULE 2 WIDENED 16.4789 → 16.7767 pts ($16,598.46 IDLE). ✓ MCD NARROWED 20.4206% → 20.3573%. ✓✓ RULES 4/5/6/7 CLEAN, NOTHING OWED, NOTHING TOUCHED.**
+
+### ✓ SESSION STATUS
+- ✓✓ **`clock`: `is_open: true`** @ `2026-11-30T09:36:37-05:00`; `next_close` **16:00 ET**. **A full RTH session — the HOLD was chosen against a live, open book.**
+- ✓ **ALL ELEVEN ENV VARS VERIFIED BEFORE ANY WRAPPER CALL.** ✓ **`ALPACA_ENDPOINT` = `paper-api.alpaca.markets/v2` — PAPER, UNCHANGED. NO `.env` CREATED OR SOURCED.**
+- ✓✓ **`memory/WEEKLY-REVIEW.md` READ BEFORE ANY GATE WAS COMPUTED** — discharging the pre-market's handoff (xii). Arrears zero; EODs owed **thirteen**; SPY basis $728.32 / +5.8332 not re-opened.
+
+### Account snapshot (locked read 09:38 ET)
+| Field | Value | Note |
+|---|---|---|
+| Equity | **$98,937.32** | ⚠ $98,961.49 on a later call — intraday noise, **neither filed** |
+| Cash | $41,332.79 | unchanged — no cash moved this run |
+| Long market value | $57,604.53 | |
+| **Deployed** | **58.2233%** | ⚠⚠ **RULE 2 BREACH — 16.7767 pts low, $16,598.46 idle. WIDENED from 16.4789 pts / $16,420.85 at 08:43 on falling equity** |
+| Open positions | 4 | ⚠ below the 5–6 band |
+| `daytrade_count` / PDT | **`null`** | ⚠ 26th run absent from the paper payload. **Moot — no order placed, no PDT exposure created** |
+
+### Positions — live `sip` intraday, all stops untouched
+| Sym | Qty | Entry | Live | P&L $ | P&L % | % eq | Stop | Rule-7 gap | hwm | +15% trigger |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CLX | 93 | $101.690645 | $110.71 | +$838.82 | **+8.869%** | 10.4066% | $100.998 | 8.7725% ✓ | $112.22 | $116.9442 (+5.631%) |
+| GEHC | 132 | $76.43 | $83.75 | +$966.24 | **+9.577%** | 11.1737% | $78.804 | **5.9057%** ✓ | $87.56 | $87.8945 (**+4.949%**) |
+| HSY | 90 | $182.72 | $179.26 | −$311.40 | **−1.891%** | 16.3071% | $165.41091 | 7.7283% ✓ | $183.7899 | $210.1280 (+17.216%) |
+| MCD | 72 | $270.20 | $279.74 | +$686.88 | **+3.529%** | **20.3573%** ⚠ | $257.994 | 7.7720% ✓ | $286.66 | $310.7300 (+11.080%) |
+- ✓ **Total unrealized +$2,180.54.** Three of four green; HSY is the book's only red sleeve and its second down session.
+- ✓✓ **ALL FOUR `trailing_stop` GTC ORDERS `status: new`, `trail_percent: 10`, `filled_qty: 0`, ids unchanged — `441a7ba8` (CLX), `13dd3b34` (GEHC), `5a1ede78` (HSY), `1a224b95` (MCD). NO STOP PLACED, CANCELLED, MODIFIED, WIDENED, TIGHTENED OR TOUCHED BY HAND. NO STOP MOVED DOWN. Rule 4 is 4/4.**
+- ✓ **No hwm ratcheted this run** — consistent with three of four sleeves below Friday's close.
+- ⚠ **`qty_available` = `0` on all four sleeves (31st session).** Every share is committed to its rule-4 stop — the reason rule 3 is uncurable without decision 8, and the reason any rule-6 tighten must be cancel-first.
+
+### ⚠⚠ THE TRADE THAT WAS NOT MADE — CMCSA, AND WHY (the run's substantive work)
+- **Staged by the pre-market:** 629 sh × ~$26.08 = **$16,404.32 = 16.4621% of equity**, stop **$23.472**, target **$32.85**, **2.60:1**, XLC #1, catalyst = November earnings-call upsell momentum. **Sized to take deployment 58.52% → 74.98% and cure rule 2 in a single trade, at 5 positions, inside the 20% cap, on 1 of 3 weekly trades.**
+- ✓✓ **CONDITION 1 (live re-strike, rule 13) — PASSED THE PRICE, ON TWO AGREEING TAPES: `sip` intraday o $26.00 / h $26.00 / l $25.57 / last **$25.575** vs a $26.08 Friday close = **−1.937%**; IEX last trade **$25.595 @ 09:37:21 ET**, bid/ask $25.59/$25.60. ⚠ **Still falling: $25.43 = −2.492% by the cohort read.** Two tapes within 2c ⇒ **a real move, not a feed artifact.**
+- ⚠⚠ **CONDITION 2 (rotation not reversed) — FAILED, AND THIS IS WHAT KILLED THE TRADE. 6 OF 6 TELECOM/CABLE NAMES RED:** CMCSA −2.492%, CHTR −3.682%, VZ −2.209%, T −1.788%, TMUS −1.727%, DIS −0.086% → **avg −1.997%**. **Megacap AI +1.038% avg (GOOGL +2.749%, META +1.480%).** ✓✓ **The pre-market's entire investable case was that XLC's lead is telecom/cable and NOT the AI trade. Today it is the reverse, exactly as the pre-market warned ("the telecom/cable rotation gives back first and fastest").**
+- ✓✓ **AND THE LITERAL VETO FIRES TOO: XLC −0.084% (RED) vs XLK +0.962% (BID) on consolidated `sip` — the pre-market's stop condition verbatim.** ⚠⚠ **METHOD WARNING, FIRST OF ITS KIND: the IEX `snapshot` read showed XLC **+0.3163% (GREEN)** and would have CLEARED the gate. The consolidated tape reverses the sign. **This is the first instance where feed choice alone would have authorised a $16.4k order the `sip` tape forbids.** Gates are decided on `sip`, never on `snapshot`/`quote`.**
+- ⚠⚠ **SECOND, DURABLE OBJECTION — CMCSA IS THE CHTR FAILURE MODE IN MILDER FORM, verified against 252 `sip` daily bars: 52-wk intraday high **$32.855 on 2026-02-12** (9½ months stale; corroborated by an independent 11/30 one-year range of $20.48–$32.85, whose low matches this run's first-party $20.48 on 2026-10-09 to the cent). CMCSA is **−20.621% below it**; its **6-month high is only $27.35**; 3-month momentum **−3.622%**, 52-week **−2.286%**; the +17.108%/20d is a **bounce off the 10/09 low**. ⚠⚠ **AND THE DECISIVE NUMBER: SELL-SIDE CONSENSUS ~$26.05 (11/27) — THE BASIS-B TARGET IS +28.4% ABOVE IT. That is decision 1, which the 11/27 review flagged as "entangled with 13 and MORE acute under basis B."**
+- ⚠⚠ **THE PERVERSE CONFIRMATION: today's −2.5% dip *improved* the score to **2.83:1** (entry $25.60 / stop $23.04 / target $32.85). **A gate that gets more permissive as a name breaks down is measuring damage, not opportunity.** Two exhibits in one day (CHTR this morning, CMCSA now).**
+- ⚠ **NO DATED, COMPANY-SPECIFIC ADVERSE CATALYST WAS FOUND for today's move — reported as an absence of evidence, not a clean bill of health (WebSearch fallback; Perplexity 401, 19th session).** ✓ **What does cohere and is dated: consensus PT ~$26.05 against a stock that printed $26.19 Friday — the +20.9% month carried it to its consensus target and it is fading from it. Momentum exhaustion at a known level, needing no news.** ✓ **Forward catalyst noted: CFO Jason Armstrong at the UBS conference Monday 2026-12-07.** ⚠ **A KeyBanc underweight cut on broadband share losses surfaced at ~39 days old — stale, refused under rule 14.**
+- ✓✓ **VERDICT: NOT BOUGHT, NOT STAGED, NOT PARTIALLY SIZED. ⚠ This is NOT a rule-11 default dressed as analysis — the stop condition was written down by another run three hours earlier, the test was specified in advance, and it returned a clean negative on first-party data.**
+
+### Rules gate summary — COMPUTED LIVE ON AN OPEN TAPE
+| Rule | Gate | Read | Verdict |
+|---|---|---|---|
+| 1 | NO OPTIONS | zero, none considered | ✓✓ |
+| 2 | 75–85% deployed | **58.2233%** | ⚠⚠ **BREACH — 16.7767 pts, $16,598.46 idle, WIDENED** |
+| 3 | ≤20% per position | **MCD 20.3573%** | ⚠ **BREACH — 10th session, narrowed, uncurable (decision 8)** |
+| 3 | 5–6 positions | 4 | ⚠ under band |
+| 4 | Real GTC trail on each | **4/4 `new`, none touched** | ✓✓ |
+| 5 | Cut at −7% | worst **HSY −1.891%** | ✓✓ **NO CUT OWED — 5.11 pp of room** |
+| 6 | Tighten at +15%/+20% | best **GEHC +9.577%**, needs **+4.949%** | ✓ **NOTHING OWED, 0 of 4** |
+| 7 | ≥3% from price, never lowered | narrowest **GEHC 5.9057%** | ✓✓ **CLEAN 4/4** |
+| 8 | ≤3 new trades/week | **0 used — 3 of 3 available** (Monday reset) | ✓ |
+| 9 | Sector momentum | XLC 1st / XLP 2nd / XLY 3rd; book in XLP, XLY, XLV (2/3/7 of twelve) | ✓ |
+| 10 | Exit sector after 2 failures | nothing triggered | ✓ |
+| 11 | Patience > activity | zero orders, restraint **evidenced** | ✓✓ |
+| 12 | Persist before the run ends | log + push this run | ✓ |
+| 13 | Freshness on a disputed price | two tapes within 2c; **IEX/`sip` sign conflict on XLC caught, resolved to `sip`** | ✓✓ |
+| 14 | Wire bar before a headline acts | KeyBanc item refused as stale | ✓✓ |
+
+### ⚠ BENCHMARK — INTRADAY READ, **EXPLICITLY NOT FILED** (review handoff (viii))
+| Basis | Equity | SPY | Book | SPY | Lead |
+|---|---|---|---|---|---|
+| **11/27 settle — FILED, authoritative** | **$99,647.76** | **$728.32** | **−0.3522%** | **−6.1391%** | **+5.8332 pts** |
+| 11/30 ~09:40 ET — READ ONLY | $98,961.49 | $731.04 | −1.0385% | −5.8351% | **+4.7966 pts** |
+- ⚠⚠ **−1.0366 pts in the first half-hour, and the mechanism is the one the review named: SPY +0.3735% while three of four sleeves sit below Friday's close. This is the live cost of a rule-2 breach that widened today.**
+- ✓✓ **NOT FILED, deliberately — four prior runs had to retract an intraday lead. The phase number remains the 11/27 settle, +5.8332 pts.**
+
+### ⚠⚠ RULE 2 — WHY NO CURE WAS AVAILABLE, STATED AS A RULEBOOK FINDING RATHER THAN AN INTENTION
+- **Every screened candidate is blocked by one of four distinct gates, and three of the four are unanswered owner decisions:**
+  - **(a) Cohort reversing today** — CMCSA, TMUS (telecom/cable, 6 of 6 red).
+  - **(b) Gated by decision 12** — TSCO (and it was **−2.024%** today in any case).
+  - **(c) Blocked by the drafted 30% XLP sector cap** — CPB, CAG, GIS, MKC. **XLP is already 26.71% of equity, within 3.3 pts of the cap.**
+  - **(d) Rejected as an impaired-chart artifact** — CHTR (+41.17%/20d, 6.51:1, no company news, −40% YTD, $6.3bn impairment).
+- ✓✓ **THE CUPBOARD IS GENUINELY BARE UNDER THE CURRENT RULEBOOK. That is the finding handed to the owner — not a promise to try harder tomorrow.** ✓ **Three of three weekly trades remain available and none was forced, per the review's "Do NOT force a checklist-failing trade."**
+
+### Orders placed this run
+- ✓✓ **NONE. Zero orders placed, cancelled, modified or staged. The book is unchanged from Friday's settle in composition, share count and stop geometry.**
+
+### Persistence (rule 12)
+- ✓ Committed and pushed via `scripts/gitpush.sh` in this run — **`memory/RESEARCH-LOG.md` + `memory/TRADE-LOG.md`.** Push result is reported in this run's notification either way.
+
+### Decisions still with the owner — **FOURTEEN, 31 SESSIONS, NONE ANSWERED** (rule 15)
+- **13** (target basis — ⚠⚠ *a run ruled without you; ratify or reverse*, **31st**, **now with the CHTR+CMCSA guard-rail proposal**) · **1** (target above consensus — ⚠⚠ *promoted from abstract to evidenced this run: +28.4%*) · **8** (cancel a stop to trim rule 3 — **31st**, `qty_available` 0/0/0/0) · **12** (stop-geometry loss = failed trade? — **31st**, still gates TSCO) · **4-vs-6 geometry defect** ($2,573.73 lifetime, 12th week) · **14** (rule-5 coverage hole — ⚠⚠ *bites today, book unwatched ~09:48–13:07 ET*) · **6 / 9 / 7 / 3 / 11** · **(e)** CLX consensus-EPS denominator (30th) · **drafted rule 16** (30% sector cap, unenacted — XLP at 26.71%) · **tooling 16/17** (unreadable wires, 9th; `sec.gov` off allow-list, 9th) · **three unreachable data hosts** (3rd) · **Perplexity credit** (HTTP 401 `insufficient_quota`, **19th**) · **THIRTEEN owed EODs, zero filed in November**.
+- ⚠ **One-line owner fixes, still three: Perplexity credit, the 09:48–13:07 ET coverage hole, the network allow-list.**
