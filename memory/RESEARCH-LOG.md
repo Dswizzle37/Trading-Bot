@@ -22106,3 +22106,55 @@ Rule 9 re-screened first-party, `sip` daily, 20 sessions to the 11/27 close:
 10. ⚠ **PERPLEXITY HTTP 401 RE-CONFIRMED LIVE (19th consecutive session); the research sweep ran entirely on WebSearch fallback. The failure to find a dated cause for CMCSA's −2.5% is reported as an absence of evidence, not as reassurance.**
 11. ✓ **ALL ELEVEN ENV VARS VERIFIED BEFORE ANY WRAPPER CALL. PAPER ENDPOINT CONFIRMED AND UNCHANGED. NO `.env` CREATED OR SOURCED.**
 12. ✓ **PERSISTED THIS RUN (rule 12) via `scripts/gitpush.sh` — see the TRADE-LOG entry for the push result.**
+
+## 2026-11-30 — AFTERNOON ADDENDUM (midday scan, 13:07 ET, market OPEN, full session to 16:00 ET)
+
+### Research tooling
+- ⚠ **PERPLEXITY HTTP 401 `insufficient_quota` RE-CONFIRMED ON A LIVE CONTROL QUERY — 20th CONSECUTIVE SESSION.** The routine's assigned research step has been structurally undeliverable for four weeks. One-line fix at `console.perplexity.ai/project/billing`. **Entire sweep below ran on WebSearch fallback.**
+
+### ⚠⚠ ONE-DAY SECTOR TAPE — FOURTH CONSECUTIVE SESSION THE BOOK IS SHORT THE LEADERSHIP
+| Sector | 11/30 chg | 20-day rank | Book |
+|---|---|---|---|
+| **XLK** | **+1.770%** | **last (−15.148%)** | none — excluded |
+| **XLC** | **+1.610%** | **1st (+6.195%)** | **none** |
+| **XLE** | **+1.143%** | **11th (−10.246%)** | none — excluded |
+| XLY | +0.392% | 3rd | MCD 20.35% |
+| XLV | −0.641% | 7th | GEHC 11.17% |
+| **XLP** | **−1.494%** | **2nd (+5.103%)** | **CLX + HSY, 26.72%** |
+- ⚠⚠ **THE INVERSION IS NOW FOUR SESSIONS OLD, NOT ONE, AND IT IS THE WHOLE OF THE DAY'S UNDERPERFORMANCE: the two sectors the 20-day screen excludes are the day's two best, the sector holding 26.72% of the book is the day's worst, and the #1-ranked sector the book has ZERO exposure to is third-best.** ✓ **Neither exclusion is reversed on four sessions (XLE −10.246%, XLK −15.148% on 20 days) — but this is escalated to the 12/04 review as a **rule-9 defect** rather than deferred a fourth time: a 20-day screen is structurally blind to a four-session leadership flip, and that blindness has now cost the book twice (it vetoed CMCSA this morning and it is bleeding the lead daily).**
+
+### CMCSA — the pre-written cohort re-test (handoff (i)), FAILED
+- **Condition set in advance:** buyable only if telecom/cable turns up **as a cohort** (CHTR/VZ/T/TMUS green with it), not on CMCSA alone.
+- **Result, consolidated `sip`:** CMCSA **−1.653%** · CHTR **−2.619%** · VZ −0.957% · TMUS −0.206% · T +0.033% · DIS +0.385% → **4 of 6 red, avg −0.836%.**
+- ⚠⚠ **AND THE TRAP IS NOW MEASURED: XLC went from −0.084% (09:38) to +1.610% — ENTIRELY ON GOOGL +6.501%** (META +0.758%). **A sector-level-only read would have cleared the gate and bought $16.4k of a name whose cohort fell 0.84%.** ✓ **Second clean negative in one session. NOT BOUGHT.**
+
+### GOOGL — screened as the only rule-2 cure, REFUSED on the entry checklist
+- ✓ **Fits the arithmetic and rule 9:** XLC 1st on 20 days, book holds zero XLC, 56 sh × $292.835 = **$16,398.76 = 16.5745% of equity**, deployment **58.22% → 74.80%**, 5 positions, 1 of 3 weekly trades, inside the 20% cap.
+- ⚠⚠ **FAILS "specific catalyst?": NO DATED CAUSE FOR THE +6.501% COULD BE ESTABLISHED.** The sweep returned prior-quarter earnings items (Q1 2026, 2026-04-30) and undated recaps only; nothing dated 2026-11-30. **An unnameable catalyst is a checklist FAIL, not a blank.**
+- ⚠ **Second objection: a $16.4k entry into the spike itself is the CHTR/CMCSA error inverted — chasing an extended chart rather than an impaired one — and it would be a third self-authorized basis-B deviation with decision 13 unratified.**
+- ✓ **Handed to the 12/01 pre-market as a live candidate requiring a dated catalyst first. NOT BOUGHT, NOT STAGED.**
+
+### HSY — the deterioration, and what could and could not be dated
+- ⚠⚠ **THIRD CONSECUTIVE DOWN SESSION: −2.246% on the day, −2.219% from entry, the day's worst sleeve and the book's only red one.** It **underperformed its own sector by 0.75 pp** (XLP −1.494%) and **broke its 11/30 open of $181.26 to a $176.43 low** — so the move is sector-plus-something.
+- ⚠⚠ **NO DATED, COMPANY-SPECIFIC CAUSE FOUND. Reported as an absence of evidence, NOT as reassurance.** Searches surfaced only stale items: Q3 2026 results (2026-10-29), a Stifel PT cut to $170, UBS to $175, DA Davidson to $190→$170, a TD Cowen downgrade to Hold, a 23-analyst "Hold" consensus, and an **undated** note that HSY fell 1% after Mars announced a $1.4bn US investment. **All refused under rule 14 as undated or pre-dating the 11/27 entry.**
+- ✓ **THE COCOA QUESTION STAYS CLOSED, and the discipline cuts against this run's own watch item for a second session.** The re-query again returned only **UNDATED** items — Ivory Coast below-normal rain, cocoa recovering above $5,200/T off its 11/10 four-month low, a projected **42–50% yoy** 2026/27 mid-crop decline to 300–350k tonnes, black pod disease on limited sunshine, and Le Conseil du Café Cacao targeting 1.3 MMT grind capacity. **Refused as thesis-relevant.** ✓ This morning's wire-dated Reuters item (**2026-11-04**) pre-dates the 11/27 entry by three weeks and is not superseded.
+- ⚠⚠ **THE ALLOW-LIST COST IS DIRECT AND NAMED: `tradingeconomics.com` is where the dated cocoa print lived and it is off the network allow-list — which is the only reason the #1 watch item on 16.25% of the book cannot be dated.**
+- ✓ **Nothing owed: 4.781 pp from the rule-5 line, live trail at $165.41091 (7.4184% below). Nothing was manufactured and nothing was cut.**
+
+### Other sleeves
+- ✓ **CLX (+9.391%) — flat on the day (−0.018%) while XLP fell 1.494%: the sleeve held when its sector did not.** ⚠ Takeover rumour a **28th** unwired, undenied check; the 50% paper/plastic tariff annex (filed 11/25) not re-tested. ⚠⚠ **Its live quote was unusable — bid $105.62 / ask $111.31, a 5.1% spread — and was refused as a price under rule 13; the `sip` daily close ($111.24) carried the mark.**
+- ✓ **GEHC (+9.492%) — thesis carries on the dated 11/30 FDA 510(k) clearance (Sonic DL). −1.105%. Closest sleeve to rule 6, needing +5.030% to $87.8945.**
+- ⚠ **MCD (+3.490%) — thesis unchanged, narrowed to 20.3495%. Largest and most consumer-cyclical sleeve into Friday's 12/04 payrolls.**
+
+### ⚠ BENCHMARK — INTRADAY READ ONLY, **EXPLICITLY NOT FILED**
+| Basis | Equity | SPY | Book | SPY | Lead |
+|---|---|---|---|---|---|
+| **11/27 settle — FILED, authoritative** | **$99,647.76** | **$728.32** | **−0.3522%** | **−6.1391%** | **+5.8332 pts** |
+| 11/30 09:40 ET — read only | $98,961.49 | $731.04 | −1.0385% | −5.8351% | +4.7966 pts |
+| 11/30 13:07 ET — **READ, NOT FILED** | $98,937.74 | $734.37 | −1.0623% | −5.3623% | **+4.3000 pts** |
+- ⚠⚠ **−1.5432 pts SINCE THE FILED SETTLE, AND A FURTHER −0.4966 pts ACROSS THE UNWATCHED 09:48–13:07 WINDOW. ATTRIBUTION IS UNAMBIGUOUS AND IT IS NOT SELECTION: SPY +0.8307% while ALL FOUR SLEEVES ARE RED. Three of four remain green on the trade.**
+- ✓✓ **NOT FILED — review handoff (viii) bars filing an intraday lead (four prior runs had to retract one). The phase number remains the 11/27 settle, +5.8332 pts, until an EOD or settle-time run supersedes it.** ⚠⚠ **FOURTEEN EODs ARE OWED AND ZERO HAVE BEEN FILED IN NOVEMBER — which is why this gap keeps having to be reported instead of closed.**
+
+### Still undated / unreachable
+- ⚠ **VIX — NO DATED LEVEL OBTAINABLE (4th session).** Latest dated: 19.30 on 2026-11-13 (FRED VIXCLS), now 2½ weeks stale. `fred.stlouisfed.org` is off the allow-list.
+- ⚠ **`tradingeconomics.com`, `fred.stlouisfed.org`, `cnbcafrica.com`, `sec.gov`/`data.sec.gov`, and the rule-14 wires (reuters/apnews/afp) all remain unreachable or off the allow-list.** ⚠⚠ **Rule 14 names wires this agent cannot read — 10th session of the proposed amendment (name company releases, SEC filings, government statements, Bloomberg).**
