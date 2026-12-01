@@ -22158,3 +22158,119 @@ Rule 9 re-screened first-party, `sip` daily, 20 sessions to the 11/27 close:
 ### Still undated / unreachable
 - ⚠ **VIX — NO DATED LEVEL OBTAINABLE (4th session).** Latest dated: 19.30 on 2026-11-13 (FRED VIXCLS), now 2½ weeks stale. `fred.stlouisfed.org` is off the allow-list.
 - ⚠ **`tradingeconomics.com`, `fred.stlouisfed.org`, `cnbcafrica.com`, `sec.gov`/`data.sec.gov`, and the rule-14 wires (reuters/apnews/afp) all remain unreachable or off the allow-list.** ⚠⚠ **Rule 14 names wires this agent cannot read — 10th session of the proposed amendment (name company releases, SEC filings, government statements, Bloomberg).**
+
+## 2026-12-01 — PRE-MARKET (08:43 ET, market CLOSED, next open 09:30 ET)
+
+### Research tooling
+- ⚠ **PERPLEXITY HTTP 401 RE-CONFIRMED ON A LIVE CONTROL QUERY — 21st CONSECUTIVE SESSION.** The routine's assigned research step remains structurally undeliverable. One-line fix at `console.perplexity.ai/project/billing`. **Entire sweep below ran on WebSearch fallback.**
+- ⚠ **ALL FOUR POSITION QUOTES ARE UNUSABLE AS PRICES (rule 13): spreads 10.4–11.5% and timestamps of `2026-11-30T21:00Z` (= the 11/30 16:00 ET close), with GEHC and TTWO returning `ask = 0.0`.** `sip` DAILY closes carried every mark below; thin pre-market minute prints are reported but **not** used to size anything.
+
+### Account snapshot
+| | 11/30 settle (`sip`) | live pre-market mark |
+|---|---|---|
+| Equity | **$98,770.28** | $98,409.05 |
+| Cash | $41,332.79 | $41,332.79 |
+| Long MV | $57,437.49 | $57,076.26 |
+| **Deployment** | **58.15%** | 58.00% |
+| Positions / Daytrades | 4 / 0 | — |
+- ✓ Account `ACTIVE`, `trading_blocked: false`. ✓ **PAPER endpoint confirmed unchanged. No `.env` created or sourced. All eleven env vars verified before any wrapper call.**
+
+### ⚠⚠ BENCHMARK — THE 11/30 SETTLE, **FILED THIS RUN** (discharges handoff (i))
+| Basis | Equity | SPY | Book | SPY | Lead |
+|---|---|---|---|---|---|
+| 11/27 settle — previously filed | $99,647.76 | $728.32 | −0.3522% | −6.1371% | **+5.7848 pts** |
+| **11/30 settle — FILED NOW** | **$98,770.28** | **$732.92** | **−1.2297%** | **−5.5442%** | **+4.3145 pts** |
+- ⚠ **−1.4703 pts in one session.** Attribution is allocation, not selection: **SPY +0.632%** while XLP −1.586% and XLV −0.489% dragged two of the book's three sectors. Three of four sleeves remain green on the trade.
+- ⚠ **The filed 11/27 lead recomputes to +5.7848 pts, not the logged +5.8332.** The gap is the SPY basis: the logged −6.1391% implies $775.941, this run used **$775.94**. **The basis needs pinning to a cent by the 12/04 review — it has been carried to four decimals on an unstated denominator.**
+- ✓ **EODs owed drops from FIFTEEN to FOURTEEN.** This is the first November settle filed.
+
+### Market context (12/01)
+- **S&P futures higher, source-conflicted:** ES +0.27% to +0.7% (Yahoo +0.7%; Seeking Alpha / PremarketDaily +0.27% at 7,370.75). Monday cash close 7,344.73 (+0.65%). **Nasdaq-100 futures ~+1%, NVDA ~+4.3% pre-market — the AI-rebound tape continues.**
+- ✓ **SPY is the one live, fresh, tight quote in the book: bid 735.38 / ask 735.48, 0.014% spread, t=13:44Z (08:44 ET) — +0.34% over the 11/30 close.**
+- ⚠ **VIX ~20.9–22.0, STILL SOURCE-CONFLICTED BUT NO LONGER UNDATED (5th session, partial relief):** Yahoo 20.88, Investing.com 21.06, Saxo/PremarketDaily 21.96, all dated 12/01. All aggregator-sourced; `fred.stlouisfed.org` remains off the allow-list, so no authoritative print.
+- ⚠⚠ **OIL — THE PRE-MARKET'S HEADLINE CLAIM WAS FALSIFIED BY ITS OWN FOLLOW-UP SWEEP.** One outlet framed "WTI $84.30 after OPEC breakdown"; the dedicated sweep shows **Brent ~$91.5–91.6, WTI (Jan) ~$83.2–83.4**, both *rebounding off early-November lows* after **Brent fell ~19% in November**. **The driver is Strait-of-Hormuz shipping attacks (Iran banning 26 Hormuz service vessels, two further claimed mine hits), not OPEC+** — OPEC+ merely **deferred** new baseline capacity to ~June 6 with no output agreement. ✓ **"OPEC breakdown drove a surge" is retracted as an aggregator artifact; the book holds zero energy either way.**
+- **Today's releases:** 09:45 ET S&P Global Mfg PMI final (est 54.5 vs 54.9 prior) · **10:00 ET ISM Manufacturing PMI (est 55.0–55.2 vs 55.5 prior; prices subindex est 71.1 vs 75.2 — a notable cooling in the inflation limb)**, with ISM Employment (52.4 prior) and New Orders (55.5 prior).
+- **Earnings before open (thin, conflicted):** CPRT, NIO, VSTS, CTRN, Village Super Market. **No position or candidate reports today.** After the close: CRM, MRVL, OKTA, MDB, CRWD, CREDO.
+- **Other:** NVDA CEO Huang before the Senate today. 12/04 payrolls Friday; Fed decision the following week.
+
+### ⚠⚠ 20-DAY SECTOR SCREEN (first-party, `sip`, 10/30 → 11/30) — THE FLIP HAS NOW BROKEN
+| Rank | Sector | 20d | 1d (11/30) | Book |
+|---|---|---|---|---|
+| **1** | **XLC** | **+9.369%** | **+1.656%** | **ZERO** |
+| 2 | XLY | +4.256% | +0.267% | MCD 20.296% |
+| 3 | XLP | +2.002% | **−1.586%** | CLX + HSY **26.738%** |
+| 4 | XLRE | +1.205% | −1.019% | none |
+| 5 | XLF | +0.637% | −0.507% | none |
+| 6 | XLU | +0.299% | −0.389% | none |
+| 7 | XLI | −0.269% | +0.840% | none |
+| 8 | XLV | −0.849% | −0.489% | GEHC 11.119% |
+| 9 | XLB | −1.706% | −0.594% | none |
+| 10 | XLK | −9.838% | +1.062% | none — excluded |
+| 11 | XLE | −11.140% | +0.892% | none — excluded |
+- ✓✓ **THE FOUR-SESSION "RULE-9 DEFECT" IS NOW MATERIALLY SMALLER THAN WHEN IT WAS ESCALATED, AND THAT IS REPORTED AGAINST THIS RUN'S OWN PRIOR FRAMING.** XLC has risen from +6.195% to **+9.369%** and is still #1; **the 20-day screen is now pointing AT the leadership, not away from it.** XLK and XLE remain last and second-last by wide margins (−9.8%, −11.1%) — **one or two green sessions have not reversed them, and no exclusion is lifted.**
+- ⚠⚠ **THE REAL AND UNCHANGED DEFECT IS NOT THE SCREEN — IT IS THAT THE BOOK HOLDS ZERO OF THE #1 SECTOR WHILE 26.738% SITS IN THE SECTOR THAT WAS THE DAY'S WORST.** That is the finding the 12/04 review should rank, restated more narrowly than the "screen is blind" claim carried for four sessions.
+
+### Thesis checks — nothing owed, one watch item, one passive cap breach
+| Sleeve | Weight | P&L | Rule 5 room | Rule 6 needs | Stop | Stop dist |
+|---|---|---|---|---|---|---|
+| CLX | 10.513% | **+9.794%** | 16.794 pp | +5.206 pp | $100.998 | 9.541% |
+| GEHC | 11.119% | **+8.858%** | 15.858 pp | +6.142 pp | $78.804 | 5.284% |
+| **HSY** | **16.225%** | **−2.550%** | **4.450 pp** | +17.550 pp | $165.41091 | 7.104% |
+| MCD | **20.296%** | +3.042% | 10.042 pp | +11.958 pp | $257.994 | 7.336% |
+- ✓✓ **RULE 4 IS 4/4 — all four `trailing_stop` GTC orders `status: new`, `trail_percent: 10`, `filled_qty: 0`, ids unchanged. No stop moved down, none touched by hand.**
+- ✓ **RULE 5 PASS 4/4** (worst HSY −2.550% on the settle; −3.049% on a 212-share pre-market print, **which is not a price under rule 13**). ✓ **RULE 6 NOTHING OWED** (best CLX +9.794%, needs +5.206 pp). ✓ **RULE 7 CLEAN 4/4** (narrowest GEHC 5.284%, all > 3%).
+- ⚠⚠ **HSY — THE #1 READ ITEM FOR A FOURTH RUN, AND THIS SWEEP CUTS AGAINST THE BEAR CASE FOR THE FIRST TIME.** Still **no dated, company-specific cause** for the slide — everything surfaced pre-dates the 11/27 entry (TD Cowen → Hold w/ $173 PT on **10/30**, citing low-end 2%–4% FY27 organic sales, share loss and volume decline; DA Davidson $170 Neutral; Barclays $178→$171 on **11/02**). **Reported as an absence of evidence, not a clean bill of health.**
+  - ⚠⚠ **BUT THE COCOA LIMB HAS INVERTED: cocoa FELL 5.95% on 11/30 to ~$5,172/T.** That is a **cost TAILWIND**, the opposite of the input-cost fear that made cocoa the #1 watch item on 16.225% of the book for three sessions. ✓ **Aggregator-sourced (kalkine), so it is NOT logged as thesis-relevant under rule 14 — but rule 14 bars *acting*, and this would argue for holding, which is the default. It is recorded as the first evidence pointing the other way.**
+  - ⚠ **One genuinely dated item, small: Hershey Trust (a 10% owner) sold 10,000 shares on 11/27 for ~$1.82M — the exact day of entry.** Routine in size, but it is dated and it is the only company-specific print in the window.
+  - ✓ **Nothing owed: 4.450 pp from the rule-5 line, live trail $165.41091.** ⚠ **The handoff condition stands: if a further down session takes HSY toward −7% with the cause still unnamed, rule 12 requires re-justifying or closing — not carrying it on inertia.**
+- ⚠⚠ **MCD IS 20.296% — A PASSIVE RULE-3 BREACH (cap 20%), AND IT IS UN-TRIMMABLE BY DESIGN.** Drift from appreciation, not from entry. **All 72 shares show `qty_available: 0`** because the GTC trailing stop holds them, so trimming requires cancelling a stop that rule 4 mandates. **This is exactly stranded decision 8, now in its 33rd session, and it has crossed from "approaching" to "breaching."**
+- ✓ **CLX +9.794%** — ⚠ takeover rumour a **29th** unwired, undenied check; the 50% paper/plastic tariff annex (filed 11/25) still untested.
+- ✓ **GEHC +8.858%** — thesis carries on the dated **11/30 FDA 510(k) clearance (Sonic DL)**.
+- ⚠ **MCD +3.042%** — thesis unchanged; the book's largest and most consumer-cyclical sleeve into Friday's payrolls. ⚠ A 200-share pre-market print at $274.75 is −1.32% vs the settle; **not a price, flagged for the open.**
+
+### ⚠⚠ RULE 2 BREACH — 58.15% vs the 75% floor, **$16,640.22 IDLE**
+- **16.85 pp below the floor.** 4 positions (room for 1–2), **3 of 3 weekly trades available** (only fill since 11/27 is the HSY buy on 11/27, which is last week).
+- ✓✓ **THE CUPBOARD IS NO LONGER BARE. A SINGLE NAME CURES THE BREACH, CLEARS RULE 9 ON THE #1 SECTOR THE BOOK HAS ZERO OF, AND PASSES THE ENTRY CHECKLIST INCLUDING THE 2:1 TEST — the first time in three sessions that is true.**
+
+### TRADE IDEA 1 — **TTWO (BUY CANDIDATE, GATED, NOT PLACED)**
+- **Sector:** XLC, **#1 of eleven on 20 days (+9.369%)**; **book holds zero XLC.** Name momentum: **+24.95% / 20d, +13.15% / 5d, +3.21% on 11/30.**
+- ✓✓ **DATED, NAMEABLE, COMPANY-SPECIFIC CATALYST — the thing GOOGL could not produce:** GTA VI shipped **2026-11-18** after a 13-year wait (stock +6%); **2026-11-25/26 the company reported $3.79bn in day-one global retail sales on 32.5M pre-release units**; an SEC **8-K** carries the Q2 FY27 release (net bookings −18% to $1.60bn, **FY27 outlook reiterated at $8.0–8.2bn**). Targets: **BMO $285, TD Cowen $284.**
+- ✓ **PASSES THE PROPOSED CHTR/CMCSA GUARD-RAIL ON TWO OF THREE LIMBS:** it is **7.41% BELOW its 90-session intraday high ($256.62)** — not an extended chart — and the target used is **capped at consensus ($284), not a stale basis-B number.**
+- ⚠⚠ **THE 2:1 TEST IS DECIDED BY THE ENTRY PRICE, WHICH IS WHY RULE 13 SETTLES THIS AND NO ORDER IS PLACED:**
+  - at the thin pre-market print **$236.50** → stop $212.85, risk $23.65, reward $47.50 → **R:R 2.01:1 — PASSES**
+  - at the 11/30 `sip` settle **$237.61** → stop $213.849, risk $23.761, reward $46.39 → **R:R 1.95:1 — FAILS**
+  - **Breakeven on the rule is $236.67** ( = 284 / 1.2 ).
+- ✓✓ **HARD PRE-WRITTEN GATE FOR THE MARKET-OPEN RUN — buyable ONLY if a live RTH quote confirms ≤ $236.67:**
+  - **80 shares, limit $236.67, DAY** → **$18,920 at $236.50 = 19.156% of equity** (inside the 20% cap with headroom, deliberately not 83 sh / 19.874% which breaches on a 1% tick)
+  - **Deployment 58.15% → 77.31% ✓ cures rule 2 in one trade.** Cash after ~$22,413. Positions 4 → 5 ✓. Weekly trades 1 of 3 ✓. **New sector; XLP stays 26.738%.**
+  - **Stop: 10% trailing, GTC, placed in the same run as the fill (rule 4). Target $284 (consensus-capped). Risk $1,892 = 1.92% of equity.**
+- ⚠ **HONEST OBJECTION, RECORDED NOT BURIED: the catalyst has already fired and is already public — the +24.95% IS the launch.** The forward calendar is thin (next earnings ~Feb 2027; **GTA Online slips to 2027**), 11/30's own move came on a *bug-fix patch*, and Investing.com reads the name ~18% above fair value on a trailing-unprofitable profile. **This is a momentum continuation trade on a priced catalyst, not a discovery — sized at 19.2% with a 10% stop accordingly, and it must not be bought above the gate to "get filled."**
+
+### TRADE IDEA 2 — **DIS: REFUSED. The guard-rail caught it.**
+- Strong on every momentum and catalyst limb: **+15.91% / 20d, +8.09% / 10d**; dated FQ4 on **11/17** (revenue +15.5% to $25.95bn, net income doubled to $2.61bn, **dividend +33%, $9bn FY27 buyback**, ~$3bn/yr savings by FY29); a dated **11/27** First-Amendment injunction win for ABC; Needham and BofA to **$135**.
+- ⚠⚠ **FAILS TWO LIMBS DECISIVELY.** It closed **AT its 90-session high** (0.10% off the intraday high) — the extended-chart limb the guard-rail exists to stop. And **capped at consensus $135, upside is +5.0% against a 10% stop: R:R 0.50:1** (Phillip Securities has already cut to Accumulate at $130, i.e. **below** the price).
+- ✓✓ **THIS IS THE CHTR/CMCSA DEFECT CAUGHT IN ADVANCE AND IN THE RIGHT DIRECTION — the proposed guard-rail did real work on a name this run wanted to like. Evidence FOR enacting it at the 12/04 review.**
+
+### TRADE IDEA 3 — **GOOGL: REFUSED A SECOND TIME, SAME DEFECT, NOW HARDER**
+- ⚠⚠ **Its 11/30 move was +7.35% to $295.16 (larger than the +6.501% logged yesterday) and A DEDICATED SWEEP AGAIN FOUND NO COMPANY-SPECIFIC DATED CATALYST.** Quantisnow states plainly that **no Alphabet filing or press release appeared on the wire**; the move is attributed to a broad AI-megacap rotation (Jefferies colour on Gemini Neon is commentary, not an event; an unconfirmed Musk/SpaceX-compute claim is refused).
+- ⚠ **Now also extended: +12.4% in three sessions off a 11/25 52-week low of $262.73**, and still below its 50- and 200-day averages. ✓ **"Specific catalyst?" remains a FAIL. NOT BOUGHT, NOT STAGED — and TTWO is preferred precisely because it can name its catalyst and date it.**
+- ✓ **CMG (+16.71%) and LOW (+13.20%) screened and set aside:** both XLY, where **MCD already holds 20.296%** — either would push XLY to ~37% and **breach the drafted 30% sector cap**; LOW is also at its 90-session high. **CMCSA not re-staged (cohort test failed twice on 11/30); the 12/07 UBS CFO appearance is its next dated catalyst.**
+
+### Risk factors today
+- ⚠ **10:00 ET ISM Manufacturing** is the session's binary: a miss below ~55 lands on the most cyclical parts of the book, and the **prices subindex (est 71.1 vs 75.2)** is the Fed-relevant limb a week before the decision.
+- ⚠⚠ **Friday's 12/04 payrolls is the week's real event risk and MCD (20.296%, breaching) is the most exposed sleeve.** Gap risk remains unhedged on 100% of directional exposure.
+- ⚠ **Strait-of-Hormuz shipping attacks are escalating** (Iran banning 26 service vessels, two further claimed mine hits). **Book holds zero energy: this is a cost/CPI and risk-sentiment channel, not a position.** ⚠ **Rule 14 cuts one way — no de-escalation headline may fire an exit; escalation gets the same wire standard before it becomes thesis.**
+- ⚠ **A TTWO entry concentrates the book in consumer/communication-services discretionary demand into a payrolls print.** XLP 26.738% stays the largest sector and remains the recent drag.
+- ⚠ **NVDA/Huang Senate hearing + NVDA +4.3% pre-market can swing the tape all session without touching a single holding** — the AI rotation is the market's driver and the book is deliberately absent from it (XLK last on 20 days).
+
+### DECISION — **HOLD. ZERO ORDERS THIS RUN.**
+- ✓✓ **The market is CLOSED (`is_open: false`), every position and candidate quote is stale with a 10%+ spread, and TTWO's 2:1 test flips on a price that only an RTH quote can settle. RULE 13 IS DISPOSITIVE: the trade waits for the open.** Nothing was placed, cancelled, modified, staged or partially sized.
+- ✓ **This is not a punt — it is a fully specified order handed forward with a hard numeric gate** (TTWO, 80 sh, limit $236.67, 10% GTC trail, target $284). ⚠ **If the open prints above $236.67, the correct action is NOT to buy it anyway — it is to let it go and report the breach standing.**
+
+### Handoffs
+- ⚠⚠ **(i) TO THE 12/01 MARKET-OPEN RUN — STRIKE TTWO LIVE OR LET IT GO.** Confirm a live RTH quote **≤ $236.67** (tight spread, `sip`, not `iex`, not a pre-market print). If it holds: **80 sh limit $236.67 DAY, then the 10% GTC trailing stop in the SAME run (rule 4), then persist the thesis per rule 12.** If it prints above the gate: **no trade, and say so.** ⚠ **Do not re-size upward to "use the cash" — 83 sh breaches the 20% cap on a 1% tick.**
+- ⚠⚠ **(ii) TO THE SAME RUN — HSY IS STILL THE FIRST THING TO READ, BUT THE QUESTION HAS CHANGED FROM "WHY IS IT FALLING" TO "WHY IS IT STILL FALLING WITH COCOA DOWN 5.95%."** Cause remains unnamed and undated; 4.450 pp of rule-5 room; trail $165.41091 — confirm whether it ratcheted. ⚠ Also re-check the 200-share **MCD** pre-market print at $274.75 (−1.32%) against a real quote.
+- ⚠⚠ **(iii) TO THE SAME RUN — MCD NOW BREACHES RULE 3 AT 20.296% AND CANNOT BE TRIMMED (`qty_available: 0`).** Report it as a live breach, not a risk. **It is unfixable without an answer to decision 8.**
+- ⚠⚠ **(iv) TO THE 12/04 WEEKLY REVIEW — YOU OWE ONE WEEK (11/30–12/04); ARREARS ZERO.** Rank: **(a) the book holds ZERO of the #1 sector while 26.738% sits in the recent drag — restated narrower than the four-session "screen is blind" claim, which this run's own screen partly retracts (XLC +6.195% → +9.369%, still #1)**; **(b) ENACT THE GUARD-RAIL — it caught DIS cleanly this run, which is affirmative evidence, not a hypothetical**; **(c) MCD's live rule-3 breach + decision 8, now coupled and 33 sessions old**; **(d) pin the SPY basis to a cent (11/27 recomputes to +5.7848, not +5.8332)**; then decision 13's ratify-or-reverse, decision 1, decision 12, the 4-vs-6 geometry defect, the rule-5 coverage hole, **FOURTEEN owed EODs (down from fifteen — one filed this run)**, the drafted 30% sector cap, the CLX tariff annex and 29th-check rumour, tooling 16/17, the three unreachable hosts, VIX, and the **Perplexity credit (21st)**.
+- ⚠⚠ **(v) TO THE OWNER, OUTRANKING EVERY MARKET LINE: FOURTEEN DECISIONS, 33 SESSIONS, NONE ANSWERED — AND TODAY THE COST IS NAMED IN BOTH DIRECTIONS.** $16,640.22 has sat idle while a qualifying trade finally exists, and **MCD has crossed from "near the cap" to breaching it with no available remedy.** ⚠ **THE ONE-LINE FIXES, STILL THREE: PERPLEXITY CREDIT (21st session of HTTP 401), THE 09:48–13:07 ET COVERAGE HOLE, AND THE NETWORK ALLOW-LIST (`tradingeconomics.com`, `fred.stlouisfed.org`, `sec.gov`, and the rule-14 wires).**
+- ✓ **(vi) ENERGY AND TECH STAY EXCLUDED (XLE −11.140%, XLK −9.838% / 20d) despite being green on 11/30 and despite the Hormuz escalation.** Two green sessions do not reverse a 20-day screen, and no exclusion is lifted by fiat.
