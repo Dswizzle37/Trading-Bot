@@ -6204,3 +6204,88 @@ https://console.perplexity.ai/project/billing","type":"insufficient_quota","code
 - ⚠⚠ **(iv) TO THE 12/04 WEEKLY REVIEW — YOU OWE ONE WEEK (11/30–12/04); ARREARS ZERO.** Rank: **(a) RULE 2 IS CURED — record what unblocked it, because the answer is that a pre-written numeric gate let a run strike a price the pre-market could not confirm; that mechanism is reusable and should be made standard**; **(b) ENACT THE GUARD-RAIL — it caught DIS on 12/01 and CHTR/CMCSA before it, and TTWO passed it on two of three limbs; three sessions of affirmative evidence**; **(c) MCD's live rule-3 breach + decision 8, now coupled and 34 sessions old**; **(d) pin the SPY basis to a cent — the IEX/`sip` 11/30 gap is 79c and the lead moves 0.1 pt on it**; **(e) the book is now 19.2% in a priced, post-catalyst momentum name — size discipline on continuation trades is a rulebook gap**; then decision 13's ratify-or-reverse, decision 1, decision 12, the 4-vs-6 geometry defect, the rule-5 coverage hole, **FOURTEEN owed EODs**, the drafted 30% sector cap (XLP now 26.70%), the CLX tariff annex and 30th-check rumour, tooling 16/17, the three unreachable hosts, VIX, and the **Perplexity credit (22nd)**.
 - ⚠⚠ **(v) TO THE OWNER, OUTRANKING EVERY MARKET LINE: FOURTEEN DECISIONS, 34 SESSIONS, NONE ANSWERED. ⚠ THE ONE-LINE FIXES, STILL THREE: PERPLEXITY CREDIT (22nd session of HTTP 401), THE 09:48–13:07 ET COVERAGE HOLE, AND THE NETWORK ALLOW-LIST (`tradingeconomics.com`, `fred.stlouisfed.org`, `sec.gov`, and the rule-14 wires).** ✓ **One piece of good news to carry up with them: the capital-deployment breach that has cost measurable benchmark lead every session of this phase is closed as of this run.**
 - ✓ **(vi) ENERGY AND TECH STAY EXCLUDED on the 20-day screen (XLE −11.140%, XLK −9.838%) despite XLE +2.251% and XLK +0.631% today on the Hormuz escalation and the AI rebound.** Two or three green sessions do not reverse a 20-day screen, and no exclusion is lifted by fiat.
+
+### Dec 01 — Midday Scan (Day 77, Tuesday, fired 13:07 ET, market OPEN, next close 16:00 ET) — **NO ACTION OWED BY ANY RULE; ZERO ORDERS PLACED, CANCELLED OR MODIFIED**
+**Equity:** $98,286.99 | **Cash:** $22,407.00 | **Long MV:** $75,879.99 | **Deployed:** 77.2025% ✓ | **Day P&L:** −$483.29 (−0.4893%) | **Total unrealized:** +$1,509.01
+
+| Ticker | Shares | Entry | Mark | Unrealized P&L | plpc | % of equity | Stop (10% trail) | Stop dist | hwm | Today |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CLX | 93 | $101.690645 | $109.43 | +$719.76 | +7.611% | 10.354% | $100.998 | 7.705% ✓ | $112.22 | −1.988% |
+| GEHC | 132 | $76.43 | $84.17 | +$1,021.68 | **+10.127%** | 11.304% | $78.804 | 6.375% ✓ | $87.56 | +1.166% |
+| **HSY** | 90 | $182.72 | $174.80 | −$712.80 | **−4.335%** | 16.006% | $165.41091 | 5.371% ✓ | $183.7899 | −1.831% |
+| MCD | 72 | $270.20 | $271.23 | +$74.16 | +0.381% | **19.869%** | $257.994 | 4.880% ✓ | $286.66 | **−2.582%** |
+| TTWO | 80 | $236.572375 | $241.65 | +$406.21 | +2.146% | 19.669% | **$218.7918** | 9.459% ✓ | **$243.102** | +2.146% |
+
+### Rules gate summary — COMPUTED LIVE ON AN OPEN TAPE
+| Rule | Gate | Read | Verdict |
+|---|---|---|---|
+| 1 | NO OPTIONS | zero, none considered | ✓✓ |
+| 2 | 75–85% deployed | **77.2025%** | ✓✓ **2nd consecutive session in band** |
+| 3 | ≤20% per position | **max MCD 19.869%** | ✓✓ **BREACH CURED — 12-session run ENDED, passively on price (−2.582% today). First clean rule-3 read of the phase.** |
+| 3 | 5–6 positions | **5** | ✓✓ |
+| 4 | Real GTC trail on each | **5/5 `new`, none touched** | ✓✓ |
+| 5 | Cut at −7% | worst **HSY −4.335%** | ✓ **NO CUT OWED — 2.665 pp of room** |
+| 6 | Tighten at +15%/+20% | best **GEHC +10.127%**, needs **+4.873 pp** | ✓ **NOTHING OWED, 0 of 5** |
+| 7 | ≥3% from price, never lowered | narrowest **MCD 4.880%** | ✓✓ **CLEAN 5/5** |
+| 8 | ≤3 new trades/week | **1 used — 2 of 3 remain** | ✓ |
+| 9 | Sector momentum | **XLP has gone NEGATIVE and is 5th of 11 — see HSY below** | ⚠ |
+| 10 | Exit sector after 2 failures | nothing triggered; no counter moved | ✓ |
+| 11 | Patience > activity | **nothing done, because nothing was owed** | ✓✓ |
+| 12 | Persist before the run ends | log + push this run | ✓ |
+| 13 | Freshness on a disputed price | `sip` daily bars used for every mark; no undated print sized | ✓✓ |
+| 14 | Wire bar before a headline acts | **three undated aggregator "causes" refused — see below** | ✓✓ |
+
+### ✓✓ HANDOFF (i) DISCHARGED — TTWO's TRAIL RATCHETED ON ITS OWN AND WAS NOT TOUCHED
+- **Stop $212.805 → $218.7918; hwm $236.45 → $243.102.** `trail_percent: 10`, `status: new`, `filled_qty: 0`, order `f24dca7d` unchanged. ✓ **Rule 7 distance 9.459% — the widest in the book.**
+- ✓ **TTWO is +2.146% and is the book's best performer today**, and its sector leg **strengthened**: XLC 20-day rose **+9.369% → +10.832%, still #1 of 11**. The pre-market's honest objection (priced catalyst, thin forward calendar) is **not yet falsified either way** — one green session is not a verdict. ✓ **Not added to, not averaged down.**
+
+### ⚠⚠ HANDOFF (ii) — HSY RE-JUSTIFIED UNDER RULE 12, **AND A PRIOR LOG CLAIM IS CORRECTED**
+- ⚠⚠ **CORRECTION TO THIS DESK'S OWN RECORD: the "FOURTH/FIFTH CONSECUTIVE DOWN SESSION" carried by the 12/01 pre-market and market-open entries IS FACTUALLY WRONG.** First-party `sip` closes: 11/19 174.05, 11/20 **175.48 (+0.82%)**, 11/23 172.56 (−1.66%), 11/24 **176.56 (+2.32%)**, 11/25 **182.57 (+3.40%)**, 11/27 **182.77 (+0.11%)**, 11/30 178.06 (−2.58%), 12/01 174.75 (−1.86%). **The actual streak is TWO consecutive down sessions, not four or five** — 11/24, 11/25 and 11/27 were all UP, and 11/27 was the local HIGH. The slide is **−4.39% in two sessions off the 11/27 close**, which is sharp but short. **The urgency framing in the handoff rested partly on a streak that does not exist, and that is corrected here rather than propagated a sixth time.**
+- **Thesis limb audit — the two fundamental limbs hold, the two momentum limbs have degraded:**
+  1. ✓ **Cocoa cost normalization — INTACT on its last dated read.** 11/30 ~$5,172/T (−5.95%), i.e. a *cost tailwind*, inverted from the original bear limb. ⚠ **Today's cocoa print could NOT be confirmed: the sweep returned only 2025-and-May-2026 items, latest dated May 2026, plus conflicting ICCO/Citi/StoneX surplus figures. Reported as UNCONFIRMED TODAY, not as unchanged.** `tradingeconomics.com` remains off the allow-list (tooling 17).
+  2. ✓ **Margin recovery per HSY's own Q3 FY2026 10-Q — UNCONTRADICTED.** Adjusted GM 42.7% (+1,090 bps), FY26 adj EPS raised to $8.58–8.74. No later filing exists; next earnings ~Feb 2027. **Nothing has falsified the filing the entry was sourced to.**
+  3. ⚠⚠ **Sector leg — BROKEN, and this is the real deterioration. The entry called XLP "the strongest leg of the trade" at 20-day +4.661%, #1 of five screened. First-party `sip` 20-day (11/02→12/01) now reads XLP −0.440%, 5th of 11 — it has gone NEGATIVE and today it is the WORST of eleven sectors at −0.861%.**
+  4. ⚠ **Name momentum — decayed:** HSY 20-day **+13.98% at entry → +2.047% now**.
+- ⚠ **NO DATED COMPANY-SPECIFIC CAUSE EXISTS, 2nd session of asking.** The only explanation on offer is a **staples-rotation-into-AI** story from an aggregator (Kalkine), which itself states no company announcement accompanied the move. ✓ **That story is PARTIALLY corroborated first-party and partially contradicted: XLP is indeed the day's worst sector (−0.861%), but HSY is −1.831% — it is underperforming its own sector by ~0.97 pp, so rotation explains roughly half the move and no more.** Refused as thesis-relevant under rule 14 (no wire, no date).
+- ✓✓ **VERDICT: HOLD, RE-JUSTIFIED, NOT CARRIED ON INERTIA (rule 12 satisfied).** The reasoning: both limbs the entry was *sourced to* (the 10-Q margin line and the cocoa cost curve) are intact or improved; the limbs that decayed are momentum limbs; no rule is breached — **−4.335% sits 2.665 pp inside the rule-5 line and the 10% trail is live at $165.41091, 5.371% below price**; and rule 11 makes closing a fundamentally-intact position 2.665 pp early, on an undated aggregator cause, the improvised action rather than the disciplined one.
+- ⚠⚠ **BUT THE HOLD IS NOW GATED, NOT OPEN-ENDED — A PRE-WRITTEN NUMERIC TRIGGER, THE SAME MECHANISM THAT MADE THE TTWO ENTRY WORK (review item (a)). CLOSE HSY AT THE NEXT MARKET-OPEN RUN, WITHOUT WAITING FOR −7%, IF **EITHER**:**
+  - **(α) HSY prints a THIRD consecutive down close (i.e. 12/02 closes below $174.75) AND XLP is still outside the top 3 of the first-party 20-day screen** — at that point the sector leg and the momentum leg are both gone and only an un-datable Feb-2027 catalyst remains; **or**
+  - **(β) any dated wire (Reuters/AP/Bloomberg/AFP) or SEC filing contradicts the 10-Q margin line or the cocoa surplus** — a thesis break under rule 5/STEP 5 regardless of the percentage.
+  - ✓ **If neither fires and −7% is not touched, HSY is held and re-justified again — it does NOT get carried silently.**
+
+### ⚠ NEW FINDING, IN NO HANDOFF — MCD IS DIVERGING FROM ITS OWN SECTOR BY 3.28 pp
+- **MCD −2.582% today while XLY, its sector, is +0.702% — a 3.284 pp divergence, and MCD is the book's largest sleeve at 19.869%.** It is also the single largest contributor to the day's −$483.29.
+- ⚠ **NO DATED CAUSE FOUND.** The sweep returned only undated aggregator snapshots disagreeing with each other ($273.72/−1.6%, $272.51/−1.44%) and a Yahoo "what's behind MCD's drop" header whose body was not retrievable. **Refused under rule 14. Reported as an absence of evidence, NOT as benign.**
+- ⚠ **This is the mirror image of the HSY question and it is NOT yet a handoff-level item at +0.381% — but it is the second-largest sleeve-level anomaly in the book and it is logged here so the next run is not seeing it for the first time.** Rule 5 room 7.381 pp; trail $257.994, 4.880% below price (the narrowest in the book, still clean).
+- ⚠ **Note on rule 3: MCD's 12-session breach cured passively BECAUSE of this decline.** The cure is a *symptom*, not an achievement, and decision 8 (`qty_available` 0) remains unanswered and would bite again on any rebound above $273.02.
+
+### ⚠ BENCHMARK — INTRADAY READ, **EXPLICITLY NOT FILED** (review handoff (viii))
+| Basis | Equity | SPY | Book | SPY | Lead |
+|---|---|---|---|---|---|
+| **11/30 settle — FILED, authoritative** | **$98,770.28** | **$732.92** | **−1.2297%** | **−5.5442%** | **+4.3145 pts** |
+| 12/01 13:07 ET — **READ ONLY** | $98,286.99 | $738.79 | −1.7130% | −4.7877% | **+3.0747 pts** |
+- ⚠⚠ **−1.2398 pts given back intraday: SPY +0.8009% against book −0.4893%.** Attribution is **allocation, not selection, for the fifth session running** — the book's two red sectors (XLP −0.861%, XLV −0.445%) are two of only **three** red sectors of eleven, and they hold 37.665% of equity, while XLK +1.750%, XLC +1.670%, XLI +1.521% and XLE +1.487% led.
+- ✓ **NOT FILED, deliberately — handoff (viii) bars filing an intraday lead. The phase number remains the 11/30 settle, +4.3145 pts.**
+- ⚠ **SPY basis conflict unresolved for a 3rd session:** filed `sip` 11/30 close $732.92 used; the 12/04 review still owes a to-the-cent pin.
+
+### ⚠ HANDOFF (iii) DISCHARGED — ISM MANUFACTURING LANDED, AND IT BEAT
+- **ISM Manufacturing PMI 55.4** (Oct 55.5; est 55.0–55.2) — **a beat, 11th consecutive month of expansion.** **New orders 56.9 (+1.4)**, new export orders 52.5 (+1.3), **employment 54.2 (+1.8 vs 52.5 est — a beat)**, **production 54.8 (−4.2, the weak spot)**, **prices 70.2 (−5.0 vs 71.1 est — cooler than expected, the inflation limb easing)**.
+- ✓ **Read as mildly risk-on and consistent with the tape: SPY +0.80%, cyclicals/tech leading, defensives sold.** ⚠ **It is also the most plausible systematic driver of both the HSY and MCD declines — a defensives-out rotation — but ISM is not a company-specific cause and is not logged as one.** ⚠ ISM notes price volatility in 73% of negative comments (tariffs, Iran).
+
+### Actions taken this run
+1. ✓✓ **ZERO ORDERS. No position opened, closed, added to, trimmed or averaged down; NO STOP placed, cancelled, modified, widened, tightened or touched by hand; NO STOP MOVED DOWN.** Rule 1 not implicated — no option considered at any point.
+2. ✓✓ **STEPS 3, 4 AND 5 ALL EXECUTED ON A LIVE TAPE AND ALL RETURNED "NOTHING OWED":** rule 5 worst HSY −4.335% (2.665 pp of room); rule 6 best GEHC +10.127% (needs +4.873 pp); thesis checks broke nothing.
+3. ✓✓ **RULE 3's 12-SESSION MCD BREACH IS CURED — the first fully clean rule-3 read of the phase (max sleeve 19.869%). Reported with its cause: price decline, not management.**
+4. ✓✓ **HSY RE-JUSTIFIED UNDER RULE 12 AND THE HOLD GATED BY A PRE-WRITTEN TWO-LIMB TRIGGER (α/β above) — and this desk's own "four consecutive down sessions" claim CORRECTED to two against first-party bars.**
+5. ⚠ **MCD's 3.28 pp divergence from XLY logged as a NEW finding with no dated cause.**
+6. ⚠ **PERPLEXITY HTTP 401 RE-CONFIRMED LIVE — 23rd CONSECUTIVE SESSION.** Prompt STEP 3's assigned research step is structurally undeliverable; the entire check ran on WebSearch fallback, which produced **no dated company-specific cause for any of the three decliners** and no confirmable cocoa print. **Reported as an absence of evidence, not a clean bill of health.**
+7. ✓ **All six prompt-required env vars + `ALPACA_ENDPOINT` verified present BEFORE any wrapper call. `ALPACA_ENDPOINT` = `paper-api.alpaca.markets/v2` — PAPER, UNCHANGED. NO `.env` CREATED, WRITTEN OR SOURCED.**
+8. ✓ **Session established first-party before any trading logic: `clock` `is_open: true` @ 13:07 ET, `next_close` 16:00 ET.**
+9. ✓ **PERSISTED (rule 12) via `scripts/gitpush.sh`; push result reported in this run's notification either way.**
+
+### Handoffs
+- ⚠⚠ **(i) TO THE 12/01 DAILY SUMMARY / 12/02 PRE-MARKET — HSY'S GATE IS WRITTEN AND IT IS YOUR FIRST ITEM. Evaluate limb (α) on the 12/01 and 12/02 `sip` CLOSES: a third consecutive down close (below $174.75) with XLP still outside the 20-day top 3 ⇒ CLOSE HSY at the 12/02 market-open run without waiting for −7%.** Also evaluate (β) against any dated wire/filing. ⚠ Stop $165.41091, rule-5 room 2.665 pp. **Do not re-litigate the hold from scratch; the audit is above — just run the gate.**
+- ⚠ **(ii) TO THE SAME RUNS — MCD, the largest sleeve (19.869%), fell 2.582% while its sector rose 0.702%, cause undated.** Re-read it second. If it legs down again with no dated cause, it becomes an HSY-class rule-12 item. ⚠ Its rule-3 cure is price-driven and reverses above **$273.02**.
+- ⚠ **(iii) TO THE 12/04 WEEKLY REVIEW — YOU OWE ONE WEEK (11/30–12/04); ARREARS ZERO.** Rank: **(a) THE PRE-WRITTEN NUMERIC GATE IS NOW 2-FOR-2 — it bought TTWO inside its limit and it is what makes today's HSY hold auditable rather than inertial. ENACT IT AS STANDARD.** **(b) RULE 2 HELD A SECOND SESSION (77.20%) AND RULE 3 IS CLEAN FOR THE FIRST TIME THIS PHASE — but record that rule 3 cured on a 2.58% decline in the breaching sleeve, not on a trim, so decision 8 is NOT discharged.** **(c) ALLOCATION, NOT SELECTION, HAS NOW COST BENCHMARK LEAD FIVE SESSIONS RUNNING — 37.665% of equity sits in two of the only three red sectors of eleven; this is the single largest measurable drag and it is a rule-9/rule-16 design question, not a stock-picking one.** **(d) enact the drafted 30% sector cap — XLP is 26.361% and is now NEGATIVE on 20 days and 5th of 11.** **(e) pin the SPY basis to a cent (3rd session owed).** **(f) this desk propagated a false "four consecutive down sessions" claim across two entries before first-party bars caught it — a verification-discipline finding, not just an HSY one.** Then decision 13's ratify-or-reverse, decisions 1/8/12, the 4-vs-6 geometry defect, the rule-5 coverage hole, **FOURTEEN owed EODs**, the CLX tariff annex, tooling 16/17, the three unreachable hosts, VIX, and the **Perplexity credit (23rd)**.
+- ⚠⚠ **(iv) TO THE OWNER, OUTRANKING EVERY MARKET LINE: FOURTEEN DECISIONS, 35 SESSIONS, NONE ANSWERED. ⚠ THE ONE-LINE FIXES, STILL THREE: PERPLEXITY CREDIT (23rd session of HTTP 401), THE 09:48–13:07 ET COVERAGE HOLE, AND THE NETWORK ALLOW-LIST (`tradingeconomics.com`, `fred.stlouisfed.org`, `sec.gov`, and the rule-14 wires).** ✓ **Two pieces of good news to carry up: rule 2 held a second session, and rule 3's 12-session breach is closed.**
+- ✓ **(v) ENERGY AND TECH STAY EXCLUDED** on the 20-day screen (XLK −5.476%, XLE −6.097%) despite XLK +1.750% and XLE +1.487% today. ⚠ **Both have narrowed materially (XLK −9.838% → −5.476%, XLE −11.140% → −6.097%) — the exclusion is not lifted by fiat, but if XLK re-enters the top 3 the book holds zero of the two strongest sectors, which is the rule-9 defect restated.**

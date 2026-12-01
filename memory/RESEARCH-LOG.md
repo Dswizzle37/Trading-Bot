@@ -22346,3 +22346,58 @@ Rule 9 re-screened first-party, `sip` daily, 20 sessions to the 11/27 close:
 ### DECISION — **ONE BUY EXECUTED ON A PRE-WRITTEN GATE. NOTHING ELSE TOUCHED.**
 - ✓✓ **TTWO 80 sh @ $236.572375 (order `6b7b13db`) + 10% GTC trail @ $212.688 (order `f24dca7d`, 11 seconds later).** All five gate checks verified live before the order; all fourteen rules computed post-fill.
 - ✓✓ **NO EXISTING STOP WAS PLACED, CANCELLED, MODIFIED, WIDENED, TIGHTENED OR TOUCHED BY HAND. NO STOP MOVED DOWN. Rule 4 is 5/5.** ⚠ **2 of 3 weekly trades remain and none will be forced to use them.**
+
+## 2026-12-01 — MIDDAY ADDENDUM (13:07 ET, market OPEN, next close 16:00 ET)
+
+### Research tooling
+- ⚠ **PERPLEXITY HTTP 401 RE-CONFIRMED ON A LIVE QUERY — 23rd CONSECUTIVE SESSION.** One-line fix at `console.perplexity.ai/project/billing`. **Entire addendum ran on WebSearch fallback.**
+- ⚠ **The fallback produced NO dated company-specific cause for ANY of the three decliners (HSY, MCD, CLX) and NO confirmable cocoa print.** All three sweeps returned undated aggregator quote-snapshots that disagreed with each other. **Refused as thesis-relevant under rule 14; recorded as an absence of evidence, not a clean bill of health.**
+
+### ⚠⚠ ISM MANUFACTURING — THE SESSION'S BINARY LANDED AND IT BEAT (discharges 12/01 market-open handoff (iii))
+| Component | Nov 2026 | Prior | Est | Read |
+|---|---|---|---|---|
+| **Headline PMI** | **55.4** | 55.5 | 55.0–55.2 | ✓ **BEAT, 11th month of expansion** |
+| New orders | **56.9** | 55.5 | — | ✓ +1.4 |
+| New export orders | 52.5 | 51.2 | — | ✓ +1.3 |
+| **Employment** | **54.2** | 52.4 | 52.5 | ✓✓ **BEAT, +1.8** |
+| **Production** | **54.8** | 59.0 | — | ⚠ **−4.2, the weak spot** |
+| **Prices** | **70.2** | 75.2 | 71.1 | ✓ **−5.0, COOLER than est — inflation limb easing** |
+- ✓ **Read as mildly risk-on; the tape agrees.** ⚠ ISM notes price volatility in **73% of negative comments** (tariffs, Iran war).
+- ⚠⚠ **This is the most plausible systematic driver of the book's bad day — a defensives-out rotation on a strong-growth/cooling-prices print. It is NOT a company-specific cause for HSY or MCD and is not logged as one.**
+
+### ⚠⚠ SECTOR TAPE (first-party `sip`, 12/01 intraday) — THE BOOK OWNS TWO OF THE ONLY THREE RED SECTORS
+| Sector | Today | 20d (11/02→12/01) | Rank | Book |
+|---|---|---|---|---|
+| XLK | **+1.750%** | −5.476% | 10 | none — excluded |
+| **XLC** | **+1.670%** | **+10.832%** | **1** | **TTWO 19.669%** |
+| XLI | +1.521% | −0.082% | 3 | none |
+| XLE | +1.487% | −6.097% | 11 | none — excluded |
+| XLY | +0.702% | +2.564% | 2 | MCD 19.869% |
+| XLF | +0.325% | −0.860% | 7 | none |
+| XLU | +0.011% | −0.229% | 4 | none |
+| XLB | +0.010% | −3.382% | 9 | none |
+| **XLV** | **−0.445%** | −1.121% | 8 | GEHC 11.304% |
+| **XLRE** | **−0.767%** | −0.665% | 6 | none |
+| **XLP** | **−0.861%** ⚠ worst | **−0.440%** ⚠ **NEGATIVE** | 5 | **CLX + HSY 26.361%** |
+- ⚠⚠ **ONLY THREE OF ELEVEN SECTORS ARE RED AND THE BOOK HOLDS TWO OF THEM, 37.665% OF EQUITY.** This is the fifth consecutive session in which the benchmark gap is **allocation, not selection** — and it is the finding the 12/04 review should rank first.
+- ⚠⚠ **XLP HAS GONE NEGATIVE ON 20 DAYS (+4.661% #1 at HSY's 11/27 entry → −0.440%, 5th of 11).** The leg HSY's entry called "the strongest leg of the trade" is broken. **Drafted rule 16's 30% sector cap is NOT breached (26.361%) but is now pointed at a negative-momentum sector.**
+- ✓✓ **XLC STRENGTHENED, +9.369% → +10.832%, still #1 — the TTWO sector leg is the book's best and is improving.**
+- ⚠ **XLK and XLE remain 10th/11th and stay excluded — but both narrowed sharply (−9.838%→−5.476%, −11.140%→−6.097%). No exclusion lifted by fiat.**
+
+### HSY — 2nd session asking, cause STILL unnamed and undated
+- ⚠⚠ **PRIOR-LOG CORRECTION: the "four/five consecutive down sessions" claim carried by the 12/01 pre-market and market-open entries is FALSE.** First-party `sip` closes show 11/24 (+2.32%), 11/25 (+3.40%) and 11/27 (+0.11%) were all **UP**, with 11/27 the local high. **The real streak is TWO (11/30 −2.58%, 12/01 −1.86%) and the move is −4.39% in two sessions.**
+- **Only explanation on offer:** a staples-rotation-into-AI story (Kalkine, aggregator), which **itself states no company announcement accompanied the move**. ✓ **Half-corroborated first-party: XLP is the day's worst sector (−0.861%), but HSY is −1.831% — underperforming its own sector by ~0.97 pp, so rotation accounts for roughly half.**
+- ⚠ **Cocoa could NOT be confirmed today** (latest dated item May 2026; ICCO/Citi/StoneX surplus figures conflict; `tradingeconomics.com` off allow-list). **Last dated read stands: ~$5,172/T on 11/30, a cost TAILWIND.**
+- ✓ **The 10-Q limb (adj GM 42.7% +1,090 bps; FY26 adj EPS $8.58–8.74) is UNCONTRADICTED** — no later filing exists, next earnings ~Feb 2027.
+- ✓✓ **Outcome: HOLD, re-justified under rule 12, and the hold GATED by a pre-written two-limb numeric trigger (α: 3rd consecutive down close below $174.75 with XLP still outside the 20-day top 3 ⇒ close at next market-open without waiting for −7%; β: any dated wire/filing contradicting the margin or cocoa limb ⇒ thesis break).** Full audit in TRADE-LOG.
+
+### ⚠ MCD — NEW, in no handoff
+- **−2.582% while XLY is +0.702%: a 3.284 pp divergence in the book's largest sleeve (19.869%), and the day's single largest P&L contributor.**
+- ⚠ **No dated cause.** Sweep returned only conflicting undated snapshots ($273.72/−1.6%, $272.51/−1.44%) and a Yahoo "what's behind MCD's drop today?" header whose body was unretrievable. **Refused under rule 14.** Background coverage is thesis-neutral (value reset, digital/delivery expansion, dividend record; US traffic the stated key test).
+- ⚠ **Rule 3's 12-session breach cured BECAUSE of this fall (20.0839% → 19.869%) — a symptom, not an achievement. Reverses above $273.02.**
+
+### CLX — checked, nothing found
+- **−1.988% today, +7.611% on the trade, 10.354% of equity.** ⚠ **No dated 12/01 item exists**; the sweep's freshest dated price was a **Nov 6** close, with stale Google/Yahoo snapshots conflicting. Analyst backdrop unchanged (18-analyst "Hold", ~$97.69 avg target, MS $94 Equal Weight — i.e. **price $109.43 is above consensus target**, a standing note for decision 1/(e), not a new finding). **Consistent with the XLP sector move; no company-specific cause claimed.**
+
+### Not re-researched this run
+- VIX (no authoritative print; `fred.stlouisfed.org` still off allow-list, 5th session) · oil/Hormuz (book holds zero energy) · after-close earnings CRM/MRVL/OKTA/MDB/CRWD/CREDO (**no position or candidate reports**) · 12/04 payrolls.
