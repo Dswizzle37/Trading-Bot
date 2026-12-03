@@ -22751,3 +22751,148 @@ The screen's base date rolled from 11/02 to 11/03. **XLP's 11/02 close was $90.8
 - ⚠⚠ **(vi) TO THE 12/04 WEEKLY REVIEW — YOU OWE ONE WEEK (11/30–12/04); ARREARS ZERO (last filed: week ending 11/27, verified in `WEEKLY-REVIEW.md`).** Rank: **(a) ⚠⚠ THE RULEBOOK HAS NO RATE RULE, AND THAT IS NOW THE BOOK'S LARGEST UNGOVERNED EXPOSURE — a 25bp hike is >90% priced for 12/09 with the 10y >5%, and 26.4% of equity sits in a bond-proxy sector while the only screen-surviving idea is another one. PROPOSE AN EXPLICIT RATE-REGIME TEST IN RULE 9.** **(b) ✓✓ THE BASE-DATE ARTIFACT FINDING — two-thirds of XLP's 6th→3rd promotion was the calendar, not the tape. ADOPT A STANDING RULE THAT ANY RANK-BASED CLAIM IS DECOMPOSED INTO PRICE EFFECT vs BASE EFFECT BEFORE IT IS FILED. Third verification-discipline catch in three sessions — the pattern is the finding.** **(c) ✓✓ THE SPY PHASE BASIS IS PINNED AT $776.34 AND THE 12/02 TABLE'S $775.9396 IS WITHDRAWN — this debt is CLEARED; ratify the correction and the re-struck history.** **(d) THE STALENESS TEST SHOULD BE PROMOTED FROM PRACTICE TO RULE: it has now disqualified CHTR, CMCSA, NRG, CEG, VST and SRE, and it is the only thing standing between basis B and a book full of broken charts. Codify "target must not exceed the 6-month high by more than X%."** **(e) THE 4-vs-6 GEOMETRY DEFECT IS UNCHANGED AND STILL BLOCKS (a) and (d) — 7.8573% is all a 6th sleeve can have.** **(f) ✓ HSY's COCOA LIMB IS RESOLVED FROM THE 10-Q (hedged, notional halved, H1 average −51% y/y) — RETIRE THE THREE-SESSION SPOT-COCOA CHASE as a misdirected variable.** **(g) BOOK THE MCD DIVIDEND RECEIVABLE ($138.96, pays 12/15).** Then decision 13's ratify-or-reverse, decisions 1/8/12, the rule-5 coverage hole, **SIXTEEN owed EODs**, the drafted 30% sector cap (XLP 26.428%), the CLX tariff annex and $130 takeover rumour, tooling 16/17, the three unreachable hosts, and the **Perplexity credit (27th)**.
 - ⚠⚠ **(vii) TO THE OWNER, OUTRANKING EVERY MARKET LINE: FOURTEEN DECISIONS, 37 SESSIONS, NONE ANSWERED. ⚠ THE ONE-LINE FIXES, STILL THREE: PERPLEXITY CREDIT (27th session of HTTP 401), THE 09:48–13:07 ET COVERAGE HOLE, AND THE NETWORK ALLOW-LIST (`tradingeconomics.com`, `fred.stlouisfed.org`, `sec.gov`, and the rule-14 wires).** ✓✓ **Good news to carry up, and it is real: the 12/02 settle REGAINED +0.74 pts to +3.7767, the SPY basis debt is CLEARED first-party, the HSY gate ran and cleanly failed, HSY's cocoa alarm is resolved by the company's own filing, rules 2/4/5/6/7 are all clean, and the book owns none of today's dislocation.** ⚠⚠ **Bad news: MCD's rule-3 breach is live and uncurable by the desk, the book has NO rule governing the rate exposure that a >90%-priced hike is about to test, and two-thirds of this screen's best-looking improvement was a calendar artifact.**
 - ✓ **(viii) ENERGY AND TECH STAY EXCLUDED** — XLK 11th (−7.048%), XLE 10th (−4.559%). **No exclusion lifted by fiat.**
+
+## 2026-12-03 — MARKET-OPEN ADDENDUM (Day 79, Thursday, fired 09:36 ET / RTH work 09:36–09:42 ET, locked read 09:38 ET, market OPEN, next close 16:00 ET — FULL DAY) — **ZERO ORDERS. ✓✓ THE HEADLINE IS THAT THE RESEARCH LEG *ACTIVELY CONFIRMED* THE PRE-MARKET'S HOLD INSTEAD OF MERELY FAILING TO CONTRADICT IT: JOBLESS CLAIMS CAME IN AT **181,000 — THE LOWEST SINCE MAY 1969** — vs A ~195K POLL, WHICH **STRENGTHENS** THE >90%-PRICED 12/09 HIKE AND THEREFORE STRENGTHENS THE EXACT REASON THE PRE-MARKET DECLINED ITS ONLY SURVIVING IDEA (A RATE-SENSITIVE UTILITY). ✓✓ AND THE PRE-MARKET'S DEMANDED BASE-DATE DISCIPLINE PAID OFF IMMEDIATELY ON A LIVE EXIT TRIGGER: **THE HSY GATE'S OWN SECTOR LIMB FLIPS WITH THE CALENDAR — XLP IS 3rd ON THE SETTLED WINDOW (LIMB FAILS) AND 5th ON THE ROLLED WINDOW (LIMB PASSES), AND THE SHIFT IS −3.252 pp BASE EFFECT AGAINST ONLY −0.916 pp PRICE EFFECT.** ⚠⚠ THE RISK HEADLINE IS AGAINST OUR OWN THESIS: **XLK — THE SECTOR THIS BOOK EXCLUDES AT 11th — IS THE ONLY GREEN SECTOR TODAY (+0.731%), WHILE XLC (#1 ON THE SCREEN, WHERE TTWO SITS) IS THE WORST MAJOR SECTOR AT −1.863% AND TTWO IS −3.904%, MORE THAN DOUBLE ITS PRE-MARKET READ.** ⚠⚠ ONE GENUINELY NEW DEFECT FOUND: **GEHC's LIVE TRAIL IS ONLY 0.835% OF PRICE ABOVE THE POINT WHERE IT SITS *INSIDE* RULE 7's 3% FLOOR, WITH ITS hwm 6.88% AWAY SO IT CANNOT RATCHET OUT — A COVERAGE HOLE, NOT A BREACH.** ⚠ PERPLEXITY HTTP 401 A **28th** CONSECUTIVE SESSION.**
+
+### Session + environment established first-party BEFORE any trading logic
+- ✓ `clock` `is_open: **true**` @ `2026-12-03T09:36:36−05:00`; `next_close` 16:00 ET; `next_open` 12/04 09:30 ET. A live full RTH session.
+- ✓ **ALL ELEVEN ENV VARS RE-VERIFIED PRESENT BEFORE ANY WRAPPER CALL.** **`ALPACA_ENDPOINT` = `https://paper-api.alpaca.markets/v2` — PAPER, UNCHANGED, ASSERTED NOT ASSUMED.** No `.env` exists; none created, written or sourced.
+- ⚠ **PERPLEXITY HTTP 401 RE-CONFIRMED LIVE ON A CONTROL QUERY — 28th CONSECUTIVE SESSION.** Prompt STEP 4's assigned Perplexity analysis/signal step is **structurally undeliverable** and ran on the wrapper's documented WebSearch fallback. **Reported under rule 15 as unfinished assigned work, not silently substituted.** One-line owner fix: `console.perplexity.ai/project/billing`.
+
+### ⚠⚠ A FEED MECHANIC WORTH RECORDING — THE `sip` BAR FEED LAGS ~15 MIN, SO "RTH" AT 09:36 IS PRE-MARKET UNLESS YOU WAIT
+- At 14:38:52Z the latest `sip` **minute** bar for SPY was **14:23:00Z** — i.e. still pre-market, 7 minutes *before* the 14:30Z bell. **A run that read those bars at 09:36 and called them RTH would have confirmed the pre-market gap against pre-market data and recorded a circular confirmation.**
+- ✓ **The run waited for the lag to clear rather than filing the stale read**, then confirmed on the 12/03 `1Day` `sip` partial (SPY `o` 733.10, `n` 54,124 — a genuine RTH open) cross-checked against the IEX `snapshot` `latestTrade` 734.81 @ 14:39:51Z. **Two independent feeds within 10c — the first clean convergence of the phase.**
+- ⚠ **The carried unpinned-denominator defect appeared a 2nd time: `prevDailyBar` reads the 12/02 SPY close as $738.845 against the filed `sip` $738.86 — 1.5c.** Immaterial today; **the 12/04 review still owes the pin.**
+
+### ✓✓ HANDOFF (i) DISCHARGED ON GENUINE RTH `sip` PRINTS — ALL SIX CONFIRMED IN DIRECTION, ONE BLEW OUT
+| Sym | 12/02 close | RTH open | RTH `sip` | n | chg vs 12/02 | pre-market said | verdict |
+|---|---|---|---|---|---|---|---|
+| SPY | $738.86 | 733.10 | **734.71** | 54,124 | **−0.562%** | −0.880% | ✓ CONFIRMED, **gap narrowed** |
+| CLX | $110.16 | 109.45 | 109.55 | 676 | −0.554% | −0.218% | ✓ confirmed, worse |
+| GEHC | $83.32 | 81.74 | 81.92 | 1,724 | −1.680% | −0.900% | ✓ confirmed, worse |
+| HSY | $177.96 | 174.35 | **174.10** | 2,577 | **−2.166%** | −2.068% | ✓ confirmed, slightly worse |
+| MCD | $278.60 | 277.09 | 275.42 | 3,890 | −1.141% | −0.574% | ✓ confirmed, worse |
+| TTWO | $240.29 | 236.24 | **230.91** | 11,672 | **−3.904%** | −1.827% | ⚠⚠ **confirmed and MORE THAN DOUBLED** |
+- ✓✓ **The pre-market's instruction to "re-read, do not pre-position" was correct in substance: five of six marks are worse than the pre-market read, and one is worse by 2.08 pp.** Had any order been sized off the 08:43 marks it would have been mis-sized.
+- ⚠⚠ **TTWO is the day's real deterioration and it is the book's #1-screened sector:** −3.904% on the day, **−2.394% against entry**. ✓ **Rule 5 line $220.0123; its trail sits at $220.221 — $0.21 ABOVE the rule-5 line, so the GTC trail fires *before* the manual cut is owed.** Nothing owed, nothing touched.
+
+### ✓✓ HANDOFF (ii) DISCHARGED — THE HSY GATE **CANNOT** FIRE TODAY, AND THE BASE-DATE CHECK FOUND A DEFECT IN THE GATE ITSELF
+**Limb (α) — three consecutive down `sip` closes from 12/02's $177.96:**
+- First-party `sip`: 11/27 $182.77 → 11/30 $178.06 (DOWN) → 12/01 $175.68 (DOWN) → **12/02 $177.96 (UP — counter reset to 0)** → **12/03 $174.105 (DOWN = #1 of 3).**
+- ✓✓ **THE GATE IS ARITHMETICALLY UNRUNNABLE TODAY. Earliest completion is the 12/08 MARKET-OPEN run (closes 12/03, 12/04, 12/07), exactly as the pre-market handed forward.** Not deferred by preference — barred by its own counter.
+
+**Limb (b) — XLP outside the 20-day top 3 — ⚠⚠ AND THIS IS THE RUN'S REUSABLE FINDING:**
+| Window | XLP 20d | XLP rank | limb (b) |
+|---|---|---|---|
+| **Settled 11/03 → 12/02** (as pre-market) | **+3.058%** | **3rd** | ⚠ **FAILS** (inside top 3) |
+| **Rolled 11/04 → 12/03** (12/03 partial) | **−1.207%** | **5th** | ✓ **PASSES** (outside top 3) |
+- ⚠⚠ **DECOMPOSED BEFORE BEING BELIEVED, per the pre-market's standing demand: price effect (12/03 vs 12/02) −0.916 pp; BASE-DATE effect (11/03 close $88.95 vs 11/04 close $91.94) −3.252 pp. Total −4.168 pp. THE BASE EFFECT IS 3.6× THE PRICE EFFECT.**
+- ⚠⚠ **CONSEQUENCE, AND IT IS A DEFECT IN A LIVE EXIT TRIGGER, NOT A CURIOSITY: THE HSY GATE'S SECTOR LIMB FLIPS FROM FAIL TO PASS ON THE CALENDAR ALONE. The same gate can be made to fire or not fire by choosing a window.** **The 12/08 run MUST state which window it runs limb (b) on and decompose the rank before acting.** Handed forward below.
+- ✓ **Limb (β) clear: no wire-service item and no new filing. HSY's 10-Q cocoa/margin line is uncontradicted and HSY is hedged (the 12/03 pre-market's resolution stands).** Next earnings ~Feb 2027.
+- **VERDICT: HOLD HSY.** ⚠ **But the risk is restated plainly: on the RTH `sip` print HSY is −4.715% with 2.285 pp of rule-5 room — the tightest of the phase, and tighter than the 2.381 pp the pre-market filed.**
+
+### ✓✓ HANDOFF (iii) DISCHARGED TWICE OVER — RULE 3 RE-LINED AT RTH EQUITY, **AND THE REFUSED MCD HEADLINE IS NOW DATED AND RETIRED**
+- **MCD $19,845.00 = 20.3466% of equity. 20% line = $19,506.95. Excess $338.05.** Cure takes **2 shares** (71 sh = 20.0640%, still breached; 70 sh = $19,293.75 = 19.7814% ✓).
+- ⚠ **Re-lined at RTH equity: MCD re-breaches above $270.93/sh — NOT the pre-market's $272.31.** The threshold fell because **equity fell**, not because MCD rose: the breach is being driven by the denominator for a 3rd session.
+- ⚠⚠ **STILL BLOCKED AND NOT ATTEMPTED: `qty_available` = 0 on all five (36th session). Freeing shares means cancelling or reducing trail `1a224b95`, which rule 4 requires to exist and rule 7 forbids moving down. ✓ STOP `1a224b95` NOT PLACED, CANCELLED, MODIFIED, WIDENED, TIGHTENED OR TOUCHED. Decision 8.**
+- ✓✓ **THE RULE-14 REFUSAL IS VINDICATED AND THE ITEM IS NOW RETIRED, NOT LEFT HANGING: the "fresh 52-week low / NEXT plan" story DATES TO THE 2026-09-23 INVESTOR DAY — ~10 WEEKS STALE.** The 52-week low was **$232.05–$234.04** in late September; MCD is $275.42 today. The plan is the **$8.5bn franchisee-support commitment through 2036**; post-event analyst targets were cut to a **$250–$297** range. ✓ **No December-dated MCD wire exists. The pre-market was right to refuse it, and it is not thesis-relevant now.** Rule 14 worked exactly as written.
+
+### ✓✓ HANDOFF (iv) DISCHARGED WITH THE ACTUAL PRINT AND A DATE — AND IT IS THE RUN'S HEADLINE
+- ✓✓ **INITIAL JOBLESS CLAIMS (week ended 11/28): 181,000, −10,000 from a revised 191,000, against a Reuters poll of ~195,000. THE LOWEST SINCE MAY 1969.** Continuing claims **+44,000 to 1.73M** (week ended 11/21); insured unemployment rate **1.1%**; 4-week average **~194,000**, also the lowest of 2026. **Dated 2026-12-03, carried by Bloomberg and Reuters — clears the rule-14 wire bar.**
+- ⚠ **The caveat is reported, not buried: the week contained Thanksgiving and unadjusted claims fell by more than seasonal factors anticipated, so part of the drop is calendar.** Same class of artifact as the XLP base-date effect — flagged by the same discipline.
+- ⚠⚠ **WHY THIS MATTERS AND WHY IT CUTS *FOR* THE PRE-MARKET'S DECISION: a 57-year-low claims print is a HOT labour read six days before an FOMC where a 25bp HIKE is >90% priced. It raises, not lowers, the odds of the hike. The pre-market declined PCG *because* buying a bond proxy into that hike was the wrong trade. Today's print makes that reasoning stronger, not weaker.** **This is the first session of the phase in which the research leg produced an affirmative case for the hold rather than an absence of a case against it.**
+- ⚠ **It also tightens the 12/04 NFP setup against the pre-market's downside tilt:** Challenger's 75,321 November cuts and the ADP revision argued for a disappointment; a 181K claims print argues the other way. **Both are now on record and the 12/04 run inherits a genuinely two-sided binary, not a leaning one.**
+- **ISM SERVICES 10:00 ET (cons 54.6 vs 54.5) lands AFTER this slot — handed to the 13:07 midday run, per the pre-market.**
+
+### ⚠ SECTOR TAPE — RTH `sip`, 12/03 intraday, **AND IT CONTRADICTS THE SCREEN THE BOOK IS BUILT ON**
+| Sector | 12/03 intraday | 20d rank (settled) | Book |
+|---|---|---|---|
+| **XLK** | **+0.731%** ✓ only green | **11th — EXCLUDED** | **none** |
+| XLU | +0.011% | 4th | none |
+| XLE | −0.550% | 10th — excluded | none |
+| XLV | −0.723% | 7th | GEHC 11.095% |
+| XLP | −0.976% | 3rd ⚠ artifact | CLX + HSY 26.541% |
+| MCD/XLY | −1.442% | 2nd | MCD 20.347% |
+| **XLC** | **−1.863%** ⚠ worst major | **1st** | **TTWO 19.044%** |
+| SPY | −0.562% | — | — |
+- ⚠⚠ **STATED AGAINST OUR OWN BOOK: the single excluded sector is the only one up, and the #1-ranked sector is the worst performer. 4 of 5 sleeves are red and the one green sleeve (CLX) is red on the day too — all five are red intraday.** **This is one session and it is NOT a reason to lift an exclusion by fiat (rule 9 is a 20-day momentum rule, not a daily one), but it is recorded as evidence against the screen rather than omitted because it is inconvenient.** ✓ **XLK's 20-day reading is still −7.048%, dead last; no exclusion lifted.**
+- ✓ **Drafted rule-16 30% sector cap NOT breached: XLP 26.541%** (nearest, and it widened from 26.428% as equity fell).
+
+### Account snapshot — LOCKED READ 09:38 ET
+| Field | Value |
+|---|---|
+| Equity | **$97,534.77** |
+| `last_equity` (12/02 settle) | $98,948.91 |
+| Intraday | **−1.4292%** |
+| Long MV | $75,127.78 |
+| Cash | $22,406.99 |
+| **Deployed** | **77.0267%** ✓ in band, **5th consecutive session** |
+| Day trades used | 0 — PDT not implicated |
+
+| Sym | Sh | Entry | Mark | P&L | plpc | % eq | Stop | Stop dist | R5 line | R5 room |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CLX | 93 | $101.690645 | $109.605 | +$736.04 | +7.783% | 10.451% | $100.998 | 7.853% ✓ | $94.5723 | 14.783 pp |
+| GEHC | 132 | $76.43 | $81.980 | +$732.60 | +7.262% | 11.095% | $78.804 | **3.804%** ⚠ | $71.0799 | 14.262 pp |
+| HSY | 90 | $182.72 | $174.375 | −$751.05 | **−4.567%** | 16.090% | $165.41091 | 4.994% ✓ | $169.9296 | **2.433 pp** |
+| MCD | 72 | $270.20 | $275.625 | +$390.60 | +2.008% | **20.347%** ⚠ | $257.994 | 6.327% ✓ | $251.2860 | 9.008 pp |
+| TTWO | 80 | $236.572375 | $232.180 | −$351.39 | −1.857% | 19.044% | $220.221 | 4.629% ✓ | $220.0123 | 5.143 pp |
+- **Total unrealized +$756.80.** ✓✓ **All five `trailing_stop` GTC orders `status: new`, `trail_percent: 10`, `filled_qty: 0` — `441a7ba8` (CLX), `13dd3b34` (GEHC), `5a1ede78` (HSY), `1a224b95` (MCD), `f24dca7d` (TTWO). NO STOP PLACED, CANCELLED, MODIFIED, WIDENED, TIGHTENED OR TOUCHED. NO STOP MOVED DOWN.**
+
+### ⚠⚠ NEW DEFECT FOUND THIS RUN — **RULE 7 HAS A COVERAGE HOLE ON THE *FALLING* SIDE, AND GEHC IS 0.835% FROM IT**
+Rule 7's 3% floor is written as a **placement** constraint. Nothing is being placed, so **this is not a breach.** But the floor is also read in this log as a standing condition, and on a falling tape a *correctly placed* trail walks into it with no rulebook-permitted action available:
+| Sym | Stop | Mark | Dist | Price at which dist = 3.000% | Headroom | hwm (ratchet distance) |
+|---|---|---|---|---|---|---|
+| **GEHC** | $78.804 | $81.920 | **3.804%** | **$81.24** | **0.835%** ⚠⚠ | $87.56 (**+6.88%**) |
+| TTWO | $220.221 | $230.910 | 4.629% | $227.03 | 1.708% ⚠ | $244.69 (+5.97%) |
+| HSY | $165.41091 | $174.105 | 4.994% | $170.53 | 2.098% | $183.79 (+5.56%) |
+| MCD | $257.994 | $275.420 | 6.327% | $265.97 | 3.552% | $286.66 (+4.08%) |
+| CLX | $100.998 | $109.605 | 7.853% | $104.12 | 5.266% | $112.22 (+2.39%) |
+- ⚠⚠ **Below $81.24 GEHC's live stop sits INSIDE the 3% floor. Rule 7 forbids moving it down; rule 4 requires it to exist; and the trail only ratchets on a new hwm, which is 6.88% away. THE DESK WOULD HOLD A STOP INSIDE ITS OWN FLOOR WITH NO PERMITTED ACTION — the same shape as the already-escalated rule-5 coverage hole, and it is 0.835% of price away on the book's narrowest sleeve.**
+- ✓ **Not escalated as a breach and not acted on. Filed as a rulebook gap for the 12/04 review** — and note **GEHC is +7.262% on the trade**, so this is a defect in the *rule*, not a problem with the position.
+
+### Rules gate summary — COMPUTED LIVE ON AN OPEN TAPE AGAINST RTH `sip` PRINTS
+| Rule | Gate | Read | Verdict |
+|---|---|---|---|
+| 1 | NO OPTIONS | zero, none considered at any point | ✓✓ |
+| 2 | 75–85% deployed | **77.0267%** | ✓✓ **5th consecutive session in band** |
+| 3 | ≤20% per position | **MCD 20.3466%** | ⚠⚠ **BREACH — uncurable, decision 8** |
+| 3 | 5–6 positions | **5** | ✓✓ |
+| 4 | Real GTC trail on each | **5/5 `new`, `trail_percent` 10, none touched** | ✓✓ |
+| 5 | Cut at −7% | worst **HSY −4.715%** (RTH `sip`) | ✓ **NO CUT OWED — 2.285 pp, tightest of phase** |
+| 6 | Tighten at +15%/+20% | best **CLX +7.783%**, needs **+7.217 pp** | ✓ **NOTHING OWED, 0 of 5** |
+| 7 | ≥3% from price, never lowered | narrowest **GEHC 3.804%** | ✓ **CLEAN 5/5** — ⚠ see coverage hole above |
+| 8 | ≤3 new trades/week | **1 used (TTWO 12/01, verified `activities FILL`) — 2 remain** | ✓ |
+| 9 | Sector momentum | book owns #1/#2/#3/#7 on the screen | ⚠⚠ **contradicted by today's tape — see above** |
+| 10 | Exit sector after 2 failures | nothing triggered; no counter moved | ✓ |
+| 11 | Patience > activity | **HOLD; two independent grounds to decline the one idea** | ✓✓ |
+| 12 | Persist before the run ends | log + push this run | ✓ |
+| 13 | Freshness on a disputed price | **waited out a ~15-min `sip` lag rather than filing pre-market bars as RTH; every gate struck on RTH prints; two feeds cross-checked** | ✓✓ |
+| 14 | Wire bar before a headline acts | **claims print sourced dated to a wire; MCD item dated to 9/23 and RETIRED; no headline fired any exit** | ✓✓ |
+
+### DECISION — **HOLD. ZERO ORDERS. NOTHING PLACED, CANCELLED OR MODIFIED.**
+- ✓✓ **Nothing is owed by any rule the desk can act on.** The one live breach (MCD rule 3) is uncurable without breaking rule 4 or 7.
+- ✓✓ **PCG — the pre-market's only screen-surviving idea — IS NOT BOUGHT ON TWO INDEPENDENT GROUNDS, and the second is new:** (1) the pre-market declined it on rate timing, **which today's 181K claims print strengthens**; and (2) ⚠ **it FAILS ITS OWN PRE-WRITTEN PRICE GATE — the gate was a live RTH `sip` print ≤ $14.35; PCG printed $14.565–14.62, failing by $0.27.** ✓ **The gate was tested, not quietly dropped.**
+- ✓ **The gap-down is again not a reason to act — but today the composition changed, and that is recorded: the one green sector is the one the book excludes.**
+
+### ⚠ BENCHMARK — **INTRADAY READ, EXPLICITLY NOT FILED**
+| Basis | Equity | SPY | Book | SPY | Lead |
+|---|---|---|---|---|---|
+| Phase base — PINNED | $99,999.98 | **$776.34** | — | — | — |
+| **12/02 SETTLE — AUTHORITATIVE** | **$98,948.91** | **$738.86** | **−1.0511%** | **−4.8278%** | **+3.7767 pts** |
+| 12/03 09:38 ET RTH — **READ ONLY** | $97,534.77 | $734.71 | −2.4652% | −5.3623% | **+2.8971 pts** |
+- ⚠ **Intraday give-back −0.8796 pts.** The book is falling faster than SPY today because **all five sleeves are red while XLK, which it excludes, is green** — the same fact as the sector finding above, expressed in points.
+- ⚠ **Lead still UNDERSTATED by ~0.139 pt** by the MCD dividend receivable — **`activities DIV` since 11/25 still returns `[]`; $138.96 (72 × $1.93) pays 12/15.** Measurement bug, not a market loss.
+
+### Actions taken this run
+- **ZERO orders placed, cancelled or modified. ZERO stops touched. No position opened, closed, added to or trimmed.**
+- Handoffs (i), (ii), (iii), (iv) **all four discharged** — none deferred, none dropped.
+- PCG's pre-written gate **tested live and failed**; recorded as a tested-and-failed gate, not an untested idea.
+
+### Handoffs
+- ⚠⚠ **(i) TO THE 12/03 MIDDAY (13:07 ET) RUN — ISM SERVICES LANDS 10:00 ET (cons 54.6 vs 54.5; one Bloomberg model 53.8), i.e. BEFORE your slot and AFTER this one. LEAD WITH THE ACTUAL NUMBER.** ⚠ **Also re-line MCD rule 3 at midday equity — today's threshold is $270.93/sh and it is moving with the denominator, not with MCD.** **Do not attempt a cure; do not touch `1a224b95`.**
+- ⚠⚠ **(ii) TO THE SAME RUN — WATCH TTWO AND GEHC, FOR DIFFERENT REASONS.** TTWO is **−3.904%** on the day at 19.044% of equity; its trail ($220.221) sits **$0.21 above** its rule-5 line, so the stop fires first and **no manual cut is owed above $220.01**. GEHC is **0.835% of price from having its trail sit inside rule 7's 3% floor ($81.24)** — **if it prints below $81.24, FILE IT AS A COVERAGE-HOLE OCCURRENCE AND DO NOT MOVE THE STOP.**
+- ⚠⚠ **(iii) TO THE 12/08 MARKET-OPEN RUN — THE HSY GATE IS LIVE AGAIN THAT DAY AND ITS SECTOR LIMB IS DEFECTIVE. Limb (α): THREE consecutive down `sip` closes from 12/02's $177.96 — 12/03 is #1 ($174.105); 12/04 and 12/07 complete it. Limb (b): XLP outside the 20-day top 3 — ⚠⚠ THIS FLIPS WITH THE WINDOW (3rd settled 11/03→12/02, 5th rolled 11/04→12/03), AND THE SHIFT IS −3.252 pp BASE EFFECT vs −0.916 pp PRICE EFFECT. YOU MUST STATE WHICH WINDOW YOU RUN IT ON AND DECOMPOSE THE RANK BEFORE ACTING. Do not let a calendar artifact fire an exit.** ✓ Limb (β) clear.
+- ⚠⚠ **(iv) TO THE 12/04 PRE-MARKET — NFP 08:30 ET, AND THE BINARY IS NOW GENUINELY TWO-SIDED, NOT TILTED. LEAD WITH THE ACTUAL NUMBER.** Est +90K after +165K; unemployment 4.1%. **Downside: Challenger 75,321 November cuts, October ADP revised 86K → 67K. Upside, NEW TODAY: claims 181,000, lowest since May 1969.** Report both; do not inherit the pre-market's downside lean as settled.
+- ⚠⚠ **(v) TO THE 12/04 WEEKLY REVIEW — YOU OWE ONE WEEK (11/30–12/04); ARREARS ZERO.** Added to the pre-market's rank: **(a-new) ⚠⚠ RULE 7 HAS A FALLING-SIDE COVERAGE HOLE — a correctly placed trail walks inside the 3% floor with no permitted action (rule 7 forbids lowering, rule 4 forbids removing, the hwm is too far to ratchet). GEHC IS 0.835% FROM IT. This is the second coverage hole of the same shape after the rule-5 one; propose explicit language for a trail that falls inside the floor.** **(b-new) ⚠⚠ THE BASE-DATE ARTIFACT IS NO LONGER A MEASUREMENT NICETY — IT NOW DEMONSTRABLY FLIPS A LIVE EXIT TRIGGER (the HSY gate's XLP limb, 3rd vs 5th). Promote the decomposition from practice to a hard rule, and require any rank-based GATE to name its window.** **(c-new) ✓✓ THE MCD RULE-14 ITEM IS CLOSED: dated to the 2026-09-23 investor day, ~10 weeks stale, retired. Rule 14 worked; ratify and close it.** **(d-new) ⚠⚠ TODAY'S TAPE IS EVIDENCE AGAINST THE SCREEN — the excluded XLK was the only green sector and the #1-ranked XLC the worst. One session proves nothing, but rule 9's 20-day window has now disagreed with the daily tape repeatedly; consider whether rule 9 needs a shorter confirmation leg.** Then the pre-market's (a)–(g): the **missing rate rule** (largest ungoverned exposure, 26.541% in XLP into a >90%-priced hike), the pinned SPY basis **$776.34** (⚠ `prevDailyBar` 1.5c variance seen again — **pin the denominator**), the staleness test → rule, the **4-vs-6 geometry defect**, HSY's cocoa limb retired, the **MCD dividend receivable ($138.96, pays 12/15)**. Then decision 13's ratify-or-reverse, decisions 1/8/12, the rule-5 coverage hole, **SIXTEEN owed EODs**, the drafted 30% sector cap, the CLX tariff annex and $130 takeover rumour, tooling 16/17, the three unreachable hosts, and the **Perplexity credit (28th)**.
+- ⚠⚠ **(vi) TO THE OWNER, OUTRANKING EVERY MARKET LINE: FOURTEEN DECISIONS, 38 SESSIONS, NONE ANSWERED. ⚠ THE ONE-LINE FIXES, STILL THREE: PERPLEXITY CREDIT (28th session of HTTP 401 — the prompt's own STEP 4 has never once run as written), THE 09:48–13:07 ET COVERAGE HOLE, AND THE NETWORK ALLOW-LIST (`tradingeconomics.com`, `fred.stlouisfed.org`, `sec.gov`).** ✓✓ **Good news, and it is real: all four handoffs discharged; the research leg produced an AFFIRMATIVE case for the hold for the first time this phase; the refused MCD headline is now dated and retired; PCG's gate was tested and failed on its own terms; rules 2/4/5/6/7 all clean; deployed in band a 5th session.** ⚠⚠ **Bad news: equity −1.43% intraday with all five sleeves red and the excluded sector the only green one; the lead gave back −0.88 pt; MCD's breach is live and uncurable; a SECOND rulebook coverage hole was found 0.835% from being live; and a live exit trigger was shown to flip on a calendar artifact.**
+- ✓ **(vii) ENERGY AND TECH STAY EXCLUDED** — XLK 11th (−7.048% / 20d), XLE 10th (−4.559%). ⚠ **XLK was today's only green sector; recorded, NOT acted on. No exclusion lifted by fiat.**
