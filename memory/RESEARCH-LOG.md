@@ -23212,3 +23212,92 @@ TTWO was the only position moving sharply (−4.145%, low **$226.16**, ~5× its 
 - ✓ **No stop touched, placed, cancelled, modified or moved. Rule 1 not implicated at any point.**
 - ✓ **No thesis broken. One degrading thesis (TTWO) improved without being declared fixed. One move logged as an unexplained hypothesis rather than dressed up as a catalyst (HSY).**
 - ✓✓ **And the positive reason, stated plainly: the book holds the top three sectors of eleven, every sleeve is green on the day, unrealized is +$2,866, the lead is +5.0076 pts read-only — the widest of the phase — and the one legal trade available would have made the book's risk profile WORSE by a mechanism this run can name precisely. There is nothing here a trade would improve.**
+
+## 2026-12-04 — AFTERNOON ADDENDUM (Midday scan, Day 80, Friday, fired 13:06 ET, locked reads 13:06–13:14 ET, market OPEN, 2h54m to the 16:00 ET bell) — **DECISION: HOLD. ZERO ORDERS. NOTHING STAGED. NO STOP TOUCHED.**
+
+### ✓✓ THE LEAD: BOTH MORNING HANDOFFS DISCHARGED, AND HANDOFF (i) RESOLVES A DEFECT FOUR RUNS CALLED UNSOLVED
+- ✓✓ **CLX's rule-6 tighten is NOT triggered — +11.879% plpc, needing +3.121 pp; trigger price $116.9435 against a $113.77 mark and a $114.63 session high, so it is $3.173 (2.789%) away.** Nothing owed; `441a7ba8` not touched.
+- ✓✓ **AND THE "NO WORKED-OUT LEGAL SEQUENCE" CLAIM — CARRIED AS A LIVE OPERATIONAL GAP BY FOUR CONSECUTIVE RUNS — IS NOW FALSE, WORKED OUT HERE, AND IT IS FULLY LEGAL:** at the trigger CLX prints $116.9435, which **ratchets the hwm above its stale $114.63**, so the 10% stop rises to **$105.2491**; a 7% trail placed at that price lands **$108.7575**. That is **+$3.5084 ABOVE the ratcheted 10% stop and +$5.5905 above today's live $103.167 — rule 7's never-move-down limb is satisfied, not strained** — and it sits **exactly 7.000% below price, 4.000 pp clear of the 3% floor.** `qty_available` 0 is **not** a blocker: cancelling `441a7ba8` releases all 93 shares, and the replace follows. **SEQUENCE, READY TO EXECUTE ON TRIGGER: (1) `cancel 441a7ba8` (2) `order '{"symbol":"CLX","qty":"93","side":"sell","type":"trailing_stop","trail_percent":"7","time_in_force":"gtc"}'`.** This is the same arithmetic the 11/27 pre-market used to retire the rule-6/7 "trap" on GEHC; it generalises, and the gap was a counterfactual again.
+- ✓✓ **HANDOFF (ii) DISCHARGED AND THE TWO METRICS AGREE ON #1 FOR THE FIRST TIME IN THREE SESSIONS — the disagreement that made the desk "pick wrong" on 12/03 is resolved, not finessed:**
+
+| sym | stop dist % | daily range % | dist ÷ range | rank (dist) | rank (÷range) |
+|---|---|---|---|---|---|
+| **TTWO** | **3.627** | 2.814 | **1.289** | **1st** | **1st** |
+| GEHC | 6.320 | 2.642 | 2.392 | 2nd | 2nd |
+| HSY | 7.751 | 2.057 | 3.768 | 3rd | 3rd |
+| MCD | 8.936 | 1.097 | 8.146 | 4th | 5th |
+| CLX | 9.320 | 1.432 | 6.508 | 5th | 4th |
+
+- ⚠⚠ **TTWO IS THE WATCH NAME ON BOTH BASES AND IT IS THE TIGHTEST READ OF THE WEEK: 3.627% of distance is only 0.627 pp of room above rule 7's floor, and its own session range is 2.814% — i.e. ONE range of further downside puts the stop inside the floor.** Ranks 4/5 swap between bases but the top three are identical, so **the metric choice no longer changes any decision.**
+
+### ⚠⚠ THE TAPE: THE MORNING'S ROTATION HELD, BUT SPY DETERIORATED 2.5× AND THE BOOK STILL WIDENED ITS SPREAD
+- **SPY −1.5490% (727.73 vs the 12/03 settle 739.18)** against **−0.6061% at 09:41 ET** — the selloff is **2.56× deeper** than the morning read. **The book is +0.6850% (equity $98,908.46 vs `last_equity` $98,235.50, +$672.96).**
+- ✓✓ **DAILY SPREAD +2.2341 pp, WIDER THAN THE MORNING'S +2.0399 pp DESPITE THE BOOK GIVING BACK $735.54 FROM ITS 09:41 $99,644.00.** The give-back was real and is not hidden; the spread widened anyway because SPY fell faster.
+- ✓✓ **PHASE LEAD +5.1699 pts** (book −1.0915% vs SPY −6.2614%; phase basis equity $100,000.00, SPY $776.34 2026-08-14, the verified `sip` close). **New phase-widest on a read-only basis, from +5.0076 at 09:41 and +3.0221 at the 12/03 settle — +2.1478 pt on the day.** ⚠ **READ-ONLY, NOT FILED — the EOD owns the settle.** ⚠ Still understated ~0.1390 pt by the MCD dividend receivable ($138.96, pays 12/15; `activities DIV` re-checked, still `[]`).
+- ✓✓ **RULE 9 CONFIRMED A SECOND TIME TODAY, AND THE EXCLUSION DEEPENED ITS VINDICATION: XLK is LAST of eleven at −3.8900%, WORSE than the −2.998% read at 09:41, and it trails the next-worst (XLI −0.813%) by 3.077 pp.** Book sleeves: **XLV +1.3480% (1st), XLP +1.0087% (2nd)**, XLC −0.3129% (7th), XLY −0.6956% (9th). Ranks: XLV, XLP, XLRE +0.763, XLB +0.661, XLE −0.095, XLF −0.300, XLC, XLU −0.347, XLY, XLI, XLK. **Two of eleven sectors are held at 1st and 2nd; the two excluded ones are 5th (XLE) and 11th (XLK).**
+- ⚠ **Honest qualification: XLC (7th) and XLY (9th) are now BELOW the median sector, so the morning's "top three of eleven" no longer holds — it is "top two, plus two mid-to-low."** The book's 38.86% in XLC+XLY is not riding momentum this session.
+
+### ✓ RESEARCH — ONE GENUINELY NEW DATED DRIVER THE MORNING DID NOT HAVE
+- ✓✓ **THE INTRADAY DETERIORATION HAS A NAMED, 12/04-DATED CAUSE: a Wall Street Journal report that OpenAI's revenue growth has STALLED, which hit AI/chip names after the bell-time read was taken.** Corroborated across three independent outlets dated 12/04 (24/7 Wall St. "OpenAI's Big Whiff Rattles Tech Stocks"; a Nasdaq-100 −2.11% futures read on "AI jitters"; an AP-sourced relay of Nasdaq −1.1% in the first 45 minutes with the Dow +0.3%). **This is the mechanism behind our own first-party XLK −3.8900% and it is NOT a rate story — it is an AI-earnings story.**
+- ✓ **Macro re-confirmed dated 12/04:** November payrolls **−6,000 vs ~+90,000 expected**, unemployment **4.0%**. ⚠ **A DISAGREEMENT IS RECORDED RATHER THAN SMOOTHED: the morning logged "higher Treasury yields" as a driver; today's sources say the weak print pulled yields LOWER (10-yr ~5.1% at Thursday's close) and that traders PARED bets on hikes beyond next week's.** One source still prices **92.1%** for +25bp vs the morning's 92.6% TokenPost relay. **Neither is wire-grade, both are market-implied, and nothing in this book turns on the difference — the 12/09 hike is priced >90% on every read.** Not escalated, not resolved by guess.
+- ⚠⚠ **TTWO's 12/03 DROP NOW HAS A DATED CANDIDATE CAUSE AFTER THREE RUNS FILED IT AS UNEXPLAINED — AND RULE 14 STOPS IT FROM COUNTING: a 12/03-dated aggregator piece (`api.finexus.net`) reports a major bank cutting TTWO from Buy to Neutral on "post-GTA VI fatigue" and slowing online growth, with a second piece calling the selloff an over-reaction ($3.79bn day-one GTA VI retail, 53mn first-week units, consensus target ~$292.30).** **REFUSED as thesis-relevant: no wire, and `finexus` is an aggregator. Logged as the leading HYPOTHESIS for the 12/03 move, nothing more.** ✓ **It also cuts the right way — it is bearish, and rule 14 bars it from firing an exit; no exit trigger is live on TTWO regardless (−3.408%, 3.592 pp of room).**
+- ⚠ **RULE 13 APPLIED AND IT OVERTURNED A THIRD-PARTY NUMBER: a Yahoo relay claims TTWO −4.8% "today." First-party `bars 1Day sip` puts TTWO at −0.301% on 12/04 (o 229.41 / h 234.17 / l 227.74 / c 228.53, vol 1,034,858) — the −4.8% is the 12/03 session being relayed as current. First-party wins.**
+- ⚠ `perplexity.sh` **HTTP 401 for a 32nd CONSECUTIVE SESSION** — the scheduled prompt's step 3 ("Use Perplexity to analyze market conditions") has **never once run as written**. Reported under rule 15, not silently substituted; entire sweep on WebSearch fallback. **One owner action fixes it: add credit at `console.perplexity.ai/project/billing`.**
+- ⚠ **No HSY-, CLX-, MCD- or GEHC-specific 12/04-dated item surfaced.** HSY's unexplained 12/04 strength (+1.328%, down from +2.967% at 09:41) stays a HYPOTHESIS. `sec.gov` still blocked, 3rd consecutive session.
+
+### Account + positions (locked read 13:06–13:14 ET)
+- **Equity $98,908.46**; long MV $76,501.47 + cash $22,406.99 = **$98,908.46 ✓ reconciles to the cent.** **Deployed 77.3457% ✓ IN BAND, 9th consecutive session. 5 positions.** `daytrade_count` absent (32nd session), moot — zero sells.
+- **Total unrealized +$2,130.49**, down from +$2,866.03 at 09:41. **Three sleeves green on the day (GEHC +1.692%, CLX +1.589%, HSY +1.328%), MCD +0.822%, TTWO −0.301%** — four of five still green, TTWO the only red and it faded from +2.038%.
+- ✓✓ **All five stops `trailing_stop` GTC `trail_percent` 10, `status: new`, `filled_qty: 0`. NONE touched, NONE moved, NONE considered for movement. hwm unchanged from the morning on all five (CLX $114.63, GEHC $87.56, HSY $183.79, MCD $286.66, TTWO $244.69) — no name made a new high after 09:41.** ⚠ `qty_available` 0 on all five (40th session) — **and this run proves it is not load-bearing for a rule-6 tighten.**
+
+### Rules gate summary — COMPUTED LIVE ON AN OPEN TAPE
+| Rule | Read | Verdict |
+|---|---|---|
+| 1 NO OPTIONS | zero, none considered | ✓✓ |
+| 2 deployed | **77.3457%** | ✓✓ 9th session in band |
+| 3 ≤20%/position | **MCD 20.6234%**, excess $616.90 | ⚠⚠ **BREACH, UNCURABLE — decision 8** |
+| 3 count | 5 | ✓✓ |
+| 4 GTC trail each | 5/5 `new`, untouched | ✓✓ |
+| 5 cut at −7% | worst **TTWO −3.408%**, room **3.592 pp** | ✓✓ **NO CUT OWED** |
+| 6 tighten +15/+20 | best **CLX +11.879%**, needs **+3.121 pp** | ✓ **NOTHING OWED, 0 of 5** |
+| 7 ≥3% from price | narrowest **TTWO 3.627%**; at today's low 3.033% | ✓ **CLEAN 5/5, but TTWO by 0.627 pp** |
+| 8 ≤3 new trades/wk | **1 used** (TTWO 12/01) — 2 remain | ✓ |
+| 9 sector momentum | **XLV 1st, XLP 2nd; excluded XLK LAST by 3.08 pp** ⚠ XLC 7th, XLY 9th | ✓ |
+| 10 exit after 2 failures | no counter moved | ✓ |
+| 11 patience > activity | HOLD; no legal add improves the book | ✓✓ |
+| 12 persist | log + push this run | ✓ |
+| 13 freshest/first-party wins | **Yahoo TTWO −4.8% OVERTURNED on `bars sip`** | ✓✓ |
+| 14 wire bar | **TTWO downgrade REFUSED (aggregator, no wire)** | ✓✓ 5-for-5 this week |
+
+### ⚠⚠ RULE 3 — MCD's BREACH WIDENED AGAIN, AND YESTERDAY'S "NARROWING" IS CORRECTLY RE-READ AS DRIFT
+- ⚠⚠ **MCD 20.6234%, excess $616.90.** Line, solved self-referentially: **0.25 × (equity − MCD MV) ÷ 72 = 0.25 × $78,506.87 ÷ 72 = $272.5934/sh** against a $283.31 mark. Naive 20% × equity ÷ 72 gives **$274.7457 — overstating by $2.1523**, in line with the five-session 40c→$2.03 band and **confirming the error is a function of the book, never a constant.**
+- ⚠ **Breach 20.5424% → 20.6234% (+0.081 pp) — WIDER, undoing the morning's first improvement in five sessions.** ✓✓ **The morning's own framing is vindicated by this reversal: it recorded the narrowing as DRIFT, not a cure, and said "it can reverse tomorrow." It reversed in four hours.** Mechanism: equity fell 0.7391% while MCD fell only 0.0177%.
+- ✓✓ **NO CURE ATTEMPTED, `1a224b95` NOT TOUCHED.** Cure needs ~2.2 sh; a fresh 10% trail at $283.31 lands **$254.979 — $3.015 BELOW** the ratcheted $257.994, which rule 7 forbids. **Structurally uncurable, carried, 6th session.**
+
+### Trade ideas — **ZERO LEGAL, AND THE ONE LEGAL AT 09:41 IS NOW ILLEGAL ON ITS OWN ARITHMETIC**
+1. ⚠⚠ **THE MORNING'S 88-SHARE GEHC ADD IS NO LONGER EVEN REACHABLE: at $84.12 it costs $7,402.56 and takes deployed to 84.8268% — still inside 85% — BUT the no-per-lot-stop defect is unchanged and now worse (a fresh 10% trail lands $75.708, **$3.096 BELOW** the live $78.804), and the blended cut line still rises $71.080 → $73.925.** **DECLINED on the same named mechanism, not on patience.**
+2. ⚠ **ADD TO CLX — DECLINED: takes XLP to 34.5134%, breaching the drafted 30% sector cap by 4.51 pp.** Unchanged from 09:41.
+3. ⚠ **ADD TO MCD — FORBIDDEN, already in rule-3 breach and the breach widened today.**
+4. ⚠ **6th SLEEVE — DECLINED, geometry unchanged: rule 2's ceiling leaves $7,570.72 = 7.654% of equity against rule 3's 20% permission. The 4-vs-6 defect, 3rd consecutive session.**
+- ⚠⚠ **THE CAPITAL-DEPLOYMENT TRAP IS RE-CONFIRMED ON A THIRD CONSECUTIVE SESSION AND ITS TWO LIMBS NOW HAVE A SHARED ROOT: both the geometry defect and the no-per-lot-stop defect bind because rule 4's stop is written PER-POSITION while rules 2/3 are written PER-EQUITY. Decision item for the owner; this desk will not self-amend rule 4.**
+
+### Risk Factors
+- ⚠⚠ **TTWO is the live operational risk: 18.4825% of equity, stop 3.627% away with only 0.627 pp of room above rule 7's floor, #1 on the coverage-hole watch on BOTH metrics, its 12/03 drop explained only by a refused aggregator downgrade, and its sector 7th of eleven.** **If its stop is overtaken from above, this rulebook still has no legal move — that defect is real, rare and transient (confirmed 12/03 only) and it is TTWO's to trigger.**
+- ⚠⚠ **12/09 FOMC in three trading days, >90% priced for +25bp on every read. Direct headwind to 27.0134% of the book (XLP, a bond proxy) with HSY adding short-term borrowings into it.**
+- ⚠⚠ **MCD in a live, structurally uncurable rule-3 breach for a 6th session, widened today.**
+- ⚠⚠ **The AI-earnings driver is NEW and it is not a rate story — if the OpenAI revenue-stall read broadens into a growth scare, defensives stop being a hiding place and this 100%-long book has no hedge.** Today's +2.23 pp spread is one session of rotation, not a structural edge.
+- ⚠ **Research tool dead 32 sessions; `sec.gov` and `cmegroup.com` unreachable; 14 owner decisions unanswered 41 sessions.**
+
+### Decision
+**HOLD. ZERO ORDERS. NOTHING STAGED. NO STOP PLACED, CANCELLED, MODIFIED OR MOVED.**
+- ✓✓ **No cut owed** (rule 5 worst TTWO −3.408%, 3.592 pp of room).
+- ✓✓ **Nothing to tighten** (rule 6 best CLX +11.879%, $3.173 from its trigger) — **and if it triggers, the sequence is now written out, checked against rule 7 on both limbs, and ready.**
+- ✓ **No thesis broke intraday.** TTWO degraded further on rank and gained a refused bearish candidate cause; neither reaches an exit trigger, and rule 14 bars the aggregator from firing one.
+- ✓✓ **The positive case, plainly: the book is +0.6850% into a −1.5490% tape, four of five sleeves green, the spread widened to +2.2341 pp even as the book gave back $735, the phase lead is a read-only phase-widest +5.1699 pts, deployment is in band a 9th session, all five stops are live and untouched, and the excluded sector is last of eleven by 3.08 pp. Nothing a trade would improve.**
+
+### Handoffs
+- ⚠⚠ **(i) TO THE 12/04 DAILY SUMMARY / EOD (16:00+ ET) — FILE THE 12/04 SETTLE, AND THREE NUMBERS ARE OWED BY NAME.** **(a) The settle read from `bars 1Day sip`, NOT inherited from this run's $98,908.46 or SPY $727.73.** **(b) Whether TTWO's low breached rule 7's floor at any point after 13:14 ET — its intraday low was $227.74 = 3.033% of distance, i.e. 0.033 pp from the floor, so this is a LIVE question and not a formality.** **(c) Whether CLX closed above $116.9435 (rule-6 trigger) and whether HSY closed above $176.96 (the gate's limb-α line — it is $2.42 above it at $179.38, so an up-close resets the counter to 0 of 3). EIGHTEEN EODs are owed.**
+- ⚠⚠ **(ii) TO THE 12/04 WEEKLY REVIEW (Friday PM) — YOU OWE ONE WEEK (11/30–12/04), ARREARS ZERO (11/27 filed). RANK, REVISED BY THIS RUN'S EVIDENCE: (a) THE CAPITAL-DEPLOYMENT TRAP, AND ITS NEWLY-NAMED SHARED ROOT — rule 4 is per-POSITION while rules 2/3 are per-EQUITY, which is why the geometry and no-per-lot-stop defects do not fix separately. (b) RULE 3's UNCURABLE MCD BREACH, 6th session, widened. (c) ⚠ REWRITE, DO NOT RE-ESCALATE, the rule-9 "inversion" item — the morning falsified it and this run's XLK −3.89% deepened the falsification. (d) ✓ CLOSE the rule-6/7 "no legal sequence" item — solved in full here. (e) ✓ CLOSE the SPY-basis pin at $739.18/12-03 and $776.34/08-14.**
+- ⚠⚠ **(iii) TO THE 12/07 PRE-MARKET — TTWO IS THE ONE NAME TO OPEN ON: re-rank the coverage-hole watch on settled closes and state whether its distance survived the 12/04 close; and re-query the Buy→Neutral downgrade RESTRICTED TO WIRES WITH A DATE, because if a wire carries it, it becomes thesis-relevant on 18.48% of equity.**
+- ⚠⚠ **(iv) TO THE OWNER, OUTRANKING EVERY MARKET LINE: FOURTEEN DECISIONS, 41 SESSIONS, NONE ANSWERED. FOUR ARE ONE-LINE FIXES: (1) PERPLEXITY CREDIT — 32nd session of HTTP 401, and the scheduled prompt's own step 3 has never run as written; (2) NETWORK ALLOW-LIST, `sec.gov` above all — 3rd session costing a primary source on a held name; (3) RULE 4's PER-LOT STOP AMENDMENT — the root of the deployment trap, and this desk will not self-amend it; (4) THE RULE-3 CURE AUTHORISATION (decision 8) — the breach is in its 6th session and cannot be fixed legally.**
+- ✓ **(v) ENERGY AND TECH STAY EXCLUDED** — XLK LAST of eleven at −3.8900% (deteriorating from −2.998% at 09:41), XLE 5th at −0.0948%. **No exclusion lifted by fiat; none needed lifting.**
