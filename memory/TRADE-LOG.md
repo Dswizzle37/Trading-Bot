@@ -6875,3 +6875,153 @@ https://console.perplexity.ai/project/billing","type":"insufficient_quota","code
 - ⚠⚠ **(ii) TO THE 12/04 WEEKLY REVIEW — one week owed (11/30–12/04), arrears zero. Rank: (a) the capital-deployment trap and its newly-named shared root (rule 4 is per-POSITION, rules 2/3 are per-EQUITY); (b) rule 3's uncurable MCD breach, 6th session; (c) REWRITE the rule-9 "inversion" item, do not re-escalate; (d) CLOSE the rule-6/7 "no legal sequence" item — solved here; (e) CLOSE the SPY-basis pin.**
 - ⚠⚠ **(iii) TO THE 12/07 PRE-MARKET — open on TTWO: re-rank the coverage-hole watch on settled closes, and re-query the Buy→Neutral downgrade RESTRICTED TO WIRES WITH A DATE. A wire makes it thesis-relevant on 18.48% of equity.**
 - ⚠⚠ **(iv) TO THE OWNER — FOURTEEN DECISIONS, 41 SESSIONS, NONE ANSWERED. Four one-line fixes: Perplexity credit (32nd session of 401); the network allow-list (`sec.gov`); rule 4's per-lot-stop amendment (root of the deployment trap — this desk will not self-amend it); the rule-3 cure authorisation (decision 8).**
+
+## 2026-12-07 — MARKET OPEN (Day 81, Monday, fired 09:36 ET, RTH work 09:36–09:41 ET, locked reads 09:36–09:41 ET, market OPEN, next close 16:00 ET — FULL DAY) — **ZERO ORDERS PLACED, CANCELLED OR MODIFIED. ✓✓ BOTH PRE-MARKET GATES DISCHARGED, AND THE HEADLINE IS THAT GATE (b) CROSSED AND THE CURE IT WAS SUPPOSED TO UNLOCK IS *STILL FORBIDDEN* — THE PRE-MARKET PINNED A FIXED NUMBER ($286.66) TO A MOVING hwm, AND MCD'S PRINT RATCHETED THE hwm TO $288.26 IN THE SAME MOTION THAT CLEARED THE GATE. ⚠⚠ SECOND FINDING, AND IT CUTS AGAINST THIS DESK'S OWN FILED RECOMMENDATION: THE PRE-MARKET MADE TWO DECLINES ON TWO DIFFERENT GROUNDS AND THE TAPE GRADED THEM OPPOSITELY — THE *ARITHMETIC* DECLINE (NOC, ON R:R) WAS WRONG, NOC IS **THE ONLY GREEN INDUSTRIAL OF NINE (+0.499%)**, WHILE THE *THESIS* DECLINE (ETN, ON AI-SUPPLY-CHAIN REASONING) WAS RIGHT AND EMPHATICALLY SO — **ETN −4.082%, VRT −7.073%, GEV −7.062%, CAT −3.067%.** ✓✓ THIRD: XLC IS TODAY'S #1 SECTOR (+2.120%) AND THE 11/30 "MASK" IS **INVERTED** — TELECOM/CABLE IS **6 OF 6 GREEN, avg +2.104%**, STATISTICALLY IDENTICAL TO THE AI-COMPLEX'S +2.088%. THERE IS NO MASK TODAY. ⚠⚠ AND THE PRE-MARKET'S STATED MECHANISM IS CONTRADICTED: THE MONEY LEAVING NVDA (−8.117%) IS **NOT** LIFTING INDUSTRIALS — XLI IS **9th OF 11 AT −1.401%** BECAUSE XLI IS WHERE THE AI-CAPEX TRADE LIVES. ⚠ PERPLEXITY HTTP 401 A **34th** CONSECUTIVE SESSION.**
+
+### Trades
+- **NONE.** No position opened, closed, added to or trimmed. No stop placed, cancelled, modified, widened, tightened or moved down by hand. Rule 1 (**NO OPTIONS**) not implicated at any point — common stock only, nothing considered, `options_approved_level: 3` is unused broker configuration.
+
+### Session + environment established first-party BEFORE any trading logic
+- ✓ **All ELEVEN env vars required by the scheduled prompt verified present** before any wrapper call: `ALPACA_API_KEY`, `ALPACA_SECRET_KEY`, `ALPACA_ENDPOINT`, `ALPACA_DATA_ENDPOINT`, `PERPLEXITY_API_KEY`, `PERPLEXITY_MODEL`, `RESEND_API_KEY`, `NOTIFY_FROM`, `NOTIFY_TO`, `GH_TOKEN`, `GH_REPO`. **None missing; no step-1 email alert owed.**
+- ✓ **`ALPACA_ENDPOINT` = `https://paper-api.alpaca.markets/v2` — PAPER, ASSERTED NOT ASSUMED, UNCHANGED, NOT TOUCHED.** No `.env` exists in the repo; none created, written or sourced.
+- ✓ **Session confirmed first-party:** `clock` → `is_open: true`, `timestamp 2026-12-07T09:36:51-05:00`, `next_close 2026-12-07T16:00:00-05:00` — a genuine FULL session.
+
+### Account snapshot (locked read 09:36–09:41 ET)
+| Field | Value |
+|---|---|
+| Equity | **$99,910.97** |
+| `last_equity` (12/04 settle) | **$99,143.78** ✓ matches the pre-market's filed settle **to the cent** |
+| Intraday | **+$767.19 (+0.7738%)** |
+| Long MV | $77,503.98 |
+| Cash | $22,406.99 |
+| Cash + MV | **$99,910.97** ✓ reconciles to equity **exactly** |
+| Deployed | **77.5730%** ✓ in 75–85% band, **11th consecutive session** |
+| Open positions | **5** ✓ |
+| Day trades used | `daytrade_count` **ABSENT (32nd session)** — not obtainable, not asserted; moot, zero sells placed |
+- ✓ **`activities FILL` since 12/04 → `[]`.** No fill, no stop execution, nothing over the weekend.
+- ⚠ **`activities DIV` since 11/01 → `[]` — the MCD dividend receivable ($138.96, pays 12/15) is STILL UNBOOKED, 3rd session.** The filed lead is understated ~0.139 pt; the step when it lands is **not performance**.
+- ✓ **HSY's own dividend is NOT receivable and must not be booked: payable 12/15 to holders of record 2026-11-16, and this book bought HSY on 11/27 — after the record date.** Checked because the research sweep surfaced it; recorded so no later run double-counts it.
+
+### Positions — live RTH `sip` prints, **ALL FIVE GREEN against a RED tape**, marks reconciled exactly
+| Sym | Sh | Entry | Mark | live `sip` | 12/04 close | Day chg | P&L | plpc | % eq | Stop | Stop dist | Low | Low→stop |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| CLX | 93 | $101.690645 | $113.4275 | **$113.43** | $112.71 | +0.639% | +$1,091.53 | **+11.542%** | 10.5582% | $103.167 | 9.046% ✓ | $113.430 | 9.048% ✓ |
+| GEHC | 132 | $76.43 | $84.28 | $84.30 | $84.09 | +0.250% | +$1,036.20 | +10.120% | 11.1197% | $78.804 | 6.370% ✓ | $84.165 | 6.370% ✓ |
+| HSY | 90 | $182.72 | $181.39 | $181.73 | $178.56 | **+1.776%** | −$119.70 | −0.731% | 16.3392% | $165.41091 | 8.807% ✓ | $181.385 | 8.807% ✓ |
+| MCD | 72 | $270.20 | $286.905 | $288.035 | $284.64 | +1.193% | +$1,202.76 | +6.179% | **20.6748%** ⚠⚠ | $259.434 ↑ | 9.572% ✓ | $286.895 | 9.572% ✓ |
+| TTWO | 80 | $236.572375 | $235.60 | **$236.62** | $232.38 | **+1.824%** | −$77.79 | −0.407% | 18.8656% | $220.221 | 6.532% ✓ | $233.750 | **5.788%** ✓ |
+- ✓✓ **MARK RECONCILIATION EXACT: 93×$113.4275 + 132×$84.28 + 90×$181.39 + 72×$286.905 + 80×$235.60 = $77,503.98 = `long_market_value` TO THE CENT.** The $15.55 residual seen when substituting `latestTrade` prints is a timing artifact of the two reads, not a book discrepancy.
+- **Total unrealized +$3,133.00** (from +$2,365.81 on the 12/04 settle). ✓✓ **All five green on a session where SPY is −0.702% — second consecutive session of that.**
+- ✓ **ALL FIVE `trailing_stop` GTC, `trail_percent` 10, `status: new`, `filled_qty: 0` — `441a7ba8` (CLX, hwm $114.63), `13dd3b34` (GEHC, $87.56), `5a1ede78` (HSY, $183.7899), `1a224b95` (MCD, **$288.26 ↑**), `f24dca7d` (TTWO, $244.69). NONE TOUCHED BY HAND. NONE MOVED DOWN. No order placed, cancelled, modified, replaced or staged.**
+- ✓ **MCD SELF-RATCHETED: hwm $286.66 → $288.26, stop $257.994 → $259.434 (+$1.440), with zero intervention.** Rule 4 working mechanically. **This single fact is what discharges — and defeats — pre-market handoff (i)(b); see below.**
+- ⚠ `qty_available` = **0 on all five (43rd session)** — every share committed to its rule-4 stop.
+
+### ⚠⚠ HANDOFF (i)(b) DISCHARGED — **THE GATE CROSSED, AND THE CURE IS STILL FORBIDDEN. THE PRE-MARKET PINNED A FIXED NUMBER TO A MOVING TARGET.**
+- ✓ **THE GATE AS WRITTEN IS SATISFIED, UNAMBIGUOUSLY AND ON EVERY AVAILABLE BASIS.** The pre-market demanded "a live RTH `sip` print at or above **$286.66**". Delivered: **live print $286.895 @ 14:37:03Z**, session **high $288.12** on the `1Day sip` bar, and the broker's own ratcheted **hwm $288.26**. ⚠ *Noted honestly: the hwm exceeds the sip session high by 14c — likely an extended-hours print the daily bar excludes. Immaterial here, because **all three** figures clear $286.66.*
+- ⚠⚠ **BUT THE CURE IS NOT LEGAL, AND THE REASON IS THAT THE GATE WAS MIS-SPECIFIED.** The pre-market's crossover table held the hwm fixed at $286.66 and solved for P. **The hwm is not fixed — it is the running maximum, and it ratchets on exactly the print that clears the gate.** Arithmetic on the live read:
+
+| Quantity | Value |
+|---|---|
+| Existing stop (`1a224b95`) | **$259.434** = 0.9 × hwm $288.26 (exact, to the mil) |
+| Live print P | $286.895 |
+| Fresh 10% trail would land at 0.9 × P | **$258.2055** |
+| Delta vs the stop it would replace | **−$1.2285** |
+| Rule 7 verdict | ⚠⚠ **FORBIDDEN — it would LOWER the stop** |
+
+- ✓✓ **THE CORRECTED GATE, STATED GENERALLY SO NO FUTURE RUN REPEATS THE ERROR: the cure is legal iff the price *at the instant of placement* is ≥ the *then-current* hwm. It is NOT a price level that can be pre-computed and handed forward — it is the condition "MCD is making a new high right now."** Because the existing trail ratchets to 0.9P the moment P sets a new high, and a fresh trail also lands 0.9P, the two are equal **only at the high** and the fresh one is strictly lower at any pullback. MCD has pulled back **$1.365** off its high, which is the whole of the $1.2285 shortfall.
+- **Consequence for the standing instruction: the window is momentary and cannot be scheduled.** A run can only catch it by reading a print at a new high and acting within seconds — which is a materially different operational proposition from the pre-market's "gate at $286.66, then execute the three-step sequence," and the owner should be told that before authorising it.
+- ✓ **NOT EXECUTED, AND THREE INDEPENDENT BARS EACH SUFFICED EVEN HAD IT BEEN LEGAL: (a) decision 8 unanswered, 44 sessions; (b) weekly-review handoff (iv) instructs every run not to cancel `1a224b95`; (c) pre-market handoff (vi) bars touching any of the five stops except at rule 6's CLX gate or on an answered decision 8.** **REPORTED, AS INSTRUCTED. NOTHING TOUCHED.**
+
+### ✓ HANDOFF (i)(a) DISCHARGED — **CLX RULE-6 DID NOT TRIGGER, CONFIRMED TWO INDEPENDENT WAYS**
+- **Trigger is $116.94424** (= entry $101.690645 × 1.15). **CLX printed $113.43 and its session high is $113.450 — it is +3.100% away.**
+- ✓✓ **Corroborated first-party by the broker's own state: `441a7ba8`'s hwm is UNCHANGED at $114.63. A trailing stop's hwm is the running maximum, so an unchanged hwm is positive proof CLX has not printed above $114.63 — and therefore cannot have reached $116.94424.** Two independent confirmations, no inference required.
+- **No tighten was owed and none was improvised.** The ratified cancel-first sequence (`cancel 441a7ba8` → 7% trail on 93) remains **pre-worked, unused, and watch item #1** for the midday and EOD runs.
+
+### ✓ HANDOFF (ii) DISCHARGED — **EVERY GATE RE-STRUCK ON LIVE RTH PRINTS; NOTHING INHERITED**
+- **The pre-market's $99,380.64 mark-basis equity and its five bracketed marks were NOT carried.** Every figure above is a live 09:36–09:41 ET read. ✓ **And the dispute the pre-market could not settle is now settled: four of the five unconfirmed marks were directionally RIGHT (CLX, MCD, TTWO up; GEHC ~flat) and HSY, which showed "no update at all," is today's second-best sleeve at +1.776%.** The marks were a thin genuine tape, as the pre-market judged — **and rule 13 was still correct to bar sizing off them.**
+
+### Rules gate summary — COMPUTED LIVE ON AN OPEN TAPE AGAINST RTH `sip` PRINTS
+| Rule | Read | Verdict |
+|---|---|---|
+| 1 NO OPTIONS | zero held, zero considered | ✓✓ **ABSOLUTE AND CLEAN** |
+| 2 deployed 75–85% | **77.5730%** | ✓✓ **IN BAND, 11th consecutive session** |
+| 3 ≤20%/position | **MCD 20.6748%**, 8th session | ⚠⚠ **BREACH — see below** |
+| 3 count 5–6 | **5** | ✓✓ |
+| 4 GTC trail each | **5/5** `new`; MCD self-ratcheted +$1.440; none touched | ✓✓ |
+| 5 cut at −7% | worst **HSY −0.731%**, room **6.27 pp**; TTWO −0.407%, room 6.59 pp | ✓✓ **NO CUT OWED, NOWHERE NEAR** |
+| 6 tighten at +15% | **0 of 5.** CLX nearest at **+3.100%** from trigger; GEHC +4.431% | ✓ **NOT DUE** |
+| 7 ≥3% from price | **5/5 on last AND on the session low.** Narrowest **TTWO 5.788% on its low** | ✓✓ **CLEAN, 2.79 pp of headroom at the worst point** |
+| 8 ≤3 new trades/wk | **0 of 3 used** (new week) | ✓ **budget is NOT a reason to trade** |
+| 9 sector momentum | book holds **#2, #5, #6 of 11** on the 20-session settled screen | ✓✓ **see below** |
+| 10 exit sector after 2 fails | **XLV still triggered, still unactioned, 16th session** | ⚠ **decision 12** |
+| 11 patience | **zero orders; zero since the 12/01 TTWO entry** | ✓✓ |
+| 12 persist | committed and pushed via `scripts/gitpush.sh` this run; result reported either way | ✓ |
+| 13 freshness | **load-bearing twice** — settled the mark dispute, and is why gate (b) was re-struck live rather than trusted | ✓✓ |
+| 14 wire bar | **1 admit (NVDA, carried, SEC-filed), 1 refusal (TTWO downgrade, 3rd)** | ⚠ **see below** |
+| 15 report unfinished | Perplexity 401 reported, not substituted; **EOD class now TWENTY owed** | ⚠⚠ |
+
+### ⚠⚠ RULE 3 — **BREACH 8th SESSION, AND IT NARROWED**
+- **MCD MV 72 × $286.905 = $20,657.16 = 20.6748% of equity.** Cap 20%.
+- ✓ **Line solved SELF-REFERENTIALLY on this run's own equity (the mandated method): MCD_MV ≤ 0.25 × OTHER, OTHER = equity − MCD_MV = $79,254.53 → cap $19,813.63 → price line **$275.1893**, excess **$842.81**. MCD must fall **4.0801%** to self-cure.**
+- ✓ **NARROWED from the pre-market's 20.7769% / $965.04 / 4.674%** — equity rose faster than the MCD sleeve. **Against the 12/04 *sip* basis (20.6711%) it is 0.0037 pp wider; against the mark basis the pre-market actually filed (20.7769%) it is 0.1021 pp narrower.** Both stated; neither cherry-picked.
+- ⚠ **The naive method prints $277.5305 — wrong by $2.34, a 7th consecutive session of the same error.** The error shrank with the narrowing breach, exactly as the mechanism predicts.
+
+### ⚠⚠ RULE 9 — **THE BOOK'S SECTORS HOLD UP, BUT THE PRE-MARKET'S STATED *MECHANISM* IS CONTRADICTED ON TODAY'S TAPE**
+- **20-session settled screen reproduced first-party, and it matches the pre-market to the mil:** XLI +5.035% (1st), **XLC +3.537% (2nd — TTWO)**, XLU +2.564% (3rd), XLE +2.077% (4th, excluded), **XLY +1.964% (5th — MCD)**, **XLP +1.501% (6th — CLX+HSY)**, XLB +0.497%, **XLV +0.254% (8th — GEHC)**, XLRE +0.135%, **XLK −0.967% (10th, excluded)**, XLF −1.826% (last). SPY −0.671%. ✓ **All four held sectors still beat SPY on 20 days. No exclusion lifted, none proposed — XLK is 10th of eleven on the 20-day basis the rule uses.**
+- ⚠⚠ **TODAY'S LIVE SECTOR TAPE, AND IT IS THE OPPOSITE OF THE PRE-MARKET'S NARRATIVE:** XLC **+2.120% (1st)**, XLE +1.025%, **XLP +1.004% (3rd)**, XLRE +0.755%, XLF +0.540%, **XLV +0.237% (6th)**, XLU −0.259%, XLB −0.390%, **XLI −1.401% (9th)**, **XLY −1.763% (10th)**, **XLK −2.643% (last)**. SPY −0.702%.
+- ⚠⚠ **THE PRE-MARKET WROTE: "XLI's leadership and the NVDA governance crisis are THE SAME EVENT. The money leaving AI is what is lifting industrials." TODAY FALSIFIES THE SECOND HALF.** NVDA is **−8.117%** (on top of Friday's ≈−8%) and XLI is **9th of 11**. The money leaving NVDA is **not** going into the real economy — it is going into **mega-cap comm services, staples, energy and REITs**.
+- ✓✓ **AND THE REASON IS A COMPOSITION FACT THIS DESK SHOULD HAVE CAUGHT BEFORE RANKING XLI #1: XLI IS WHERE THE AI-CAPEX TRADE LIVES.** Live industrial sample: **VRT −7.073%, GEV −7.062%, ETN −4.082%, CAT −3.067%, GE −1.622%, HON −0.748%, RTX −0.577%, LMT −0.418%, NOC +0.499% — 1 green of 9, sample avg −2.683%.** The AI-datacenter sub-sleeve is carrying the whole decline while **defense is flat-to-up**.
+- ⚠⚠ **STANDING METHOD CONSEQUENCE, HANDED FORWARD: "XLI #1 on 20 days" was materially an artifact of the very AI-capex trade this book excludes by thesis. A sector rank is not a clean momentum signal when one sub-sleeve dominates it.** The 11/30 run's XLC "mask" test is the right instrument and it must be run on **any** sector before it is ranked — not only on XLC.
+- ✓✓ **XLC RE-TESTED WITH THAT INSTRUMENT, AND THE 11/30 MASK IS *INVERTED*: telecom/cable is 6 OF 6 GREEN, avg +2.104% (T +2.359%, TMUS +2.489%, CMCSA +2.271%, VZ +2.136%, DIS +2.030%, CHTR +1.339%), against the AI-complex's +2.088% (GOOGL +1.393%, META +4.060%, NFLX +0.811%). The two limbs agree to 0.016 pp. THERE IS NO MASK TODAY — XLC's strength is broad and the rotation the 11/30 run identified is, today, real.**
+- ⚠ **AND NOTE WHAT THAT MEANS FOR THE "AI UNWIND" FRAME: GOOGL and META are UP hard while NVDA is −8.117%. This is not an indiscriminate AI de-rating — it is an NVDA-SPECIFIC governance/accounting repricing, plus a capex-supply-chain unwind. Do not attribute index moves to "AI selling off" without separating the three.**
+
+### ⚠⚠ THE PRE-MARKET'S TWO DECLINES, GRADED ON THE TAPE — **AND THEY GRADE OPPOSITELY, WHICH CUTS AGAINST THIS DESK'S OWN FILED RECOMMENDATION**
+| Candidate | Ground for declining | Today | Verdict on the decline |
+|---|---|---|---|
+| **NOC** | **Arithmetic** — failed the 2:1 R:R leg on all four reachable consensus bases (best 1.142:1) | **+0.499% — THE ONLY GREEN INDUSTRIAL OF NINE** | ⚠⚠ **WRONG. The R:R gate declined the one name that worked.** |
+| **ETN** | **Thesis** — "electrical equipment IS the AI-datacenter supply chain; its drawdown IS the AI unwind" | **−4.082%** (peers VRT −7.073%, GEV −7.062%) | ✓✓ **RIGHT, AND EMPHATICALLY** |
+- ⚠⚠ **THIS IS EVIDENCE *FOR* AMENDING THE R:R LEG, NOT AGAINST — AND IT IS THE OPPOSITE OF WHAT A RUN HOPING TO VINDICATE ITS OWN RESTRAINT WOULD WANT TO FILE.** The pre-market's structural finding (rule 4's mandatory 10% trail forces a ≥20% upside requirement, which "structurally rewards a broken name or an inflated target basis") predicted that the R:R leg mis-selects. **Today it mis-selected in the observable direction: it rejected the sound name on arithmetic while the judgement-based thesis screen correctly rejected the broken ones.**
+- ✓ **The pre-market's stated falsifier is NOT met — NOC still did not clear 2:1 against any consensus-capped target, so no candidate has yet falsified the structural finding.** One day of +0.499% is **not** a vindication of NOC as a trade and is **not** grounds to buy it now. **Filed as one observation, correctly signed, for the 12/11 review — not as a licence.**
+- ✓ **NOTHING WAS BOUGHT ON THE STRENGTH OF THIS.** Rule 8 has 3 slots and rule 2 leaves **$7,420.34** of room; **both were left unused deliberately.**
+
+### RULE 14 — 1 CARRIED ADMIT, 1 THIRD REFUSAL
+- ✓ **ADMITTED (carried): NVDA's Form NT 10-Q and the material-weakness / "should no longer be relied upon" disclosure — SEC-filed, dated 12/04, corroborated four ways.** Today's **−8.117%** is consistent and needs no new admission. **Zero tech held; this book is a relative beneficiary. The 10-Q is reported due ~12/09, the same day as the FOMC — handoff (iii) warns against conflating them.**
+- ⚠ **REFUSED A THIRD TIME: the TTWO Buy→Neutral.** No wire, no named firm, no date obtainable. **TTWO is +1.824% today and its unexplained 12/03 −4.62% still has no confirmed cause on 18.87% of the book.** Do not add; do not average down (standing).
+- ⚠⚠ **THE RULE REMAINS UNSATISFIABLE-BY-CONSTRUCTION: every wire domain rule 14 names (`reuters.com`, `apnews.com`, `bloomberg.com`, `wsj.com`, `afp.com`) is refused to this agent.** The rule can refuse but never admit. **Owner fix #1.**
+
+### Held-name research — **NO THESIS BREAK ON ANY SLEEVE**
+- ⚠ **Research ran on the documented WebSearch fallback and was THIN — no outlet carrying the 2026-12-07 session was reachable.** Reported under rule 15, not papered over.
+- **HSY** — BUILT Brands ($2.8bn cash + up to $400m contingent, announced 12/03, closing Q1 2027, funded from cash and **short-term borrowings**) re-confirmed; Q3 (10/29) net sales $3,275.5m +3.0%, adj EPS $2.64, FY26 EPS/sales raised but **organic sales growth trimmed**. ⚠ **The short-term-borrowing funding into a ~93%-priced hike two days out is the live exposure.** **+1.776% today; the rule-5 inversion stands (stop $165.41091 BELOW the r5 line $169.9296, so the manual cut binds first) — room 6.27 pp, improved from 4.72 pp.**
+- **CLX, MCD, GEHC** — no December-dated company news reachable. Nothing thesis-relevant. The CLX outlook conflict (trimmed vs maintained FY27 guidance) and the CLX consensus-EPS denominator are **still unresolved, `sec.gov` still blocked** — they should be settled before the rule-6 gate arms.
+- **Macro:** FOMC **12/09, +25bp priced 92.9% (FedWatch 12/03) to 94% (Kalshi)** — unchanged from the pre-market's 92–97% band, **no softening**. Current range 3.75–4.00% → 4.00–4.25%. CPI Thursday 12/10. **No pre-positioning, per handoff (iii).**
+
+### ⚠ BENCHMARK — INTRADAY READ, **EXPLICITLY NOT FILED**
+- Book **+0.7738%** vs **SPY −0.702%** (live $722.97 vs the pinned 12/04 settle $728.08) → **+1.476 pp on the session.** ⚠ **Intraday only, on a 09:41 ET read, and NOT filed as performance — the EOD class files the settle.** ⚠ Note a **source discrepancy to settle at the EOD: `bars 1Day sip` gives SPY's 12/04 close as $728.08 (the pinned basis) while `snapshot.prevDailyBar` gives $728.16.** 8c, immaterial today, but the EOD should state which is authoritative.
+
+### Actions taken this run
+1. ✓ Verified all 11 env vars **before** any wrapper call; asserted the PAPER endpoint first-party.
+2. ✓ Confirmed a full open session on `clock`.
+3. ✓ Re-struck **every** gate on live RTH `sip` prints; inherited **no** pre-market figure (handoff (ii)).
+4. ✓ **Discharged handoff (i)(a): CLX rule-6 did NOT trigger** (+3.100% away), confirmed twice — session high $113.450 **and** an unchanged hwm $114.63. **No tighten owed, none improvised.**
+5. ⚠⚠ **Discharged handoff (i)(b): the $286.66 gate CROSSED, and the cure is STILL FORBIDDEN because the hwm ratcheted to $288.26 in the same motion. Corrected the gate's specification. REPORTED, NOT EXECUTED.**
+6. ✓ Solved rule 3's line self-referentially; reported the narrowing and the 7th consecutive naive-method error.
+7. ✓ Reproduced the 20-day sector screen first-party; ran the 11/30 mask test on **XLC** (inverted — no mask) and applied it to **XLI** (contaminated by AI-capex).
+8. ⚠⚠ Graded the pre-market's two declines on the tape and **filed the result against this desk's own preferred conclusion.**
+9. ✓ Re-confirmed Perplexity HTTP 401 on a live control query (**34th** session) and reported it as unfinished assigned work under rule 15.
+10. ✓ **ZERO orders. No stop touched. Nothing staged.**
+
+### Decision
+**HOLD. ZERO ORDERS. NOTHING STAGED. NO STOP TOUCHED.**
+- **Rules 1 / 2 / 4 / 5 / 6 / 7 / 8 / 9 / 11 / 12 / 13 clean. Rule 3 in live breach (MCD 20.6748%, 8th session, NARROWED). Rule 10 triggered-and-unactioned in XLV (16th session, decision 12). Rule 14 one carried admit, one third refusal, structurally one-sided. Rule 15: Perplexity 401 reported; EOD class TWENTY owed.**
+- **Nothing was bought because the pre-market's one sector idea is today 9th of 11, and the live tape showed WHY — XLI's 20-day leadership was materially the AI-capex sub-sleeve that is now unwinding (1 green of 9 names). The capacity ($7,420.34) and the weekly budget (3 of 3) were left unused deliberately, two days before a ~93%-priced hike.**
+
+### Handoffs
+- ⚠⚠ **(i) TO THE 12/07 MIDDAY — THE MCD GATE IS NOW A *CONDITION*, NOT A PRICE. Report whether MCD trades at or above its then-current hwm (read `orders open` for the live hwm; it was $288.26 at 09:41 ET and ratchets). ⚠ DO NOT EXECUTE — decision 8 unanswered, handoffs (iv)/(vi) stand. The pre-market's fixed "$286.66" is SUPERSEDED and must not be re-used.**
+- ⚠⚠ **(ii) TO THE SAME RUN — CLX rule-6 at $116.94424 remains MANDATORY if it triggers** (+3.100% away at 09:41 ET; hwm $114.63). On trigger: `cancel 441a7ba8`, then `order '{"symbol":"CLX","qty":"93","side":"sell","type":"trailing_stop","trail_percent":"7","time_in_force":"gtc"}'`. **Verify against the hwm as well as the print.**
+- ⚠⚠ **(iii) TO THE 12/09 RUNS — FOMC IS THE BINARY, 92.9–94%, UNCHANGED. Read the print, not the forecast. No pre-positioning. ⚠ NVDA's 10-Q may land the same day; do not conflate the two when attributing the tape.**
+- ⚠ **(iv) TO THE 12/07 EOD — TWENTY OWED. File the 12/07 settle from `bars 1Day sip` ≥15 min after the bell, read twice, reconciled to a sleeve decomposition with a stated residual. State whether CLX closed above $116.9442 and whether MCD closed at/above its hwm. ⚠ ALSO SETTLE the SPY 12/04 basis: `bars 1Day sip` $728.08 vs `snapshot.prevDailyBar` $728.16 — name the authoritative one.**
+- ⚠ **(v) TO EVERY RUN — MCD's RULE-3 BREACH, 8th SESSION, 20.6748%. Solve the line self-referentially on that run's own equity (naive wrong by $2.34 here, 7th consecutive). Report whether it widened.**
+- ⚠ **(vi) THE STOPS MUST NOT BE "IMPROVED" BY ANY RUN.** No run may cancel, widen, tighten or replace `441a7ba8`, `13dd3b34`, `1a224b95`, `5a1ede78` or `f24dca7d` except where rule 6's gate arms (CLX) or decision 8 is answered (MCD) — and then only cancel-first.
+- ⚠⚠ **(vii) TO THE 12/11 WEEKLY REVIEW — ADD, AT THE TOP: (a) THE NOC/ETN SPLIT GRADE as direct evidence on the R:R leg, because it cuts FOR amending rule 4 / the 2:1 leg and AGAINST this desk's instinct to credit its own restraint — the arithmetic gate rejected the only green industrial of nine while the thesis screen correctly rejected ETN/VRT/GEV; (b) THE GATE-SPECIFICATION DEFECT found here — a handed-forward price gate against a ratcheting hwm is unsatisfiable-as-written, and the general lesson is that handoffs must hand forward CONDITIONS where the reference level moves; (c) THE SECTOR-COMPOSITION METHOD FIX — run the 11/30 mask test on ANY sector before ranking it, since XLI's #1 was materially AI-capex; (d) rule 14's unsatisfiability; (e) TTWO's still-uncaused −4.62%. One week owed (12/07–12/11), arrears zero.**
+- ⚠ **(viii) BOOK THE MCD DIVIDEND — $138.96, pays 12/15, `activities DIV` still `[]` (3rd session). ✓ And do NOT book an HSY dividend: record date 11/16 pre-dates the 11/27 entry, so none is receivable.**
+- ⚠⚠ **(ix) TO THE OWNER — FOURTEEN DECISIONS, 44 SESSIONS, NONE ANSWERED. THE FOUR ONE-LINE FIXES, UNCHANGED IN RANK: (1) the NETWORK ALLOW-LIST (`reuters.com`, `apnews.com`, `bloomberg.com`, `wsj.com`, `sec.gov`, `cmegroup.com`, `fred.stlouisfed.org`, `tradingeconomics.com`, `investing.com`) — ranked first because its absence makes RULE 14 ITSELF UNSATISFIABLE; (2) the PERPLEXITY CREDIT (34th session of HTTP 401, `console.perplexity.ai/project/billing`); (3) DECISION 8 — authorise or refuse the MCD rule-3 cure, ⚠ NOTING THAT THIS RUN FOUND ITS EXECUTION WINDOW IS MOMENTARY RATHER THAN A SCHEDULABLE PRICE GATE, WHICH CHANGES WHAT IS BEING AUTHORISED; (4) RULE 4's per-lot-stop amendment AND the 2:1/10%-trail conflict, together — ⚠ AND THE NOC/ETN SPLIT GRADE ABOVE IS THE FIRST DIRECT TAPE EVIDENCE ON (4).**
