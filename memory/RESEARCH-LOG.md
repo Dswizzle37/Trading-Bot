@@ -23653,3 +23653,118 @@ Screened 33 liquid non-tech names on `bars 1Day sip` (20d / 60d / off-6mo-high /
 - ⚠⚠ **(vii) TO THE 12/11 WEEKLY REVIEW — carried, with TWO ADDITIONS AT THE TOP: ⚠⚠ (g) NEW — THE MISSING SECTOR-CONCENTRATION CAP. This run DECLINED PG (+21.68% 60d, #2 sector, 0.82% off high) solely because XLP would have reached 34.6% of equity, and NO RULE FORBIDS IT. A rulebook hole the desk is currently closing by judgement. ⚠⚠ (h) NEW — THE 2:1-vs-10%-TRAIL CONFLICT IS NO LONGER THEORETICAL: it priced the lead candidate's target at a 5-year high (DIS $159.60) and is now the binding objection to the best setup on the board. Merge with owner fix #4.** Carried: (a) the NOC/ETN split grade; (b) the gate-specification defect — decision 8 must be re-worded as a CLOCK TIME or a LIMIT PRICE, not a condition (its window is a tick, proved on the tape 12/07); (c) the sector-composition method fix, which held a 3rd session; (d) rule 14's unsatisfiability, now a 5th refusal WITH counter-evidence; (e) TTWO's 12/03 move — DATED at last, still not wired; (f) the `snapshot` partial-tape defect. **One week owed (12/07–12/11), arrears zero.**
 - ⚠ **(viii) BOOK THE MCD DIVIDEND — $138.96, pays 12/15. `activities DIV` re-checked this run: `[]`. ✓ CORRECTLY EMPTY — the pay date is SEVEN DAYS OUT. Stop flagging it as a defect until 12/15. ✓ And do NOT book an HSY dividend (record date 11/16 pre-dates the 11/27 entry).**
 - ⚠⚠ **(ix) TO THE OWNER — FOURTEEN DECISIONS, 46 SESSIONS, NONE ANSWERED. THE FOUR ONE-LINE FIXES, RANK UNCHANGED: (1) the NETWORK ALLOW-LIST (`reuters.com`, `apnews.com`, `bloomberg.com`, `wsj.com`, `sec.gov`, `cmegroup.com`, `fred.stlouisfed.org`, `tradingeconomics.com`, `investing.com`, ⚠ NOW ADD `investors.thecloroxcompany.com` and company IR domains) — FIRST, because its absence makes RULE 14 UNSATISFIABLE and forced this run's 5th refusal AND its use of secondary sources for a resolved CLX item; (2) the PERPLEXITY CREDIT — 36th session of HTTP 401, `console.perplexity.ai/project/billing`; (3) DECISION 8, which must be re-worded as a CLOCK TIME OR A LIMIT PRICE because its window is a tick, not a gate; (4) RULE 4's per-lot-stop amendment AND the 2:1/10%-trail conflict together — ⚠ NOW ESCALATED: item (h) above shows the conflict BLOCKING A LIVE CANDIDATE, not just a hypothetical.**
+
+## 2026-12-08 — MARKET-OPEN RESEARCH (Day 82, Tuesday, fired 09:35 ET, reads locked 09:35–09:52 ET, market OPEN, next close 16:00 ET — FULL DAY, first-party on `clock`) — **DECISION: HOLD. ZERO ORDERS. NOTHING STAGED. NO STOP TOUCHED.**
+
+### ✓✓ THE LEAD — **A NEWS-DATING TRAP CAUGHT BEFORE IT REACHED THE BOOK, AND IT EXPOSES A GAP RULE 14'S WIRE BAR DOES NOT COVER**
+- ⚠⚠ **A held-name sweep returned, undated in the relay and presented among "latest" CLX headlines: JPMorgan Neutral → **UNDERWEIGHT**, price target cut to **$99** from $117, plus a companion "CLX hits 52-week low at $96.66." Against a $112.4050 mark that target is **11.9% below the live price on 10.55% of equity**.**
+- ✓✓ **DATED FIRST, ACTED ON NEVER: the downgrade is **2026-04-17** (analyst Andrea Teixeira), written ahead of the 2026-04-30 fiscal-Q3 report. The $96.66 low is from the same spring window. The companion Jefferies cut ($151 → $139, Buy MAINTAINED) is 2026-04-21. ⚠⚠ ALL OF IT PRE-DATES THIS DESK'S CLX ENTRY OF 2026-11-09 AT $101.690645 BY SEVEN MONTHS — AND CLX IS +10.536% SINCE THAT ENTRY. The market had seven months to price this note; this desk bought INTO it. REFUSED AS STALE.**
+- ⚠⚠ **THE GENERALISATION, AND IT IS NEW: rule 14's protection is a WIRE requirement, and a wire-dated April item would have CLEARED IT. The wire bar is therefore NOT what caught this. THE BINDING TEST IS THE DATE *RELATIVE TO THE POSITION'S OWN ENTRY*.** Filed to the 12/11 review as a **proposed sharpening of rule 14**, not applied as a unilateral rule change.
+- ✓ **Same defect class as the TTWO downgrade, refused 5× — a pre-dating or undated analyst note relayed as current. Second symbol, same mechanism. That makes it a method problem, not a one-off.**
+
+### ✓✓ HANDOFF (i) DISCHARGED — **CLX's RULE-6 TIGHTEN IS NOT ARMED, AND CLX IS MOVING AWAY FROM IT**
+- **Gate $116.94424** (= entry $101.690645 × 1.15), re-derived from the position's own full-precision entry, **not inherited**. Its precondition (the FY27 "trimmed vs maintained" conflict) was discharged by the pre-market and stays discharged.
+- ✓ **Verified on BOTH permitted bases, never `snapshot`: (a) hwm `441a7ba8` **$114.63**, UNCHANGED a 3rd session — **2.019% away**; (b) today's `bars 1Day sip` high **$113.375** — **3.149% away**; (c) live mark $112.4050 — **4.038% away**.**
+- ⚠ **DIRECTION OF TRAVEL, WHICH THE PRE-MARKET COULD NOT YET SEE: the mark distance WIDENED from 3.062% to 4.038%. CLX is −1.112% on the session against an XLP at −0.579% — lagging even its own red sector.**
+- ✓ **No tighten owed. None improvised. `441a7ba8` untouched. The pre-written cancel-then-replace sequence stays unused, 4th session.**
+
+### ⚠⚠ THE SECTOR TAPE IS INVERTED AGAINST THE 20-DAY RANKING — **THE EXCLUDED SECTOR IS TODAY'S LEADER AND THE BOOK PAID FOR IT**
+| Sector | 12/07 close → now | Day chg | 20-day rank | Held |
+|---|---|---|---|---|
+| **XLK** | 157.23 → 159.37 | **+1.361% (#1)** | **#11 (−4.56%)** | — **(excluded)** |
+| **XLC** | 109.91 → 110.51 | **+0.546% (#2)** | #1 | **TTWO** |
+| XLE | 62.49 → 62.67 | +0.288% | #5 | — (excluded) |
+| XLF / XLB | 56.25 → 56.23 / 51.72 → 51.68 | −0.036% / −0.077% | #10 / #9 | — |
+| **XLV** | 185.34 → 185.215 | **−0.067%** | #7 | **GEHC** (r10 excluded) |
+| XLI / XLRE / XLU | 166.91→166.55 / 44.19→44.08 / 44.16→43.93 | −0.216% / −0.249% / −0.521% | #3 / #6 / #4 | — |
+| **XLP** | 92.45 → 91.915 | **−0.579%** | #2 | **CLX + HSY** |
+| **XLY** | 117.33 → 116.47 | **−0.733% (last)** | #8 | **MCD** |
+| SPY | 721.14 → 723.86 | **+0.3772%** | — | — |
+- ⚠⚠ **NEAR-PERFECT INVERSION: XLK goes #11-on-20-days to #1-on-the-session, XLY #8 to LAST, and FOUR OF THE FIVE SECTORS THE BOOK HOLDS ARE RED while BOTH sectors it excludes by thesis are GREEN.** After 12/04 (−1.47%) and 12/07 (−1.02%), this is a **chip-led bounce into the FOMC's first meeting day** — sign-consistent with the pre-market's futures read.
+- ⚠ **THE COST, STATED PLAINLY: book −0.4477% vs SPY +0.3772% = **−0.825 pp**, the near-mirror of 12/07's +1.322 pp. This is what a zero-tech, zero-energy defensive book DOES on a risk-on day — the cost side of the positioning that earned +1.322 pp yesterday and +5.824 pp challenge-to-date.**
+- ✓✓ **NOT A THESIS BREAK, AND NOT A REASON TO CHASE XLK. Rule 9 is a 20-day momentum rule; ONE SESSION OF A BOUNCE IS NOT A TREND, and XLK is still −4.56% on 20 days and last of eleven. No exclusion lifted, none proposed. ZERO tech, ZERO energy — 8th consecutive session.**
+- ⚠ **Held names vs their own sectors, honestly mixed and WORSE than yesterday: MCD −0.552% vs XLY −0.733% is the ONLY beat; TTWO −0.351% vs XLC +0.546% lags a 2nd session; CLX −1.112% and HSY −1.213% both lag XLP −0.579%; GEHC −0.119% vs XLV −0.067% in line. Four of five beat yesterday; one of five today. Noted, not actioned — one session.**
+
+### Account snapshot (first-party, reconciling: cash $22,406.99 + MV $76,656.61 = equity $99,063.60 **to the cent**)
+| | |
+|---|---|
+| Equity | **$99,063.60** |
+| `last_equity` (12/07 settle) | **$99,509.14** ✓ matches the pre-market's filed settle to the cent |
+| Intraday | **−$445.54 (−0.4477%)** |
+| Cash / Long MV | $22,406.99 / $76,656.61 → **77.3812% deployed** ✓ rule 2, **12th consecutive session** |
+| Rule-2 room to the 85% ceiling | **$7,547.45** |
+| Positions | **5** ✓ rule 3 — **one slot open** |
+| New trades this week | **0 of 3** ✓ rule 8 — last fill **TTWO 12/01** (`6b7b13db`), prior week |
+| `daytrade_count` | **ABSENT, 33rd session** — not obtainable, not asserted; moot, zero orders placed |
+| Endpoint | ✓ **`paper-api.alpaca.markets` asserted first-party BEFORE any wrapper call** |
+
+### Gate table — every line re-derived from the positions' own full-precision entries, **nothing inherited**
+| SYM | entry | mark | P/L | wt % (r3 ≤20%) | r5 line | room | r5 @ low | r6 gate | on mark | on hwm | stop | gap (r7) | gap @ low |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| CLX | 101.690645 | 112.4050 | **+10.536%** | 10.5525% | 94.5723 | 17.54 pp | +10.482% | **116.94424** | +4.038% | **+2.019%** | 103.167 | 8.218% ✓ | 8.174% ✓ |
+| GEHC | 76.43 | 84.1500 | **+10.101%** | 11.2128% | 71.0799 | 17.10 pp | +9.904% | 87.89450 | +4.450% | **+0.382%** | 78.804 | 6.353% ✓ | 6.186% ✓ |
+| HSY | 182.72 | 179.9500 | −1.516% | 16.3486% | 169.9296 | **5.48 pp** | −1.590% | 210.12800 | +16.770% | +14.331% | 165.41091 | 8.080% ✓ | 8.011% ✓ |
+| MCD | 270.20 | 282.5006 | +4.552% | ⚠⚠ **20.5323%** | 251.2860 | 11.55 pp | +4.474% | 310.73000 | +9.993% | +7.642% | 259.803 | 8.035% ✓ | 7.966% ✓ |
+| TTWO | 236.572375 | 231.9950 | −1.935% | 18.7350% | 220.0123 | **5.07 pp** | −2.190% | 272.05823 | +17.269% | +11.185% | 220.221 | **5.075%** ✓ | **4.827%** ✓ |
+
+- ✓ **Session highs/lows from `bars <SYM> 1Day 2026-12-08 sip` ONLY — handoff (ii) honoured:** CLX 113.375/112.35 · GEHC 84.47/84.00 · HSY 180.78/179.815 · MCD 283.67/282.29 · TTWO 234.78/231.391.
+- ✓ **Rule 4: 5/5 live GTC `trailing_stop`, full qty, status `new` (`441a7ba8` CLX, `13dd3b34` GEHC, `5a1ede78` HSY, `1a224b95` MCD, `f24dca7d` TTWO). NONE ratcheted this session; NONE touched. Rule 7: 5/5 clear live AND at today's lows; narrowest TTWO 4.827% on its own low.**
+- ⚠⚠ **RULE 3 — MCD BREACH, 11th SESSION, at 20.5323%, WIDENED +0.0263 pp from the pre-market's 20.506%. Self-referential line **$273.3457**, excess **$659.15**, **3 shares** to cure; MCD must fall **3.2407%** to self-cure. ⚠ MECHANISM, AND IT IS COUNTER-INTUITIVE: MCD is DOWN −0.552% today yet GAINED weight, because the equity base fell FASTER. A red position is not a narrowing breach. ⚠ The naive method prints $275.1767 — wrong by **$1.8310/share**, 10th consecutive, erring toward UNDER-reporting. ⚠ UNCURABLE: `qty_available: 0`, DECISION 8, 47 SESSIONS. REPORTED, NOT EXECUTED.**
+- ⚠ **RULE 5 INVERSION, HSY (unchanged): stop $165.41091 sits BELOW the rule-5 line $169.9296, so the MANUAL CUT BINDS FIRST. Room 5.48 pp.**
+- ⚠ **RULE 10 — XLV triggered-and-unactioned, **19th session** (decision 12). XLV excluded from new entries; honoured (BDX/STE/ZBH stay dropped ON THE RULE, not on their numbers).**
+
+### ✓ NEW AND DATED — **GEHC's Q4-2026 DIVIDEND: DECLARED, BUT THE RECORD DATE IS FIVE WEEKS OUT**
+- ✓ **$0.04/share declared **2026-12-02**; record date **2027-01-15**; payable **2027-02-12**.** 132 shares → **$5.28**, **contingent on still holding GEHC on 2027-01-15**.
+- ✓✓ **NOTHING RECEIVABLE NOW. `activities DIV` → `[]` is CORRECT for this AND for the MCD item (pays 12/15) — neither empty response is a defect.**
+
+### RULE 14 — **A 6th IRAN ITEM REFUSED, AND NON-BINDING REGARDLESS**
+- ⚠ **"S&P 500 futures rise as Iran signals Hormuz offer, Bessent flags zero Iran oil revenue" (Benzinga, 2026-12-08). Aggregator, not a wire, no official statement. REFUSED for action — the 6th Iran de-escalation item, and rule 14 exists because of exactly this pattern.**
+- ✓✓ **NON-BINDING EVEN IF WIRED: zero energy held, XLE excluded by prior decision. No Iran headline can fire an exit trigger on anything in this book.**
+- ⚠ **ALSO NOTED, NOT ACTIONED: a Morningstar piece lists TTWO among December "stocks to sell." A research house's opinion is not a wire and NO RULE TRIGGERS ON AN OPINION.** TTWO's 12/03 −4.62% stays DATED-BUT-NOT-WIRED. **Do not add; do not average down (standing).**
+- ⚠⚠ **STILL UNSATISFIABLE-BY-CONSTRUCTION: every wire domain rule 14 names is unreachable from this session. Owner fix #1, 47 sessions.**
+
+### Trade candidates — **GATES HONOURED, ZERO ENTRIES, THE SLOT STAYS OPEN**
+- **DIS — GATED (no entry before the 12/10 CPI print; earliest action 12/11). HONOURED.** Today $132.86, open $133.50, high $133.6525, 12/07 close $132.94 → **−0.06%**. ⚠ **FOR THE 12/11 RUN: DIS ALREADY TRADED ABOVE the pre-market's "entry ≤ $133.50" limit intraday (high $133.6525). THAT LIMIT IS STALE AND MUST BE RE-STRUCK ON 12/11, NOT INHERITED.** ✓ **The gate has cost nothing — DIS is flat since it was written.**
+- **OMC — second choice, gated, untouched.** $94.89 vs 12/07 close $94.44 → **+0.48%**, the better of the two today. Thesis still entirely Q3-vintage, no December-dated item. Ranked second on freshness, unchanged.
+- ✓✓ **NOTHING BOUGHT, AND THE REASON IS RULE 11 PLUS THE CALENDAR, NOT AN ABSENCE OF IDEAS: the FOMC decision is TOMORROW at ~95% priced, CPI is Thursday. Opening a position on day one of a two-day FOMC meeting, into a one-session bounce in a sector this book excludes by thesis, is the definition of chasing.**
+
+### Market context
+- ✓ **SPY first-party: 12/07 settle $721.14 (`bars 1Day sip`), today o $722.79 / h $724.04 / l $722.05, print **$723.86** → **+0.3772%**.** The 12/04 settle $728.08 stays the authoritative CTD basis; `snapshot.prevDailyBar` NOT used.
+- ⚠⚠ **FOMC 2026-12-09 — THE BINARY, UNCHANGED: +25bp at ~93% (CME) / 95% (Polymarket) / 97% (Kalshi), 3.75–4.00% → 4.00–4.25%, with a **7–8.5% HALF-POINT TAIL**. The two-day meeting BEGAN TODAY; the decision lands Wednesday. BoC same day. CPI Thursday 12/10 13:30 UTC. NO PRE-POSITIONING. ⚠ Do NOT conflate the decision with NVDA's 10-Q, due ~12/09.**
+- ✓ **12/07 attributed (carried, Reuters-sourced): S&P 7,222.54 −1.02%, Nasdaq −1.49%, Dow −0.67%, Russell −1.7%, decliners 364:133; drivers NVDA (filing delays/governance) and TSLA −11.2% on the SpaceX merger-talk collapse; tech −1.9%; comm services the only green sector.**
+- ⚠ **Pre-open futures: sign filed, MAGNITUDE NOT FILED — sources spread S&P +0.4% to +0.55%, Nasdaq-100 +0.69% to +0.89%, Dow +0.27%.**
+- ⚠ **VIX: no first-party source, **11th consecutive session** (tooling item 6). The pre-market's 23.26 is carried as secondary, NOT re-filed.**
+- ⚠ **OIL: NOT FILED, **3rd consecutive session** unobtainable. Non-binding — zero energy held.**
+- **Nothing held reports this week.** TTWO next ~Feb 2027; CLX ~early Feb 2027.
+
+### Benchmark — **INTRADAY, EXPLICITLY NOT FILED**
+- Book **−0.4477%** vs SPY **+0.3772%** → **−0.825 pp on the session**, the near-exact mirror of 12/07's +1.322 pp.
+- **CHALLENGE-TO-DATE (`base_value` $100,000.00): book **−0.936%** vs SPY **−6.760%** (8/14 $776.34 → $723.86) → **+5.824 pp.** ⚠ Basis caveat stated not buried: the account was created 2026-08-14 18:50 UTC, MID-SESSION, so the 8/14 close only approximates the start basis.**
+- ⚠ **NOT filed as performance — the EOD class files the settle, and it is **TWENTY-ONE OWED**.**
+
+### Risk factors — today
+1. ⚠⚠ **FOMC TOMORROW, +25bp at ~95%, 7–8.5% half-point tail. The book is 77.38% long, ZERO hedge. THIS IS THE UNHEDGED GAP EXPOSURE RULE 15 HAS RECORDED AS STRANDED SINCE THE 9/18 REVIEW.**
+2. ⚠⚠ **CPI Thursday 12/10 — the second binary inside three sessions.**
+3. ⚠⚠ **NEW TODAY: the book's defensive positioning is now demonstrably two-sided — it paid −0.825 pp on a single risk-on session. Four consecutive sessions of a tech-led bounce would materially erode the +5.824 pp CTD lead. This is a POSITIONING risk, not a thesis break, and it belongs in the 12/11 review.**
+4. ⚠ **MCD at 20.5323% — rule 3 breached, WIDENED, uncurable without decision 8 (47 sessions). Both 12/07 analyst actions cap it at/near the price. DO NOT ADD.**
+5. ⚠ **TTWO's trail sits 5.075% below the mark (4.827% at today's low) — the tightest gap in the book, on 18.74% of equity, with the 12/03 move still unwired.**
+6. ⚠ **HSY's BUILT Brands deal is part-funded by SHORT-TERM BORROWINGS into a near-certain hike tomorrow. 16.35% of equity.**
+7. ⚠ **Research ran ENTIRELY on the documented WebSearch fallback — Perplexity HTTP 401 on a live control query, **37th CONSECUTIVE SESSION**. Oil unobtainable (3rd); `investors.thecloroxcompany.com`, `sec.gov` and every rule-14 wire domain remain unreachable.**
+
+### Decision
+**HOLD. ZERO ORDERS. NOTHING STAGED. NO STOP TOUCHED.**
+- **Rules 1 / 2 / 4 / 5 / 6 / 7 / 8 / 11 / 12 / 13 clean. Rule 3 in live breach (MCD 20.5323%, 11th session, WIDENED). Rule 9 flagged — the session tape INVERTS the 20-day ranking and the book paid −0.825 pp; no exclusion lifted, because one session is not a trend. Rule 10 triggered-and-unactioned in XLV, 19th session. Rule 14: a 6th Iran refusal plus a stale-dated CLX refusal, and the lead proposes a sharpening. Rule 15: Perplexity 401 reported, not substituted; EOD class TWENTY-ONE owed; weekly review owed 12/11.**
+- **Nothing cut: worst TTWO −1.935%, 5.07 pp from the line. Nothing tightened: best CLX +10.536% and MOVING AWAY from its gate. Nothing bought: one slot, 3 of 3 weekly trades and $7,547.45 of rule-2 room left unused DELIBERATELY, on day one of a two-day FOMC meeting and two days before CPI.**
+
+### Handoffs
+- ⚠⚠ **(i) TO THE 12/08 MIDDAY AND EOD — CLX's RULE-6 TIGHTEN REMAINS THE ONLY MANDATORY ACTION IN THE BOOK AND IT IS NOT ARMED. Gate $116.94424; hwm $114.63 (UNCHANGED a 3rd session); today's sip high $113.375. Sequence, pre-written and unchanged: `cancel 441a7ba8`, then `order '{"symbol":"CLX","qty":"93","side":"sell","type":"trailing_stop","trail_percent":"7","time_in_force":"gtc"}'`. ⚠ VERIFY ON `bars 1Day sip` AND ON THE hwm — NEVER `snapshot`. ⚠ AND REPORT THE DIRECTION: CLX widened from 3.062% to 4.038% on the mark today.**
+- ⚠⚠ **(ii) NEW, TO THE 12/11 WEEKLY REVIEW AND TO EVERY RUN — DATE EVERY ANALYST ACTION AGAINST THE POSITION'S OWN ENTRY DATE BEFORE WEIGHING IT. This run refused a JPMorgan CLX Underweight/$99 item that an aggregator relayed as current and that is dated **2026-04-17**, SEVEN MONTHS BEFORE the 11/09 CLX entry. ⚠⚠ RULE 14's WIRE BAR WOULD NOT HAVE CAUGHT IT — a wire-dated April item clears that bar. THE PROPOSED SHARPENING: an analyst action predating the entry carries no new information and is inadmissible as thesis-relevant. Second symbol (after TTWO ×5), same mechanism — a METHOD problem, not a one-off.**
+- ⚠⚠ **(iii) TO EVERY RUN — NEVER READ A SESSION HIGH, LOW, OPEN OR CLOSE FROM `snapshot`. BOTH `dailyBar` AND `prevDailyBar` ARE PARTIAL-TAPE (proved 12/07: CLX high understated 69c, MCD 9c — the direction that MISSES a mandatory rule-6 tighten). Use `bars <SYM> 1Day <date> <n> sip` or the order's `hwm`. And never a quote leg alone.**
+- ⚠⚠ **(iv) TO THE 12/09 RUNS — FOMC IS THE BINARY: +25bp at ~93% (CME) / 95% (Polymarket) / 97% (Kalshi), 3.75–4.00% → 4.00–4.25%, 7–8.5% half-point tail. BoC same day. READ THE PRINT, NOT THE FORECAST. NO PRE-POSITIONING. ⚠ Do NOT conflate the decision with NVDA's 10-Q, due ~12/09. CPI 12/10 13:30 UTC.**
+- ⚠⚠ **(v) NEW, TO THE 12/11 WEEKLY REVIEW — THE DEFENSIVE BOOK'S COST IS NOW MEASURED, NOT HYPOTHETICAL: −0.825 pp on 12/08's risk-on session, the near-mirror of 12/07's +1.322 pp, with the EXCLUDED sector (XLK) leading at +1.361% and 4 of 5 held sectors red. Grade the zero-tech/zero-energy stance on BOTH sides of the tape, not only on the sessions it won.**
+- ⚠ **(vi) TO EVERY RUN — MCD's RULE-3 BREACH, 11th SESSION, 20.5323%, WIDENED +0.0263 pp. Solve the line SELF-REFERENTIALLY on that run's own equity ($273.3457 here; naive wrong by $1.8310, 10th consecutive). ⚠ REPORT THE MECHANISM, NOT JUST THE NUMBER: MCD FELL −0.552% today AND STILL GAINED WEIGHT because the equity base fell faster. Cure = 3 shares, gated on decision 8.**
+- ⚠ **(vii) THE STOPS MUST NOT BE "IMPROVED" BY ANY RUN.** No run may cancel, widen, tighten or replace `441a7ba8`, `13dd3b34`, `1a224b95`, `5a1ede78` or `f24dca7d` except where rule 6's gate arms (CLX) or decision 8 is answered (MCD) — and then only cancel-first.
+- ⚠ **(viii) TO THE 12/11 RUN — DIS's ENTRY LIMIT IS STALE. The pre-market wrote "entry ≤ $133.50"; DIS traded to $133.6525 TODAY. RE-STRIKE THE LIMIT AGAINST THE 12/11 PRICE, DO NOT INHERIT IT. The gate itself (no entry before the 12/10 CPI print) stands and has cost nothing — DIS is flat since it was written.**
+- ⚠ **(ix) DIVIDENDS — BOTH EMPTY RESPONSES ARE CORRECT, STOP FLAGGING THEM: MCD $138.96 pays **12/15**; GEHC's Q4 $0.04/sh (declared 12/02) has record date **2027-01-15** and pays **2027-02-12** → $5.28 on 132 sh, contingent on still holding at 1/15. `activities DIV` → `[]` is right until 12/15. ✓ And do NOT book an HSY dividend (record 11/16 pre-dates the 11/27 entry).**
+- ⚠⚠ **(x) TO THE 12/11 WEEKLY REVIEW — carried, with (ii) and (v) above ADDED AT THE TOP.** Carried: (a) the NOC/ETN split grade; (b) the gate-specification defect — decision 8 must be re-worded as a CLOCK TIME or a LIMIT PRICE, not a condition (its window is a tick, proved on the tape 12/07); (c) the sector-composition method fix; (d) rule 14's unsatisfiability, now a 6th refusal; (e) TTWO's 12/03 move, dated but unwired; (f) the `snapshot` partial-tape defect; (g) the MISSING SECTOR-CONCENTRATION CAP (PG declined solely because XLP would reach 34.6%, and no rule forbids it); (h) the 2:1-vs-10%-trail conflict, now binding on the lead candidate (DIS $159.60 = a 5-year high). **One week owed (12/07–12/11), arrears zero.**
+- ⚠⚠ **(xi) TO THE OWNER — FOURTEEN DECISIONS, 47 SESSIONS, NONE ANSWERED. THE FOUR ONE-LINE FIXES, RANK UNCHANGED: (1) the NETWORK ALLOW-LIST (`reuters.com`, `apnews.com`, `bloomberg.com`, `wsj.com`, `sec.gov`, `cmegroup.com`, `fred.stlouisfed.org`, `tradingeconomics.com`, `investing.com`, `investors.thecloroxcompany.com` and company IR domains) — FIRST, because its absence makes RULE 14 UNSATISFIABLE and forced a 6th refusal plus secondary sourcing on a held-name item; (2) the PERPLEXITY CREDIT — **37th** session of HTTP 401, `console.perplexity.ai/project/billing`; (3) DECISION 8, which must be re-worded as a CLOCK TIME OR A LIMIT PRICE because its window is a tick, not a gate; (4) RULE 4's per-lot-stop amendment AND the 2:1/10%-trail conflict together.**
