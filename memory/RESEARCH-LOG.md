@@ -24672,3 +24672,41 @@ The pre-market could not strike a single candidate gate — every `snapshot.late
 3. ⚠ **XLP ALONE IS 27.3675% ACROSS TWO NAMES (CLX + HSY) and NO RULE FORBIDS IT.** Weekly-review item (e), live and unaddressed.
 4. ⚠ **TTWO 2.845% from a stop that fires before its cut line, carrying a corroborated valuation-only SELL. A fill drops deployment to ≈48%, compounding the live rule-2 breach.**
 5. ⚠ **CLX is 2.886% from rule 6's +15% gate — INSIDE 3% for the first time. The arming hazard is no longer hypothetical this week.**
+
+## 2026-12-11 — MIDDAY ADDENDUM (Day 85, Friday, 13:06-13:10 ET / 18:06-18:10Z, market OPEN, 2h53m to the bell)
+
+### Tooling
+- ⚠⚠ **PERPLEXITY HTTP 401 — 46th CONSECUTIVE SESSION.** `bash scripts/perplexity.sh` → `curl: (22) The requested URL returned error: 401`. The routine's STEP 6 has never once run as written. WebSearch fallback used exactly as the wrapper's own text directs. **Owner decision (3) — `console.perplexity.ai/project/billing`.**
+- ⚠ **VIX unobtainable, 21st session. NOT FILED rather than file a wrong number.**
+- ⚠ **`daytrade_count` returns `null` on `/account`, 6th session.** PDT headroom cannot be verified first-party; irrelevant today (zero orders) but it is a blind spot on any day with activity.
+
+### Live tape (all prints `t`-checked against 2026-12-11, per standing instruction (iv))
+- **SPY `latestTrade` $709.295 @ 18:07:08Z vs date-pinned 12/10 close $703.47 = +0.828%.** The 09:35 ET open run read **+0.239%**. ✓ **The bounce HELD and roughly tripled.** ⚠ **It has recovered 28% of the 12/10 −2.91% rout. Risk factor 1 is weakened, not retired — no scheduled US release today; November PPI is Tue 12/15.**
+- **DIS `latestTrade` $133.18 @ 18:07:00.924Z.** vs the ≤ $131.00 limit → **1.664% ABOVE** (open: 1.90%). ⚠ **Closed 0.24 pp of the gap and still fails. Declined on price alone under rule 13.**
+
+### 5-session sector read (12/04 close date-pinned → live 12/11 prints)
+| # | Sector | 5-sess |
+|---|---|---|
+| 1 | **XLC** | ✓ **+3.240%** |
+| 2 | XLRE | −0.902% |
+| 3 | XLK | −2.363% |
+| 4 | XLV | −2.457% |
+| 5 | XLP | −2.559% |
+| 6 | XLF | −3.206% |
+| 7 | XLY | −3.401% |
+| 8 | XLI | −3.627% |
+| 9 | XLB | −4.278% |
+| 10 | XLU | −4.594% |
+| 11 | XLE | −5.897% |
+
+- ⚠⚠ **ONE GREEN SECTOR, FOURTH CONSECUTIVE READ, AND THE LEAD WIDENED AGAIN: XLC's margin over #2 has gone 3.17 → 3.35 → 4.14 pp. The 1-day read has inverted four times in five sessions. This is now four reads of one-sided evidence that rule 9 needs a multi-day window — weekly-review item (a).**
+- ✓ **XLE LAST AGAIN (−5.897%), and this book deliberately holds none of it.** XLP, which is 27.1799% of the book across CLX + HSY, sits mid-pack at −2.559%.
+
+### Refused material (rule 14)
+- ⚠ **TTWO +3.34% intraday on a +0.83% tape — a ~+2.5 pp positive residual with NO DATED 12/11 CAUSE RETRIEVABLE.** The search layer returned 2023-2025 articles plus undated aggregator items ("analyst target hike", "up 3.1% with no filing"). **REFUSED, not filed as thesis-relevant.** It cuts the harmless way (a gain, no exit trigger fired) but it is the mirror image of the 12/10 Morningstar SELL and both are unsourced. **Two unexplained moves in two sessions on 18.84% of equity — owner decision (2), the network allow-list.**
+- ⚠ **No dated 2026-12-11 index close retrievable — only 12/08 (Dow 50,738.80 / S&P 7,257.08 / Nasdaq 24,026.10) and 12/09 (S&P 7,258.07, flat after a 1.4% post-Fed drawdown). Neither is today. NOT used as a today-read.** The live `latestTrade` tape is the authority and it is date-stamped.
+
+### Account reconciliation (8th consecutive clean run)
+- **Equity $99,072.58 · cash $32,804.40 · LMV $66,267.71 · sum $99,072.11 (0.0005% variance, accepted).** `last_equity` $97,799.95 → **+1.3013% on the session vs SPY +0.828% = +0.4732 pp, third consecutive session of outperformance.**
+- **Deployment 66.8880%** — ⚠⚠ 4th session below the 75% floor. Shortfall $8,036.72; ceiling headroom $17,943.98.
+- **CTD: book −0.9274% vs SPY −8.6360% (phase ref $776.34, 2026-08-14) = +7.7086 pp — NEW PHASE HIGH.** ⚠ Still carried by SPY's decline: equity is $927.42 below the $100,000 phase start, though that gap narrowed from $1,519.30 at the open.
