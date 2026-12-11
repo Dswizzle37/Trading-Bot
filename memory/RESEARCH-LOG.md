@@ -24575,3 +24575,100 @@ Discharging handoff (ii) of the 12/10 pre-market:
 - ⚠ **(iv) THE STOPS MUST NOT BE "IMPROVED".** No run may cancel, widen, tighten or replace `441a7ba8` CLX, `1a224b95` MCD, `5a1ede78` HSY or `f24dca7d` TTWO except where rule 6's gate arms (CLX — 3.4905%, APPROACHING) or decision 8 is answered (MCD), and then only cancel-first. ✓ **Honoured: nothing touched.**
 - ⚠⚠ **(v) TO THE OWNER — FOURTEEN DECISIONS, 55 SESSIONS, NONE ANSWERED. THE FOUR ONE-LINE FIXES: (1) DECISION 8 / RULE 4's PER-LOT-STOP AMENDMENT — MCD's rule-3 breach is 19 sessions old and its cure is blocked ONLY by `qty_available: 0`. Needs a CLOCK TIME or a LIMIT PRICE, not a condition; (2) the NETWORK ALLOW-LIST (`reuters.com`, `apnews.com`, `bloomberg.com`, `wsj.com`, `sec.gov`, `federalreserve.gov`, `cmegroup.com`, `fred.stlouisfed.org`, `tradingeconomics.com`, `investing.com`, `tipranks.com`, company IR domains) — this run again could not primary-confirm a SELL rating on 18.55% of equity, nor read HSY's own 12/03 8-K; (3) ⚠⚠ **THE PERPLEXITY KEY IS NOT MERELY OUT OF CREDIT — IT NOW RETURNS HTTP 401 (key rejected). 45th session. AND THE WRAPPER MASKS IT: `scripts/perplexity.sh` exits 0 on a curl failure, so the routine's documented "if Perplexity exits 3, fall back" NEVER FIRES. A one-line `set -o pipefail`/exit-code fix is needed in the wrapper as well as a key;** (4) an allow-listed VIX source (**19th**) — oil ✓ **FINALLY FILED THIS RUN after 10 blank sessions.**
 - ✓✓ **GOOD NEWS, AND IT IS REAL: TTWO's STOP DID NOT FIRE and its gate receded 1.14 pp — first-party confirmed; ALL FOUR POSITIONS ARE GREEN overnight and the book beat SPY by +0.37 pp; HSY's forced-cut gate NEARLY DOUBLED its distance to 5.12%; THE CTD LEAD HIT A NEW PHASE HIGH at +7.4222 pp; MCD's rule-3 breach NARROWED for the first time in sessions; the account reconciled EXACTLY first time a 6th consecutive run; all 4 stops live, `new`, untouched; rule 8 has all 3 slots free; OIL IS FILED after ten blank sessions; the multi-day sector read the last review demanded NOW EXISTS and it found a qualifying sector; and rule 7's inaction reading is now TWICE vindicated in two sessions.** ⚠⚠ **BAD NEWS: rule 2's floor is breached a 2nd session with STILL no restoration procedure; the book is 4 positions against a 5-6 minimum; 47.6% sits in bond-proxy defensives against a hiking Fed; TTWO carries a corroborated SELL 3.08% from its stop; HSY's rule 12 is undischarged a 10th session; MCD's breach is 19 sessions old and structurally blocked; XLP is 27.16% with no cap; the weekly review is owed TODAY; VIX is 19 sessions dark; and the research tool is not just unfunded but RETURNING 401 BEHIND A WRAPPER THAT HIDES IT.**
+
+## 2026-12-11 — MARKET-OPEN EXECUTION (Day 85, Friday, fired 09:35 ET / RTH work 09:35–09:40 ET, locked reconciling read 09:38:01 ET, market OPEN, next close 16:00 ET — FULL DAY, first-party on `clock`) — **DECISION: HOLD. ZERO ORDERS. NOTHING STAGED. NO STOP TOUCHED BY HAND.**
+
+### ✓✓ THE LEAD — ALL THREE CANDIDATES RE-STRUCK ON **LIVE RTH PRINTS**, AND ALL THREE MOVED **AWAY**
+The pre-market could not strike a single candidate gate — every `snapshot.latestTrade` was stale at yesterday's close. This run struck all three on live RTH trades timestamped 14:36Z. **The stale-close reads were flattering: the real prints are worse on every one.**
+| Cand | Limit | Pre-mkt (STALE 12/10 close) | **LIVE RTH 14:36Z** | vs limit | 5-day sector | Verdict |
+|---|---|---|---|---|---|---|
+| **DIS** | ≤ $131.00 | $132.445 (+1.10%) | **$133.49** | ⚠ **+1.90% ABOVE** | ✓✓ **XLC 1st, only green** | ⚠ **DECLINED — price WIDENED 0.80 pp** |
+| **NUE** | ≤ $266.22 | $253.02 (−4.96%) | **$253.195** | ✓ **−4.89% BELOW, TRIGGERED** | ⚠⚠ **XLB 11th, LAST** | ⚠⚠ **DECLINED ON RULE 9** |
+| **GE** | ≤ $329.52 | $335.035 (+1.67%) | **$341.52** | ⚠ **+3.64% ABOVE** | ⚠ XLI 10th | ⚠ **DECLINED twice over — price gapped 1.97 pp further** |
+- ✓✓ **DIS REMAINS THE ONLY CANDIDATE WHOSE SECTOR PASSES THE 5-DAY TEST, AND IT IS THE ONLY ONE DECLINED ON PRICE ALONE.** Had the stale pre-market close been trusted it would have read 1.10% away; the live print says 1.90%. **Rule 13 did real work this run — it is the reason no order was sized off a flattering stale read for the second consecutive session.**
+- ⚠⚠ **THE INTERSECTION IS EMPTY: the one name with a qualifying sector fails price, and the one name that passes price sits in the worst sector of eleven. Rule 2's floor stays breached because there is nothing that clears BOTH gates — not because sizing, slots or weekly count block anything.**
+
+### Account — ✓ RECONCILED TO $0.01, **SEVENTH CONSECUTIVE CLEAN RUN**
+| Field | Value |
+|---|---|
+| Equity | **$98,480.70** |
+| Last equity (12/10 settle) | $97,799.95 → **+0.6961%** |
+| Cash | $32,804.40 |
+| Long market value | $65,676.30 |
+| Positions | **4** (rule 3 wants 5-6) |
+| Open orders | 4 — all trailing stops, all `new`, all `trail_percent: 10` |
+| `daytrade_count` | ⚠ **ABSENT from the payload, 5th session** |
+| Today's fills | ✓ `activities FILL 2026-12-11` → **`[]`** — first-party, nothing filled |
+- ✓ Σ(qty × current_price) = $65,676.29 vs API `long_market_value` $65,676.30 — residual **$0.01**, rounding.
+- ⚠ **Options fields present and REFUSED as every session: `options_approved_level: 3`, `options_trading_level: 3`. NO OPTION WILL EVER BE TRADED.**
+
+### Positions — live RTH marks, 09:38:01 ET
+| Sym | Qty | Entry | **Live mark** | plpc | wt% | −7% cut | to cut | Stop | to stop | +15% gate | to gate |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| MCD | 72 | 270.2000 | 286.07 | **+5.873%** | ⚠ **20.9148%** | 251.2860 | 13.823% | 259.8030 | 10.108% | 310.7300 | 8.622% |
+| TTWO | 80 | 236.5724 | 226.595 | −4.217% | 18.4073% | 220.0123 | **2.992%** | 220.3290 | **2.845%** | 272.0582 | 20.063% |
+| HSY | 90 | 182.7200 | 182.04 | −0.372% | 16.6364% | 169.9296 | 7.126% | 166.0500 | 9.632% | 210.1280 | 15.429% |
+| CLX | 93 | 101.6906 | 113.635 | **+11.746%** | 10.7311% | 94.5723 | 20.156% | 104.0175 | 9.246% | **116.9442** | ⚠ **2.886%** |
+- ✓✓ **HSY's forced-cut gate HELD ITS RECOVERY at 7.126% — it was 2.5912% away at the 12/10 midday. The urgency that dominated two sessions is gone.**
+- ✓ **TTWO's cut line $220.0123 still sits BELOW its stop $220.329 — the stop fires FIRST, by $0.3167. Structurally unchanged; 2.845% of room.**
+- ⚠ **CLX's rule-6 gate is now 2.886% away — INSIDE 3% for the first time. It approached again (3.4905% pre-market → 2.886%). See handoff (ii): arming it needs a cancel-first that standing instruction (vi) forbids.**
+
+### ⚠⚠ SECTOR MOMENTUM — STRUCK **LIVE** AT 14:36Z. TEN OF ELEVEN GREEN ON ONE DAY; **XLC STILL THE ONLY GREEN ON FIVE**
+| Sector | 12/04 | 12/10 close | **LIVE 14:36Z** | 1-day | **5-session** | 5d rank |
+|---|---|---|---|---|---|---|
+| **XLC** | 108.03 | 109.53 | **110.18** | +0.593% | ✓✓ **+1.990%** | ✓✓ **1st — STILL THE ONLY GREEN SECTOR** |
+| XLRE | 44.36 | 43.37 | 43.755 | +0.888% | −1.364% | 2nd |
+| XLP | 92.62 | 89.91 | 90.67 | +0.845% | −2.105% | 3rd |
+| XLV | 185.38 | 179.64 | 180.29 | +0.362% | −2.746% | 4th |
+| XLU | 44.41 | 42.88 | 43.105 | +0.525% | −2.939% | 5th |
+| XLF | 56.45 | 54.67 | 54.70 | +0.055% | −3.100% | 6th |
+| XLY | 119.95 | 114.36 | **116.10** | ✓ **+1.521%** | −3.210% | 7th |
+| XLK | 160.81 | 154.20 | 154.31 | +0.071% | −4.042% | 8th |
+| XLI | 170.65 | 162.46 | 163.655 | +0.736% | −4.099% | 9th |
+| XLB | 52.59 | 49.75 | 50.38 | ✓ **+1.266%** | ⚠⚠ **−4.203%** | 10th |
+| **XLE** | 62.91 | 61.79 | **59.22** | ⚠⚠ **−4.159%** | ⚠⚠ **−5.866%** | **11th, LAST** |
+| *SPY* | *728.08* | *703.50* | *705.18* | *+0.239%* | *−3.145%* | — |
+*(12/04 and 12/10 closes date-pinned from `bars 1Day sip` by `t[:10]`. Live column is `snapshot.latestTrade`, all eleven timestamped 14:36:26–14:36:36Z — **genuine RTH prints, not the stale pre-market reads**, and disclosed as such per standing instruction (iv)(2).)*
+- ⚠⚠ **XLE COLLAPSED TO LAST FROM 2nd, AND THE CAUSE IS THE DATED OIL PRINT: −4.159% on the day, −5.866% on five sessions. WTI ≈ $78.02 / Brent ≈ $85.75, both ≈−5%.** The de-escalation story is repricing energy in real time. ✓✓ **THE BOOK HOLDS NO ENERGY — XLE exited long ago, GEHC closed 12/10. This cost the book nothing and it would have cost it 4.16% today.**
+- ⚠⚠ **THE ONE-DAY READ FLIPPED AGAIN — 11 of 11 RED yesterday, 10 of 11 GREEN today. This is the FOURTH inversion in five sessions and it re-proves 12/10's finding (b) on a third independent instance. This run does NOT adopt either window as operative; rule 9 has no stated window and the weekly review owed TODAY must set one.**
+- ✓✓ **THE FIVE-SESSION READ IS STABLE WHERE THE ONE-DAY READ IS NOT: XLC has now been the sole green sector on this window across THREE consecutive reads (12/10 midday, 12/11 pre-market, 12/11 open), and its lead WIDENED from 3.17 pp to 3.35 pp.** That stability is itself the evidence the review needs.
+
+### THE TAPE — a flat-to-slightly-firm bounce on no data, and the bounce is REAL but SHALLOW
+- ✓ **12/10 settle re-confirmed from a dated secondary (Upstox, 12/11): Dow −3.13% to 49,148.59; S&P 500 −2.91% to 7,046.57, selloff tied to AI-funding fears.** Matches this log's own date-pinned SPY $703.50.
+- ✓ **TODAY'S OPEN, DATED AND NAMED: CNBC's 12/11 live blog — Nasdaq +0.2% just after the bell, S&P 500 just below flat, Dow −60 pts (−0.1%).** Live SPY $705.18 is **+0.239%**, i.e. slightly firmer than CNBC's read by the time of this run's 14:36Z print. **Pre-open futures were called flat (Dow/S&P ≈−0.1%, Nasdaq-100 −0.5%).**
+- ⚠ **Treat as a shallow bid, NOT a recovery: the tape has retraced 0.24 pp of a 2.91 pp loss. The pre-market's risk factor 1 — "a green pre-market on the day after a 3% rout is the least reliable signal in this log's history" — is NOT yet falsified and is carried forward unchanged.**
+- ✓ **NO US ECONOMIC RELEASE TODAY, re-confirmed. November PPI is Tue 12/15. No earnings of consequence.**
+- ⚠ **VIX — 20th CONSECUTIVE SESSION UNOBTAINABLE. NOT FILED.** No allow-listed source; owner decision (4).
+- ⚠⚠ **PERPLEXITY RETURNED HTTP 401 — 45th CONSECUTIVE SESSION. The routine's research step has never once run as written. WebSearch fallback used, as `scripts/perplexity.sh` itself directs on exit 3.**
+
+### Held names — ⚠ NO DATED 12/11 ITEM ON ANY OF THE FOUR. NO THESIS MOVED.
+- **TTWO** — ⚠ **NOTHING DATED 12/11 could be found; the search layer returned no coverage newer than the 12/10 Morningstar SELL.** The valuation downgrade stands un-refreshed and un-contradicted. ✓ **The driver is unchanged: GTA VI ~53M week-one copies, FY27 net bookings $8.0–8.2bn reaffirmed, Oppenheimer $300 and Wolfe $289 both Outperform.** ⚠ **`investing.com` was NOT retried this run (RTH time budget) — primary confirmation of the SELL remains open as owner decision (2). A SELL rating on 18.41% of equity is still snippet-sourced, 2nd session.**
+- **HSY** — ⚠ **NO DATED 12/11 ITEM. The search layer surfaced only pre-December material (Oct 2026 guidance cut to ≈3% organic growth; RBC target $190 from $206; Argus Buy→Hold in August), and those reports CONFLICT with each other on whether the 2026 outlook was raised or cut. NOT filed as thesis-relevant — undated/contradictory per rule 14's standard.** The 12/03 8-K remains un-retrievable. ⚠ **RULE 12 UNDISCHARGED AN 11th SESSION on a 16.64% sleeve.** ✓ But the cut gate is 7.126% away, so this is a documentation failure, not a live risk.
+- **CLX** — nothing dated. ✓ **+11.746%, the book's strongest name.** XLP 3rd of eleven on 5 sessions, and it MOVED UP (4th → 3rd).
+- **MCD** — nothing dated. ✓ **+5.873% while XLY is −3.210% over five sessions — the upward decoupling from its sector continues, now +9.08 pp.** ✓ Dividend $138.96 pays **12/15 (Tuesday, 2 sessions out)**; `activities DIV` correctly empty until then. ⚠ GEHC's $5.28 is FORFEIT, not carried.
+
+### ⚠ RULE 3 — MCD's BREACH, **20th SESSION**, AND THE NOMINAL CURE GREW TO 4 SHARES
+- **20.9148% vs the 20% cap** — limit $19,696.14, held $20,597.04. **Breach 0.9148 pp, WIDENED from 20.8313% (+0.0835 pp)** — the pre-market's single-session narrowing is reversed, and this time the mechanism is MCD rising (+$2.41 on the pre-market mark) faster than the equity base.
+- ⚠⚠ **RE-SOLVED ON THIS RUN'S OWN EQUITY AND PRICE, AND IT CHANGED: 69 sh = 20.0433% — the 3-share cure NO LONGER CLEARS AT ALL. 68 sh = 19.7529%. THE 4-SHARE CURE IS NOW THE NOMINAL CURE, NOT MERELY THE DURABLE ONE.** The handoff's warning that 3 shares "clears by less than one intra-read drift" is confirmed by the drift actually happening.
+- ⚠ **STILL STRUCTURALLY BLOCKED: `qty_available: 0` on all four — the GTC stops hold every share. A cure requires cancel-first, which standing instruction (vi) forbids absent an answer to decision 8. NOT IMPROVISED. Carried to the weekly review owed TODAY.**
+
+### ⚠⚠ RULE 2 — FLOOR BREACHED A **THIRD** SESSION, CURE DECLINED A THIRD TIME, AND THE REASON IS NOW PRECISE
+- **Deployment 66.6895%** (LMV $65,676.30 / equity $98,480.70). Floor $73,860.52 · ceiling $83,708.60. **Shortfall to floor $8,184.22. Headroom to ceiling $18,032.30.**
+- ⚠ **Breach 8.3105 pp. IMPROVED a second session (66.2646% → 66.5406% → 66.6895%) and again ONLY because marks rose — not one share was bought.**
+- ⚠ **Position count 4 against rule 3's "5-6" — below the position minimum as well as the capital floor. 2 slots free. Rule 8 has all 3 weekly slots free. Ceiling permits $18,032.30.**
+- ✓✓ **THE DECLINE IS NOW PRECISELY ATTRIBUTABLE AND IT IS NOT "NO QUALIFYING SECTOR" ANY MORE: a sector DOES qualify on the stable window (XLC, +1.990%, sole green, 3rd consecutive read). The block is that its only screened name, DIS, is 1.90% ABOVE its documented limit on a LIVE print. The cure is one price move away, not one rule away.**
+- ⚠⚠ **STILL NO RESTORATION PROCEDURE IN THE RULEBOOK. NOT INVENTED HERE. Third session live-breached.**
+
+### ✓✓ CHALLENGE-TO-DATE — **NEW PHASE HIGH, AND IT IS NOT PROVISIONAL THIS TIME**
+- **Book $98,480.70 vs $100,000.00 basis → −1.5193%.**
+- **SPY $776.34 → $705.18 (LIVE RTH print) → −9.1661%.**
+- ✓✓ **CTD LEAD +7.6468 pp — A NEW PHASE HIGH, exceeding the pre-market's +7.4222 pp by 0.2246 pp and the prior settled high by 0.8227 pp.** ✓ **AND UNLIKE THE PRE-MARKET'S, THIS SPY LEG IS A LIVE RTH TRADE, NOT A THIN SINGLE PRE-MARKET PRINT — the phase high is struck on a real tape.**
+- ✓✓ **TODAY: book equity +0.6961% vs SPY +0.2388% → the book is BEATING THE TAPE by +0.4573 pp on a bounce day, having also beaten it on the −2.9% rout day.** Two consecutive sessions of outperformance in opposite tapes.
+- ✓ **The honest attribution, repeated because it remains true: the lead exists largely BECAUSE of the defensive tilt and the 33.3% cash this desk logs as a rule-2 failure. On a tape −9.17% CTD, under-deployment has been an asset. That does not make it compliant.**
+
+### Risk factors carried into the session
+1. ⚠⚠ **The bounce has retraced 0.24 pp of a 2.91 pp rout on zero data. Day two of a post-hike, post-CPI repricing is not resolved by a flat Friday.**
+2. ⚠⚠ **The book is 47.55% bond-proxy defensives (XLP 27.37% + MCD 20.91%) into a Fed that HIKED and moved its 2027 median dot 4.1% → 4.6%. It won on both of the last two tapes; the structural risk is unchanged.**
+3. ⚠ **XLP ALONE IS 27.3675% ACROSS TWO NAMES (CLX + HSY) and NO RULE FORBIDS IT.** Weekly-review item (e), live and unaddressed.
+4. ⚠ **TTWO 2.845% from a stop that fires before its cut line, carrying a corroborated valuation-only SELL. A fill drops deployment to ≈48%, compounding the live rule-2 breach.**
+5. ⚠ **CLX is 2.886% from rule 6's +15% gate — INSIDE 3% for the first time. The arming hazard is no longer hypothetical this week.**
