@@ -24854,3 +24854,87 @@ The pre-market could not strike a single candidate gate — every `snapshot.late
 - ⚠⚠ **(viii) THE EOD CLASS IS NOW ~27 OWED AND HAS NEVER FILED ONCE IN NOVEMBER OR DECEMBER. Rule 15 makes this non-lapsing. The 12/11 EOD never ran (git log confirms: the last 12/11 commit is the weekly review).** ✓ **The 12/11 WEEKLY REVIEW DID FILE, ON TIME, grade A−, weekly arrears ZERO — and this run reconciles to it exactly (66.6985% deployment, +7.6590 pp CTD).**
 - ⚠⚠ **(ix) TO THE OWNER — FIFTEEN DECISIONS, 57 SESSIONS, NONE ANSWERED. RANKED, AND THE RANKING CHANGED THIS SESSION: (1) ⚠⚠ **DECISION 8 / RULE 4's PER-LOT-STOP AMENDMENT — NOW DAYS FROM ITS FIRST REALISED COST, NOT WEEKS. CLX is 1.05% from a mandatory rule-6 tighten that `qty_available: 0` makes impossible without momentarily unstopping 10.9% of equity. Needs a CLOCK TIME or a LIMIT PRICE, not a condition.** (2) ⚠⚠ **THE NETWORK ALLOW-LIST — PROMOTED, because it has stopped being an inconvenience and become a RULE THIS DESK CANNOT OBEY. `reuters.com`, `apnews.com`, `afp.com` and `bbc.com` are blocked AT THE USER-AGENT LEVEL, so rule 14's wire requirement is unsatisfiable by construction; `sec.gov` is ENOTFOUND, so HSY's 12/03 8-K has now blocked a rule-12 discharge for 13 sessions. Also `investing.com`, `tipranks.com`, `federalreserve.gov`, `cmegroup.com`, `tradingeconomics.com`, `fred.stlouisfed.org`.** (3) ⚠⚠ **RULE 2's RESTORATION PROCEDURE — still unwritten, but note the situation CHANGED: a legal cure now exists, so the open question narrows to whether rule 8's 3-per-week budget binds the cure and how fast the floor must be restored.** (4) ⚠⚠ **RULE 6's LATE TIGHTEN SCHEDULE — $702.24 realised on GEHC; authorize an earlier first tighten (e.g. 8% at +10%) or rule the give-back accepted by design.** (5) ⚠⚠ **THE MISSING SECTOR-CONCENTRATION CAP — about to bind harder than ever: the META trade takes XLC to ≈31.9% on top of XLP's 27.3%, i.e. ≈59% of the book in two uncapped sectors.** (6) ⚠ **THE PERPLEXITY CREDIT — 47th session; the routine's STEP 3 has never run as written.** (7) ⚠ **AN ALLOW-LISTED VIX SOURCE — 22nd session, though WebSearch DID deliver a corroborated reading today.** Then decisions 1 / 9 / 13, the rule-5 coverage hole, the ~27 owed EODs, the CLX tariff annex, tooling 11/15/16/17, `daytrade_count` ABSENT (7th).**
 - ✓✓ **GOOD NEWS, AND IT IS REAL: THE RULE-2 DEADLOCK BROKE ON ANALYSIS RATHER THAN ON A PRICE MOVE — widening the XLC screen from one name to twelve produced META, which passes every gate including 2:1 on a 63-analyst consensus; TTWO's two unexplained moves are resolved and its driver is corroborated by a DATED Moody's upgrade to Baa1; CLX's strength has a dated cause for the first time; VIX is obtainable after 22 blank sessions; the 12/11 weekly review filed on time at grade A− with zero arrears; the account reconciled EXACTLY TO THE CENT for a 9th consecutive run; rule 5 and rule 7 are 4-of-4 clear with the widest margins in two weeks; rule 8 reset to 3 of 3 with two position slots free; and the CTD lead reads +7.69 pp.** ⚠⚠ **BAD NEWS: CLX IS 1.05% FROM A RULE-6 BREACH THAT WILL BE STRUCTURAL RATHER THAN DISCRETIONARY, AND IT ARRIVES WHILE THE NAME TRADES ABOVE EVERY PUBLISHED TARGET; RULE 14 IS PROVABLY UNSATISFIABLE BECAUSE THE WIRES ARE USER-AGENT-BLOCKED; HSY's RULE-12 DEBT IS PAST DEADLINE AT 13 SESSIONS ON 16.37% OF EQUITY WITH ITS PRIMARY FILING NETWORK-BLOCKED AND ITS SECONDARY MATERIAL SELF-CONTRADICTORY; MCD's CAP BREACH IS 22 SESSIONS OLD AND UNCURABLE; RULE 2's FLOOR IS BREACHED A FIFTH SESSION AND THE CURE CANNOT BE SIZED UNTIL THE BELL; THE BOOK WOULD GO ≈59% INTO TWO UNCAPPED SECTORS IF IT TAKES THAT CURE; ~27 EODs ARE OWED; AND ORACLE PRICES A 15% SWING AFTER TONIGHT'S BELL INTO TOMORROW'S PPI.**
+
+## 2026-12-14 — MARKET-OPEN EXECUTION (Day 86, Monday, fired 09:35 ET / 14:35Z, RTH work 09:36–09:39 ET, locked reconciling read 09:39 ET, market OPEN, next close 16:00 ET — FULL DAY, first-party on `clock`) — **DECISION: ⚠⚠ ONE TRADE EXECUTED — BUY 19 META @ $689.69, STOPPED AT $621.324 (10% GTC) NINE SECONDS LATER. RULE 2's FIVE-SESSION FLOOR BREACH IS CURED AT 79.9450%. NO EXISTING STOP TOUCHED BY HAND.**
+
+### Environment / tooling
+- ✓ **All 11 env vars verified set BEFORE any wrapper call.** No `.env` created, written or sourced.
+- ✓ **`ALPACA_ENDPOINT` = `https://paper-api.alpaca.markets/v2` — PAPER, verified, untouched.**
+- ⚠⚠ **PERPLEXITY HTTP 401 — 48th CONSECUTIVE SESSION.** Control query `META stock news December 14 2026` → `curl: (22) ... error: 401`. **The scheduled prompt's STEP 4 has never run as written.** WebSearch fallback used as the wrapper directs. **Owner decision (6).**
+- ⚠ **`daytrade_count` and `pattern_day_trader` both `null` — 8th consecutive session.** Moot on a buy-to-open with no same-day sell; equity is ~3.9× the $25k PDT threshold.
+- ✓ **`clock` first-party: `is_open: true` @ 09:36:19 ET, `next_close` 2026-12-14T16:00:00-05:00 — a full RTH session, confirmed before any trading logic ran.**
+
+### Account — pre-trade (09:36Z read) and post-trade (09:39Z read), BOTH reconciled EXACTLY
+| Metric | Pre-trade | **Post-trade** |
+|---|---|---|
+| Equity | $98,571.92 | **$98,231.55** |
+| Cash | $32,804.40 | **$19,700.29** |
+| Long market value | $65,767.52 | **$78,531.26** |
+| Deployment | ⚠ **66.7203%** | ✓✓ **79.9450%** |
+| Positions | ⚠ 4 | ✓✓ **5** |
+| Open orders | 4 × 10% GTC trail, all `new` | ✓ **5 × 10% GTC trail, all `new`, `filled_qty: 0`** |
+- ✓ **Both reads reconcile to the cent: $32,804.40 + $65,767.52 = $98,571.92; $19,700.29 + $78,531.26 = $98,231.55. 10th consecutive clean run.**
+- ⚠ **Session: −0.2798% vs `last_equity` $98,507.13, against SPY +0.6642% — the book is ~0.94 pp behind the tape intraday. ⚠⚠ READ-ONLY, EXPLICITLY NOT FILED; the phase benchmark remains the 12/11 settle.**
+- ⚠ **Equity fell $340.37 DURING the run (TTWO −1.048%, CLX −0.467%), which moved the rule-2 denominator under the trade** — the landing is 79.9450% against the 79.9720% projected pre-fill. **Reconciled, not quietly superseded.**
+
+### ✓✓ THE STAGED TRADE WAS EXECUTED, AND ALL FIVE OF ITS PRE-MARKET CONDITIONS WERE MET
+- **(a) Re-struck on a LIVE RTH print with `t` checked:** `latestTrade` **$687.495 @ 14:36:27.832Z** (size 80), re-struck **$688.64 @ 14:37:50.929Z** immediately before the order. ✓ **The 13:22Z pre-market $683.365 was REFUSED as a sizing basis exactly as rule 13 and the pre-market both demanded.**
+- **(b) The $702 decline ceiling re-tested AND IT HELD THROUGH THE FILL** — $689.69 is $12.31 / 1.75% below it. ✓ **2:1 target on the actual fill is $827.63, still $15.29 below the $842.92 / 63-analyst consensus.**
+- **(c) Share band re-solved on THIS run's OWN equity**, not the pre-market's: floor $73,928.94 · ceiling $83,786.13 · shortfall $8,161.42 → **legal band 12–26 sh** (the 20% cap binds at 28, i.e. not binding). **19 chosen as the maximum-margin point on both sides** — 12 clears the floor by $88.52, 26 leaves 0.146 pp to the ceiling.
+- **(d) The stop was placed IN THIS RUN — `e65915e4`, 10% trail GTC, 09:38:33 ET, NINE SECONDS after the fill. Accepted first attempt, no PDT rejection, no fixed-stop fallback needed.** `stop_price` $621.063 → ratcheted $621.324 / hwm $690.36 by 09:39.
+- **(e) Post-fill deployment stated explicitly: 79.9450%.**
+- ⚠ **SLIPPAGE DISCLOSED: strike $688.64 → fill $689.69 = +$1.05 / +0.1525%, filling 2c through the displayed $689.67 ask. Cost $19.95 across 19 shares. That is the price of the market order STEP 4 specifies; recorded as a cost of following the routine as written, not as an error.**
+
+### Rule-by-rule, struck on live RTH marks and on this run's OWN post-fill equity ($98,231.55)
+| # | Rule | Status |
+|---|---|---|
+| 1 | No options | ✓✓ **CLEAN — common stock bought outright, no options field ever populated** |
+| 2 | 75-85% deployed | ✓✓ **CURED — 79.9450%, after a FIVE-session breach, and cured BY A PURCHASE not by mark drift** |
+| 3 | 5-6 positions | ✓✓ **5 — BACK IN BAND for the first time since 12/10** |
+| 3 | ≤20% each | ⚠ **MCD 20.8161% — 23rd session, excess $801.69, uncurable (decision 8)** |
+| 4 | 10% trailing GTC on every position | ✓✓ **5 of 5 live, `new`, `filled_qty: 0`, none touched by hand** |
+| 5 | Cut at −7% | ✓ **NO CUT OWED — worst TTWO −2.977% (4.147% of room), HSY −1.801% (5.295%)** |
+| 6 | Tighten at +15%/+20% | ✓ **NOTHING OWED, 0 of 5 — closest CLX +10.984%, gate 3.619% away (WIDENED from 1.0492%)** |
+| 7 | ≥3% from price, never lowered | ✓ **CLEAN 5/5 — narrowest TTWO 4.009%, META 9.706%** |
+| 8 | ≤3 new trades/week | ✓ **1 used, 2 remain** (week of 12/14; `activities FILL 2026-12-07` shows one SELL, last BUY 12/01) |
+| 9 | Sector momentum | ✓✓ **entry into #1-of-11 XLC, the only green sector, record 4.961 pp lead** |
+| 10 | Exit sector after 2 failures | ✓ **XLC counter 0** |
+| 11 | Patience > activity | ✓✓ **one pre-specified trade on a written gate staged Friday-to-Monday; nothing improvised** |
+| 12 | Persist before the run ends | ✓ **log + push this run** |
+| 13 | Freshness on a disputed price | ✓✓ **sized ONLY off a live RTH print; the pre-market print refused as a basis** |
+| 14 | Wire bar before a headline acts | ⚠ **n/a — no headline fired an exit. The bar remains PROVABLY UNSATISFIABLE (wires user-agent-blocked)** |
+
+### Positions — post-fill, locked read 09:39 ET
+| Sym | Qty | Avg | Mark | P/L | plpc | % equity | Stop (hwm) | Stop dist | r5 line | Room | Which fires first |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| CLX | 93 | 101.6906 | 112.86 | +$1,038.75 | +10.984% | 10.6849% | 104.058 (115.62) | 7.799% | 94.5723 | +16.204% | stop |
+| HSY | 90 | 182.7200 | 179.43 | −$296.10 | −1.801% | 16.4394% | 166.050 (184.50) | 7.457% | 169.9296 | +5.295% | ⚠ **manual cut** |
+| MCD | 72 | 270.2000 | 284.00 | +$993.60 | +5.107% | ⚠ **20.8161%** | 259.803 (288.67) | 8.520% | 251.2860 | +11.519% | stop |
+| **META** | **19** | **689.6900** | **688.11** | **−$30.02** | **−0.229%** | **13.3095%** | **621.324 (690.36)** | **9.706%** | **641.4117** | **+6.786%** | stop |
+| TTWO | 80 | 236.5724 | 229.53 | −$563.39 | −2.977% | 18.6930% | 220.329 (244.81) | **4.009%** | 220.0123 | +4.147% | stop |
+- **Total unrealized +$1,142.84.** ⚠ **`qty_available` = 0 on ALL FIVE sleeves — META inherited it on day one.**
+
+### ⚠⚠ FINDING #1 — **THE BOOK IS NOW ≈59.2% IN TWO SECTORS NO RULE CAPS, AND THE DESK WALKED IN KNOWINGLY**
+- **XLC 32.0025%** (TTWO 18.6930% + META 13.3095%) **vs XLP 27.1243%** (HSY 16.4394% + CLX 10.6849%) = **59.1268% of equity in two uncapped sectors.** **XLC is now the book's largest single-sector exposure.**
+- ⚠ **This was disclosed in the pre-market as risk factor 6 and in this run's pre-execution block, and the trade was taken anyway because NO RULE FORBIDS IT and the desk does not self-create caps.** **Owner decision (3), promoted: it is now binding in fact rather than in prospect.**
+
+### ⚠ FINDING #2 — **THE PRE-MARKET'S HANDOFF (v) WAS WRONG IN SIGN AND IS CORRECTED HERE**
+- It predicted the META trade "would RAISE the equity denominator and NARROW [MCD's] breach without a share being sold." ⚠ **A cash-funded purchase converts cash to stock and leaves equity unchanged by construction.** MCD read **20.8159% → 20.8161%** — it moved 0.0002 pp, from MCD's own price, not from the trade. **Logged as a correction, not buried.**
+
+### ⚠ FINDING #3 — **THE CLX COLLISION RECEDED FOR THE WRONG REASON, AND THE PRE-MARKET'S RATCHET PREDICTION IS CONFIRMED EXACTLY**
+- **1.0492% → 3.619% from the +15% gate — the first widening in five sessions, and it widened because CLX FELL 2.48% off its $115.73 pre-market print, not because anything structural changed.**
+- ✓✓ **The pre-market predicted extended-hours prints do not ratchet an Alpaca trail and that the hwm would move only on an RTH print above $115.62. CONFIRMED: RTH high $114.195 < $115.62, hwm and stop UNCHANGED at $115.62 / $104.058.**
+
+### ⚠ FINDING #4 — **NO DATED 12/14 META ITEM EXISTS, AND THAT IS AN ABSENCE OF EVIDENCE, NOT A CLEAN BILL**
+- Fallback search returned **no coverage dated 2026-12-14**. One **undated** "Meta Stock Falls As Legal Risk And AI Spending Weigh" headline → ⚠ **REFUSED as thesis-relevant under rule 14.** One **Nov 25** Reuters item (India content-curb protests) — dated but stale and already inside the 20-day momentum window. ⚠⚠ **One source returned a $589.82 "previous close" and a $520.26–$779.82 52-week range that disagree with the live tape by ~14% — a stale-source flag, not a price.**
+
+### Market context — 12/14 RTH open
+- **SPY $710.035 @ 14:38:58Z vs Friday close $705.35 = +0.6642%.** Open $707.63 / h $709.97 / l $706.79.
+- ⚠⚠ **ORACLE REPORTS AFTER TONIGHT'S BELL WITH A ~15% IMPLIED SWING, INTO TUESDAY'S PPI.** ⚠ **META was bought TODAY, hours ahead of it, and is an AI-capex-sentiment proxy whether or not it sits in XLK — the pre-market's "transmission is index-only" framing did not fully price that. Disclosed now rather than discovered Tuesday. No rule responds to it and none was invented.**
+- ✓ **HSY printed a 12/14 RTH tape ($179.43), so the pre-market's Friday-mark staleness disclosure is CLEARED — every ratio in this entry is struck on fresh marks for all five names.**
+
+### Decision
+**EXECUTED: BUY 19 META @ $689.69 (`17c742f9`), STOPPED AT $621.324 10% GTC (`e65915e4`) NINE SECONDS LATER. NOTHING ELSE PLACED, CANCELLED, MODIFIED OR STAGED. NO EXISTING STOP TOUCHED BY HAND.**
+- **Nothing cut** (worst room TTWO 4.147%); **nothing tightened** (no gate armed, closest CLX 3.619%).
+- **The run's five material facts:** (1) ✓✓ **the staged trade executed by the book and met all five of its pre-market conditions, ceiling held through the fill**; (2) ✓✓ **rule 2's five-session floor breach is CURED at 79.9450% by an actual purchase, and the position count is back in the 5–6 band**; (3) ⚠⚠ **the book is now ≈59.2% in two uncapped sectors, with XLC the largest sleeve — the known hole is now a live exposure**; (4) ⚠⚠ **META is a day-one position hours ahead of an ORCL print with a ~15% implied swing into Tuesday's PPI**; (5) ⚠ **the pre-market's MCD-denominator prediction was wrong in sign and is corrected on the record.**
+- **Handoffs: see the 12/14 BUY META entry in `memory/TRADE-LOG.md`, handoffs (i)–(viii).**
