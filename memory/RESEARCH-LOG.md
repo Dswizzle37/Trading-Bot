@@ -24938,3 +24938,50 @@ The pre-market could not strike a single candidate gate — every `snapshot.late
 - **Nothing cut** (worst room TTWO 4.147%); **nothing tightened** (no gate armed, closest CLX 3.619%).
 - **The run's five material facts:** (1) ✓✓ **the staged trade executed by the book and met all five of its pre-market conditions, ceiling held through the fill**; (2) ✓✓ **rule 2's five-session floor breach is CURED at 79.9450% by an actual purchase, and the position count is back in the 5–6 band**; (3) ⚠⚠ **the book is now ≈59.2% in two uncapped sectors, with XLC the largest sleeve — the known hole is now a live exposure**; (4) ⚠⚠ **META is a day-one position hours ahead of an ORCL print with a ~15% implied swing into Tuesday's PPI**; (5) ⚠ **the pre-market's MCD-denominator prediction was wrong in sign and is corrected on the record.**
 - **Handoffs: see the 12/14 BUY META entry in `memory/TRADE-LOG.md`, handoffs (i)–(viii).**
+
+## 2026-12-14 — MIDDAY AFTERNOON ADDENDUM (Day 86, Monday, fired 13:05 ET / 18:05Z, locked read 13:08:49 ET, market OPEN, next close 16:00 ET — first-party on `clock`) — **RESEARCH TRIGGERED BY TWO SHARP MOVES: TTWO −6.25% (STOPPED OUT) AND META −3.64% ON DAY ONE. NEITHER RESOLVES TO A DATED COMPANY EVENT.**
+
+### Research trigger (routine STEP 6 — "something moving sharply with no obvious cause")
+- **TTWO −6.252%** ($217.41 vs prev close $231.91; day o $230.39 / h $231.33 / l $215.60) — **its rule-4 trail filled at 11:41 ET, 80 sh @ $220.24625 avg, realized −$1,306.09 / −6.901%.** See the 12/14 MIDDAY SCAN entry in `memory/TRADE-LOG.md`.
+- **META −3.6437%** ($662.17 vs prev close $687.21; day o $686.34 / h $692.48 / l $657.20 / vw $677.936 / v 461,516) — **bought this morning at $689.69.**
+
+### ⚠⚠ TOOL STATUS — PERPLEXITY HTTP 401, **49th CONSECUTIVE SESSION**
+- `bash scripts/perplexity.sh "META Meta Platforms stock down 4% December 14 2026 cause"` → `curl: (22) The requested URL returned error: 401`.
+- ⚠⚠ **The scheduled prompt's STEP 3 — "Use Perplexity to analyze market conditions and identify trading signals" — HAS NEVER ONCE RUN AS WRITTEN IN 49 SESSIONS.** WebSearch fallback used exactly as the wrapper's own `exit 3` path directs. **Owner decision (7): `console.perplexity.ai/project/billing`.**
+
+### TTWO — cause researched, thesis NOT broken, finding recorded anyway
+- **Converging account: post-launch profit-taking and a valuation de-rate after the record GTA VI launch, with a Morningstar SELL recommendation ("the excitement surrounding GTA VI was already priced in") recurring across coverage.** One item attributes the move to "ongoing institutional profit-taking and valuation debates."
+- **Fundamentals UNCHANGED:** net-bookings guide **$3.35–3.5bn** vs **$1.76bn** a year earlier; **FQ3 reports Feb 8**; consensus mean target **~$292** with analysts divided.
+- ⚠ **NO company announcement, no guidance cut, no 8-K, no official statement explaining the move.**
+- ⚠⚠ **SOURCE-QUALITY FLAGS, STATED RATHER THAN SMOOTHED: coverage disagrees on today's magnitude (−3.27% / −4.06% / live tape −6.252%), and one item circulated a GTA VI *delay* rumour that is incompatible with the game having already launched. The delay story is REJECTED, not merely discounted.**
+- ✓ **Conclusion: a valuation de-rate, not a thesis break. It is moot for position management — rule 4's trail had already closed the position before this research ran — but it is the evidence base for the 12/18 weekly review's ruling on whether this counts as a rule-10 "failed trade."**
+
+### ⚠⚠ META — SHARP MOVE, NO CONFIRMED DATED CAUSE, AND THE LEAD CANDIDATE IS DISCLAIMED BY ITS OWN SOURCE
+- **Candidate: a weekend Instagram / Facebook / WhatsApp outage.** ⚠⚠ **REFUSED as thesis-relevant under rule 14, and the refusal rests on the candidate source's OWN words: the single 12/14-dated piece states that NO analyst has tied the dip to the outage, and reports the Downdetector count had fallen to ~191 US reports from ~34,000 late Sunday — the outage was winding DOWN before the opening bell.**
+- ⚠⚠ **THIRD-PARTY QUOTES CONFLICT BADLY AND ALL WERE REFUSED AS A BASIS UNDER RULE 13 — every ratio in today's logs is struck on the live Alpaca tape instead:** −0.61% @ 10:00:19 ET ($683.14) · "about −1.4%" late morning · −3.36% @ 12:18:39 ET ($663.76) · **live tape −3.6437% @ 18:06:54Z ($662.17)**. **The freshest source wins and the stale ones are named, not averaged.**
+- ⚠ **`www.benzinga.com` → ENOTFOUND** on "Meta Stock Moves Lower: What's Going On?" (URL path dates it 26/12) — **the one item that might have carried a dated cause could not be retrieved. NEW ENTRY FOR THE ALLOW-LIST, owner decision (3).**
+- ⚠⚠ **FILED AS AN ABSENCE OF EVIDENCE, NOT A CLEAN BILL OF HEALTH — the second consecutive run in which META's move cannot be sourced to a dated item.** ✓ **Rule 14 cuts one way only here: it barred ACTING on the outage story, and nothing was acted on. META sits 3.109% from its rule-5 line regardless of cause, and the line — not the narrative — is what will fire.**
+
+### Sector tape — 12/14 midday, live reads
+| ETF | Last | Session | Note |
+|---|---|---|---|
+| **XLC** | $109.385 | **−1.482%** | ⚠⚠ **worst of the sampled set — this morning's "ONLY GREEN SECTOR, #1 of eleven" leg is under live stress** |
+| XLK | $154.64 | −0.878% | the ORCL complex, pre-print |
+| SPY | $701.20 | −0.5884% | **gave up the entire +0.66% open; day h $711.58 / l $699.28** |
+| XLP | $89.22 | −0.078% | ✓ **the book's 27.26% defensive ballast, holding** |
+- ⚠ **One session does NOT overturn a date-pinned 20-day sector ranking and the desk did NOT re-rank on an intraday print. But "XLC is the only green sector" was this morning's published thesis leg and it is not this afternoon's fact — corrected on the record rather than left standing. The ratified 20-day basis (11/12→12/11) stands until the next date-pinned screen.**
+
+### ⚠⚠ TONIGHT's EVENT RISK — ORACLE, RESEARCHED AND DATED
+- **ORCL reports fiscal Q2 2027 AFTER TONIGHT's CLOSE (2026-12-14).** Consensus **~$1.88–1.89 non-GAAP EPS on ~$21.30–21.31bn revenue**; **Earnings Whispers whisper $1.97, ~5% above consensus**; revenue growth guided **+30–34%** in both constant currency and USD.
+- ⚠⚠ **THE MARKET IS WATCHING CAPEX, NOT EPS: Oracle spent more on capex last quarter than operations brought in, and any upward drift in the $90–95bn capex plan without a matching revenue lift reinforces the AI-spending skepticism. ORCL is already ~−42% since its last report.**
+- ⚠⚠ **TRANSMISSION TO THIS BOOK, STATED PLAINLY: META is an AI-capex-sentiment proxy, was bought THIS MORNING, and is ALREADY −4.016% going into the print — then Tuesday's PPI. The book holds no ORCL and no XLK. NO RULE RESPONDS TO THIS AND NONE WAS INVENTED. It is stated now rather than discovered Tuesday.**
+- ⚠ **Source caveat: the previews are a few days old and one page showed a share price ($125.35) irreconcilable with the others (~$97.00). The consensus figures are used as published; no ORCL price is relied on anywhere in today's logs.**
+
+### Signals identified — and the one that was acted on is "none"
+1. ⚠⚠ **RULE 2's FLOOR BREACH, RE-OPENED BY THE TTWO FILL: 61.5606% deployed, shortfall $13,048.00.** **NOT cured this run — midday is not an entry window, no staged trade with written pre-execution gates exists, rule 13 demands a live strike against a published ceiling, and ORCL prints in under three hours. Handed to the 12/15 pre-market under rule 15.**
+2. ⚠⚠ **XLC's RULE-10 COUNTER 0 → 1, AND IT IS COUPLED TO SIGNAL 1: a floor cure routed into XLC on a second failure would arm the rule against the sector the desk entered yesterday. The desk does NOT pre-commit either way; it records the coupling.**
+3. ⚠ **NO ENTRY SIGNAL TAKEN. Rule 8 has 2 of 3 slots free and there is NO obligation to use them.** Rule 11 governed: **a ratio is not a reason to buy something at 13:08 on a red tape three hours before an AI-bellwether print.**
+4. ✓ **No exit signal: rule 5 returned "no cut owed" (worst META −4.016%, 3.109% of room; HSY 4.924%); rule 6 returned "nothing owed, 0 of 4" (closest CLX 4.756% away).**
+
+### Decision
+**NO ORDERS. NOTHING CUT, NOTHING TIGHTENED, NO STOP TOUCHED BY HAND, NO ENTRY IMPROVISED.** The only change to the book this session was `f24dca7d` filling on its own terms at 11:41 ET. **Full gate table, positions, findings #1–#5 and handoffs (i)–(ix): see the 2026-12-14 MIDDAY SCAN entry in `memory/TRADE-LOG.md`.**
