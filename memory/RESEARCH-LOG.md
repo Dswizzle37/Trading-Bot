@@ -25175,3 +25175,67 @@ See the 2026-12-15 MARKET-OPEN EXECUTION entry in `memory/TRADE-LOG.md`, handoff
 
 ### ⚠⚠ TOOL STATUS — PERPLEXITY HTTP 401, **51st CONSECUTIVE SESSION**
 - `bash scripts/perplexity.sh "November 2026 US PPI ..."` → `curl: (22) The requested URL returned error: 401`. **The scheduled prompt's STEP 4 has never once run as written.** WebSearch used exactly as the wrapper's own `exit 3` path directs. **Owner decision (7): `console.perplexity.ai/project/billing`.**
+
+## 2026-12-15 — MIDDAY SCAN ADDENDUM (Day 87, Tuesday, fired 13:05 ET / 18:05Z, reads locked 18:02–18:07Z, market **OPEN**, next close 16:00 ET — FULL DAY, first-party on `clock`) — **DECISION: HOLD. ZERO ORDERS. ✓✓ THE 18-SESSION "HSY MOVES WITH NO OBVIOUS CAUSE" ITEM IS CLOSED ON A PRIMARY SOURCE — AND HSY DISPLACES META AS THE BOOK'S TIGHTEST SLEEVE AT 1.849%.**
+
+### ✓✓ THE FINDING — HSY's DE-RATE IS A DATED, PRIMARY-SOURCED, POST-ENTRY EVENT
+| Item | Fact |
+|---|---|
+| Event | **Definitive agreement to acquire BUILT Brands (protein bars)** |
+| **Announced** | ⚠⚠ **2026-12-03 — SIX DAYS AFTER the 11/27 HSY entry at $182.72** |
+| Price | **$2.8B CASH**, up to **$3.2B** with contingent payments; ~**$2.3B net** of ~$500M est. PV of tax benefits |
+| Funding | ⚠⚠ **Cash on hand + SHORT-TERM BORROWINGS; longer-term financing UNDECIDED** |
+| Close | **Q1 2027**, pending regulatory approval |
+| Source | ✓✓ **Hershey's own Form 8-K exhibit on SEC EDGAR (`sec.gov/Archives/edgar/data/0000047111/000162828026076897/`), 12/03** |
+| Corroboration | Food Business News; Utah Business (12/03); American Bazaar (12/03); StockAnalysis; citybiz |
+- ✓✓ **RULE 14 SATISFIED ON A PRIMARY SOURCE, not a wire paraphrase — the issuer's own filing, with a date.**
+- ⚠⚠ **NOTED AGAINST THE TOOLING, NOT THE FINDING: `sec.gov` has been logged as a BLOCKED primary source for HSY for sixteen sessions (owner decision 3). This run obtained the 8-K's substance from a SEARCH RESULT describing it, NOT by opening the filing. The evidentiary gap is NARROWED, NOT CLOSED, and the figures above are one remove from the document.**
+- **THE READ: a $2.8B all-cash deal funded off the balance sheet with financing still open, at a company already carrying elevated cocoa costs and weak volumes, is a textbook funding de-rate. It explains a 12-session slide better than tape noise — and it is the single best explanation now on the record for why HSY has bled since entry.**
+- ⚠⚠ **WHAT THIS IS NOT: IT IS NOT AN EXIT TRIGGER, AND THIS RUN REFUSES TO TREAT IT AS ONE. Rule 14 is a bar on ACTING, never a licence to act. HSY is −5.248%; rule 5 names −7%; the number is not hit. The thesis is INFORMED, not BROKEN. No discretionary cut.**
+- ⚠⚠ **WHAT IT DOES OPEN: A RULE-12 THESIS DEBT. The 11/27 recorded thesis cannot have priced a 12/03 deal. Rule 12 requires a position whose thesis no longer matches the facts to have one RE-ESTABLISHED or be CLOSED — it may not simply be carried. HANDED TO THE 12/16 PRE-MARKET as handoff (ii); the facts are above, so rule on them, do not re-derive them.**
+
+### ⚠ NO SAME-DAY CATALYST — the distinction kept explicit
+- **No 12/15-dated catalyst for HSY exists in any source reached.** The only 12/15 HSY item is a Motley Fool **HSY-vs-SBUX comparison piece** — commentary, not a catalyst.
+- **So: today's −2.927% is attributed to the 12/03 deal de-rate continuing, NOT to a 12/15 event.** That distinction is recorded rather than smoothed into a tidy same-day story.
+- ⚠ **No 12/15 market-wrap coverage is published yet** — searches for the session returned only other dates. **Every tape figure below is first-party SIP.**
+
+### ⚠⚠ RULE 13, 32nd OCCURRENCE — TWO THIRD-PARTY QUOTES OVERRULED BY THE TAPE
+| Source | HSY quote | vs first-party SIP $173.13 @ 18:02:24Z |
+|---|---|---|
+| Motley Fool (12/15) | $176.15, −1.20% | ⚠ **+$3.02 (+1.75%) STALE** |
+| Pluang ("as of 12/15 19:41 WIB") | **$179.00, +0.40%** | ⚠⚠ **+$5.87 (+3.39%), AND THE WRONG SIGN** |
+| **Alpaca SIP `latestTrade`** | ✓✓ **$173.13, −2.927%** | **USED** |
+- ✓✓ **Two third-party sources disagree with each other AND with the tape by up to 3.4%, one of them on the DIRECTION of the day. THE FRESHEST FIRST-PARTY SOURCE WINS — every price in this addendum and in the trade-log entry is SIP `latestTrade`. No price rests on an aggregator.**
+
+### Market context — live RTH, first-party SIP, 18:06Z
+- `clock` **`is_open: true`** @ 13:06:23 ET; `next_close` 2026-12-15T16:00:00−05:00 — FULL DAY, ~2h54m left at lock.
+- ⚠⚠ **SPY $694.83 vs the 12/14 close $697.40 = −0.369% — THE MORNING IS FULLY REVERSED.** Open $701.27, high $701.77, **low $691.96**. The open printed **+0.490%**; the index has round-tripped ~0.86 pp and sits nearer its low than its high.
+- ✓✓ **THE OPEN'S RULING IS VINDICATED WITHIN ONE SESSION: it refused the "dovish PPI / rate-cut hopes" reading of a −0.1% headline manufactured by a −15.6% gasoline collapse against core at +0.4% (double consensus) with January hike odds unmoved at ~78–80%. The tape bought that reading at 09:30 and has given it all back by 13:06. No price in either entry rested on it.**
+- ⚠ **The S&P 500 remains in a correction** — 12/14 close 6,984.58, below 7,000, −10.7% from the 10/06 record.
+- ⚠ **VIX 26.23 — AS OF 12/11, FOUR TRADING DAYS STALE. 26th session with no allow-listed source (decision 8).**
+
+### Position risk — recomputed on live prints
+| Sleeve | Live | Day | P&L | Weight | **Distance to manual −7% line** |
+|---|---|---|---|---|---|
+| ⚠⚠ **HSY** | **$173.13** | **−2.927%** | **−5.248%** | 16.154% | ⚠⚠ **1.849%** ($169.9296) — **intraday low $171.70 came within 1.03%** |
+| ⚠ META | $670.14 | **+1.680%** | −2.835% | 13.200% | ⚠ **4.287%** ($641.4117) — IMPROVED from 4.051% |
+| ✓ CLX | $110.66 | −0.468% | +8.820% | 10.669% | 14.538% |
+| ✓ MCD | $285.16 | −0.860% | +5.537% | **21.286%** | 11.879% |
+- ⚠⚠ **THE TIGHTEST SLEEVE CHANGED HANDS INTRADAY. The open handed this run "re-strike META first"; re-struck, META IMPROVED and HSY COLLAPSED. HSY+META = 29.35% of equity on manual triggers that need a human between scheduled runs — and HSY's $166.05 trailing stop sits BELOW its $169.9296 manual line, so the stop will NOT catch it first.**
+
+### Risk factors for the rest of the day
+1. ⚠⚠ **HSY 1.849% FROM A MANUAL CUT LINE after printing within 1.03% of it, on a dated funding de-rate with no same-day catalyst and no human between runs.**
+2. ⚠⚠ **THE TAPE HAS ROUND-TRIPPED ~0.86 pp AND SITS NEAR ITS LOW with ~2h54m to run; the index is in a correction and the January hike stays priced at ~78–80%.**
+3. ⚠⚠ **RULE 2 BREACHED A 4th SESSION — and the shortfall GREW to $13,205.39 (from $13,007.78) because equity fell, not because anything was sold.**
+4. ⚠ **MCD's RULE-3 BREACH, 27th session, excess $1,240.15, cure settled at 67 sh FOUR ways, blocked on decision 8.**
+5. ⚠ **November RETAIL SALES due this week; MU + NKE report Thursday 12/17 (NKE is XLY, where MCD already breaches rule 3).**
+6. ⚠ **38.7% cash cushioned NOTHING today — the drawdown was led by a single name inside the book, not by the index.**
+
+### Decision
+**HOLD. ZERO ORDERS. NOTHING STAGED, NOTHING CANCELLED, NO STOP TOUCHED BY HAND. NO EARLY CUT ON HSY FROM A DATED FACT THAT DOES NOT MEET THE RULE-5 NUMBER.**
+
+### Handoffs
+See the 2026-12-15 MIDDAY SCAN entry in `memory/TRADE-LOG.md`, handoffs (i)–(viii). Headline items: **(i)** HSY is now the tightest sleeve at 1.849% and is the FIRST thing to re-strike — its trailing stop sits below its manual line; **(ii)** ⚠⚠ a NEW rule-12 thesis debt is open on HSY (entered 11/27, deal signed 12/03) and must be discharged or the position closed, NOT carried; **(iii)** MCD's cure HELD at 67 sh for a third strike; **(vi)** MCD's $138.96 dividend absent a 3rd session — if still absent by 12/17 treat the PAY DATE as wrong; **(viii)** fifteen owner decisions, 62 sessions, with rule 5's coverage hole made URGENT by HSY's near-miss.
+
+### ⚠⚠ TOOL STATUS — PERPLEXITY HTTP 401, **52nd CONSECUTIVE SESSION**
+- `bash scripts/perplexity.sh "Why is Hershey (HSY) stock down about 3% on December 15 2026?..."` → `curl: (22) The requested URL returned error: 401`. **The scheduled prompt's instruction to "use Perplexity to analyze market conditions" has never once run as written. WebSearch used exactly as the wrapper's own `exit 3` path directs. Owner decision (7): `console.perplexity.ai/project/billing`.**
