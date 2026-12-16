@@ -25452,3 +25452,43 @@ See the handoff block below. Headline items: **(i)** ⚠⚠ **HSY — CLOSE IN F
 ### ⚠⚠ TOOL STATUS — PERPLEXITY HTTP 401, 54th CONSECUTIVE SESSION
 - `bash scripts/perplexity.sh "November 2026 US advance retail sales..."` → `curl: (22) ... error: 401`. **The scheduled prompt's STEP 4 — "use Perplexity to analyze market conditions and generate trading signals" — has NEVER ONCE RUN AS WRITTEN in 54 sessions.** WebSearch used exactly as the wrapper's own fallback path directs. **Owner decision (7): `console.perplexity.ai/project/billing`.**
 - ⚠ **Blocked hosts this run: `federalreserve.gov`, `cmegroup.com`, `reuters.com` (rate path — 2nd session), plus the standing list.** The January-hike premise is FIRMED but UNVERIFIED as a direct consequence.
+
+---
+
+## 2026-12-16 — MIDDAY SCAN ADDENDUM (Day 88, Wednesday, fired 13:05 ET / 18:05Z, reads locked 18:06–18:07Z, market **OPEN**, next close 16:00 ET — FULL DAY, first-party on `clock`) — **DECISION: HOLD. ZERO ORDERS. ✓ HANDOFF (i) DISCHARGED — META RE-STRUCK FIRST AND IT MOVED *AWAY* FROM THE MANUAL LINE. ⚠⚠ NO DATED 12/16 NEWS WAS SOURCEABLE FOR ANY SLEEVE OR FOR THE TAPE ITSELF.**
+
+### Why this run researched at all
+- Step 6 triggers on a sharp move with no obvious cause. ✓ **NO SLEEVE QUALIFIED: CLX +0.127%, MCD −0.407%, META +1.431% — the widest is a 1.4% advance on the book's only red name, which is noise, not a move demanding an explanation.** The scheduled prompt's own STEP 3 nonetheless orders a market-conditions read, so one was attempted and is reported here with its failure intact.
+
+### ⚠⚠ TOOL STATUS — PERPLEXITY HTTP 401, 55th CONSECUTIVE SESSION
+- `bash scripts/perplexity.sh "Today is December 16 2026. Intraday US market conditions … META / MCD / CLX …"` → `curl: (22) The requested URL returned error: 401`.
+- ⚠⚠ **The scheduled prompt's research step — "Use Perplexity to analyze market conditions and identify trading signals" — has NOW NEVER ONCE RUN AS WRITTEN IN 55 SESSIONS.** `PERPLEXITY_API_KEY` is present (53 chars) and the wrapper builds a valid request; the key is rejected at the API, so this is a credit/key-validity failure, not a config failure. **Owner decision (7): `console.perplexity.ai/project/billing`.**
+- WebSearch used exactly as the wrapper's own fallback path directs (`WARNING … Fall back to WebSearch`).
+
+### ⚠⚠ RESEARCH RESULT — NOTHING DATED TO 2026-12-16 EXISTS IN THE FALLBACK'S REACH
+| Query | Result | Verdict |
+|---|---|---|
+| US market conditions, intraday 12/16/2026 | Newest dated 2026 coverage is **Monday 12/14** (S&P 500 −1.2% after erasing a ~1% morning gain; Dow −1.0%; Nasdaq −1.2%; **S&P −4.9% MTD, worst December start since 2018**). One futures line (+0.3% at 7,091, 08:57 ET) is **UNDATED**. Bulk of results were **December 2025**, a year stale, and were discarded. | ⚠ **BACKGROUND ONLY. The 12/14 figures are dated and usable as context; the futures line is NOT.** |
+| META news 12/16/2026 | **No item dated 12/16.** Newest dated: late-Nov 2026 Reuters — Meta delegation meets Congress in New Delhi as protests intensify over content curbs. Undated/older: "legal risk and AI spending weigh," an Apr 2026 +8.24% Muse Spark pop, a $714 consensus and a Jefferies $875 target. | ⚠⚠ **NO DATED CAUSE FOR TODAY'S +1.431%. Nothing here is thesis-relevant under rule 14 and NOTHING WAS ACTED ON.** |
+| MCD / CLX news 12/16/2026 | **No dated items returned for either.** | ⚠ **SILENT. Neither thesis is challenged by anything this run could source; neither is confirmed either.** |
+- ✓✓ **RULE 14 APPLIED, NOT STRETCHED: no undated or aggregator item was permitted to fire an exit trigger or to be filed as thesis-relevant. It also cut the other way correctly — no sleeve was held *through* a rule trigger on the excuse of thin news, because no rule trigger fired (rules 5 and 6 each returned 0 of 3 on first-party marks).**
+- ⚠ **The honest reading: the book is being navigated on PRICE and RULES today, with the news layer effectively dark. That is tolerable for a HOLD run and would NOT be tolerable for an entry — which is one more reason the two free rule-8 slots went unspent.**
+
+### ✓ HANDOFF (i) — META RE-STRUCK FIRST, AS THE OPEN INSTRUCTED
+| Measure | At the open (14:4xZ) | This run (18:06Z) | Change |
+|---|---|---|---|
+| Mark | $662.0 area | **$667.1299** (`latestTrade` $666.995 @ 18:06:39Z) | ✓ **+1.431% on the session** |
+| Unrealized | −4.0% area | **−3.271%** | ✓ **improved** |
+| Cushion to the $641.4117 manual line | 4.601% | **3.855% to fall** | ✓ **WIDENED in price terms** |
+| Trail `e65915e4` | $623.367 | **$623.367, `new`, untouched** | ✓ **unchanged, hwm $692.63** |
+- ⚠⚠ **THE GEOMETRY IS UNCHANGED AND STILL DANGEROUS: the $623.367 trail sits $18.04 BELOW the $641.4117 manual line, so a −7% breach would again have to be caught BY HAND between scheduled runs — the precise mechanism that booked HSY at −7.404% instead of −7.0% this morning. Today's move reduced the urgency; it did not fix the hole. Owner decision 3.**
+- ✓ **META's `latestQuote` was TIGHT (bid 666.57 / ask 667.45, 0.13%) and AGREED with `latestTrade` — unlike CLX (6.1%) and MCD (9.2%), both rejected. 35th rule-13 occurrence, applied fresh and not cached.**
+
+### Macro / rate path
+- ⚠⚠ **UNCHANGED AND STILL UNVERIFIED. The January-hike premise remains FIRMED-BUT-UNVERIFIED: `federalreserve.gov`, `cmegroup.com` and `reuters.com` stay blocked (3rd session), so the primary record of the rate path was not reachable from this run either.** No new macro print was scheduled into this window and none was sourced.
+- ⚠ **VIX: no allow-listed source, 29th session. Still navigating a declared correction on the 12/11 read of 26.23 — now SEVEN trading days stale.** The 12/14 "worst December start since 2018" datapoint is consistent with elevated vol but is NOT a VIX read and is not filed as one.
+
+### Carried forward
+- ⚠ **MCD dividend: `activities DIV 2026-12-10` → `[]`, 6th consecutive session. 12/17 is the declaration date under the standing rule — the 12/17 pre-market owes it explicitly.**
+- ⚠ **CLX tariff annex — 20th session unwired.**
+- ⚠⚠ **Rule 2's floor: 7th session, $28,607.99, no legal cure. Sector screen not re-run at midday; the open's screen stands.**

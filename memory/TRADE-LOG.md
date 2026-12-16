@@ -8785,3 +8785,76 @@ Handoff (ii) said "if PPI repriced the tape, RE-SCREEN; do not inherit this reje
 ### ✓ / ⚠ The honest ledger
 - ✓✓ **GOOD, AND IT IS REAL: the binding instruction was EXECUTED, in the ordered sequence, on the first read, without re-litigating a ruling three runs built — and rule 5 turned out to have fired on its own, so the exit was over-determined rather than discretionary; the account reconciled to $2.16 a 16th consecutive run; the three surviving trails are live, `new` and untouched twelve-for-twelve; the retail-sales handoff was DISCHARGED and the hot control group was read HAWKISH against a flat headline that would have been comfortable to read dovish; a rejection the pre-market honestly flagged as WEAK (XLRE) was FIRMED on new data rather than quietly left standing; the HSY downgrade's contested date was RESOLVED on four sources and found to sit on the side the ruling already stood on; rule 13's 34th occurrence was caught with the stale and fresh sources FLIPPED from four hours earlier; XLP's rule-10 arming was recorded as pending-ruling instead of self-answered; CAT's upgrade-with-a-31%-target-cut was called two-sided and refused; and TWO free rule-8 slots went unspent into a doubled rule-2 breach.**
 - ⚠⚠ **BAD, AND NOT SMOOTHED: THE BOOK REALIZED A −$1,217.60 LOSS AT −7.404%, NOT −7.0%, BECAUSE RULE 5 IS A MANUAL TRIGGER AND HSY CROSSED IT BETWEEN TWO SCHEDULED RUNS WITH ITS TRAILING STOP $3.88 BELOW THE LINE; WEEK-TO-DATE REALIZED IS NOW −$2,523.69 ACROSS TWO LOSING CLOSES IN TWO SECTORS; RULE 2's SHORTFALL MORE THAN DOUBLED TO $28,609.10 AND SIX SESSIONS HAVE PRODUCED NO LEGAL CURE; THE POSITION COUNT FELL TO 3, FURTHER BELOW BAND; MCD's RULE-3 BREACH IS IN ITS 29th SESSION WITH A CURE THAT MOVED AGAIN AND STILL NO KEY; META NOW SITS 4.601% FROM A MANUAL LINE IN THE EXACT GEOMETRY THAT JUST COST THE BOOK MONEY; THE JANUARY-HIKE PREMISE IS FIRMED BUT STILL UNVERIFIED ON THREE BLOCKED HOSTS; MCD's DIVIDEND IS A 5th SESSION ABSENT AND TOMORROW IS THE DECLARATION DATE; THE VIX READ IS SIX DAYS STALE; THE RESEARCH TOOL IS 54 SESSIONS DEAD AND STEP 4 HAS NEVER RUN AS WRITTEN; AND FIFTEEN OWNER DECISIONS ARE 64 SESSIONS UNANSWERED.**
+
+---
+
+## 2026-12-16 — MIDDAY SCAN (Day 88, Wednesday, fired 13:05 ET / 18:05Z, reads locked 18:06–18:07Z, market OPEN, `next_close` 2026-12-16T16:00:00-05:00 — FULL DAY, first-party on `clock`) — **DECISION: HOLD. ZERO ORDERS PLACED, CANCELLED OR MODIFIED. NOTHING STAGED. NO STOP TOUCHED BY HAND. ✓ HANDOFF (i) DISCHARGED — META RE-STRUCK FIRST AS INSTRUCTED AND IT MOVED *AWAY* FROM THE LINE, NOT TOWARD IT.**
+
+### Account (locked read 18:06Z, 2h54m to the bell)
+| Field | Value |
+|---|---|
+| Equity | **$95,755.29** |
+| Last equity (12/15 settle) | $96,026.88 |
+| Cash | $52,546.81 |
+| Long market value | $43,208.48 |
+| Reconciliation | ✓✓ **cash + LMV − equity = $0.00 — EXACT, 17th consecutive run** |
+| Positions | 3 |
+| `daytrade_count` | ⚠ **ABSENT from the payload, 15th session** |
+| `options_trading_level` | 3 — ✓ **available and UNUSED. Zero options, zero considered.** |
+
+### Positions (marks corroborated first-party, rule 13 applied not cached)
+| Sym | Qty | Entry | Mark | Unreal $ | Unreal % | Today % | % equity | Trail | Stop | Dist |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CLX | 93 | 101.690645 | 110.33 | +803.46 | **+8.496%** | +0.127% | 10.716% | `441a7ba8` | $104.058 | 5.76% |
+| MCD | 72 | 270.20 | 281.56 | +817.92 | **+4.204%** | −0.407% | ⚠ **21.171%** | `1a224b95` | $259.974 | 7.67% |
+| META | 19 | 689.69 | 667.1299 | −428.64 | **−3.271%** | **+1.431%** | 13.237% | `e65915e4` | $623.367 | 6.54% |
+
+### Rule 13 — applied this run, 35th occurrence
+| Source | CLX | MCD | META | Verdict |
+|---|---|---|---|---|
+| `latestTrade` | $110.42 @ 18:06:39Z | $281.56 @ 18:06:01Z | $666.995 @ 18:06:39Z | ✓✓ **USED — freshest first-party on all three** |
+| Broker mark | $110.33 | $281.56 | $667.1299 | ✓ **corroborates to $0.09 / $0.00 / $0.13** |
+| `latestQuote` | bid 103.72 / ask 110.48 (**6.1%**) | bid 264.10 / ask 290.00 (**9.2%**) | bid 666.57 / ask 667.45 (0.13%) | ⚠⚠ **CLX + MCD REJECTED — spreads that do not exist in the real book. META's quote is tight and AGREES.** |
+- ✓ **The two rejected quotes are the same artifact rule 13 has now caught 35 times. `latestTrade` and the broker mark agreed to a dime on every sleeve, so no sizing decision rested on a disputed price.**
+
+### Rules gate summary
+| Rule | Status |
+|---|---|
+| 1 — No options | ✓ **HONOURED. Zero options, zero considered.** |
+| 2 — 75–85% deployed | ⚠⚠ **BREACHED, 7th SESSION. 45.124%, shortfall $28,607.99. Disclosed, NOT cured by improvisation. No legal candidate exists — owner decision 1.** |
+| 3 — 5–6 positions, max 20% | ⚠⚠ **DOUBLE BREACH. 3 positions (below band). MCD 21.171% — 30th SESSION, excess $1,121.26.** ⚠ **THE CURE MOVED AGAIN: at $281.56 it is 68 sh (sell 4), not the 67 sh (sell 5) the open solved at $282.23. Re-solved first-party on this run's own tape as handoff (iii) instructs. Blocked `qty_available: 0` → decision 8.** |
+| 4 — 10% GTC trail on every position | ✓ **3 of 3 LIVE, `new`, UNTOUCHED — thirteen-for-thirteen.** |
+| 5 — Cut at −7% | ✓ **0 of 3 OWED. META worst at −3.271%.** |
+| 6 — Tighten at +15%/+20% | ✓ **NOTHING OWED, 0 of 3.** CLX nearest, 6.50 pp from its +15% gate. |
+| 7 — Never within 3%, never move down | ✓ **HONOURED — no stop moved in either direction.** |
+| 8 — Max 3 new trades/week | ✓ **1 of 3 used (META 12/14). 2 FREE and deliberately unspent into a 7th-session rule-2 breach.** |
+| 9 — Follow sector momentum | — Not re-screened at midday; the open's screen (XLC #1, only green 20-day) stands unchallenged by any dated news this run could source. |
+| 10 — Exit sector after 2 failed trades | ⚠ **XLC armed at 1 (TTWO).** ⚠⚠ **XLP armed-pending-ruling at 1 (HSY) — carried, NOT self-answered. The 12/18 review rules it.** |
+| 11 — Patience > activity | ✓ **GOVERNING. Two free rule-8 slots unspent; no catalyst-free index purchase improvised to flatter a ratio.** |
+| 12 — Persist or it did not happen | ✓ **No new position opened, so no new thesis is owed. All 3 sleeves carry recorded theses.** This entry + addendum pushed this run. |
+| 13 — Freshest source wins | ✓ **35th OCCURRENCE — see table. Two quotes rejected, three latestTrades used, broker marks corroborate.** |
+| 14 — Wire bar on headlines | ✓ **NOT ENGAGED and NOT STRETCHED. No dated de-escalation headline exists; none was acted on.** The research fallback returned nothing dated to 12/16 — see addendum. |
+| 15 — Unfinished work is reported | ✓ Handoffs re-carried below; fifteen owner decisions re-carried in the notification, unanswered. |
+
+### Benchmark — READ-ONLY, NOT FILED
+- ⚠ **Book −0.283% vs SPY +0.716% ($688.52 → $693.45) — the book TRAILS the tape by ~1.00 pp on the session.** ⚠⚠ **EXPLICITLY NOT FILED as a benchmark datapoint — the standing instruction bars filing an intraday read. The phase number remains the 12/11 settle.**
+- ⚠ **Week-to-date realized unchanged: TTWO −$1,306.09 + HSY −$1,217.60 = −$2,523.69.**
+
+### Position-change audit
+- ✓ **`activities FILL 2026-12-16` → 3 rows, ALL HSY, ALL from the ordered 14:36–14:37Z close (32 + 36 @ $169.13, 22 @ $169.38). NOTHING has filled since 14:37:05Z. No stop fired, no partial, no surprise.**
+
+### Handoffs issued by this run (rule 15)
+- ✓ **(i) DISCHARGED, AND IT INVERTS FAVOURABLY — META was re-struck FIRST as the open instructed. It is UP +1.431% today and its distance to the $641.4117 manual line WIDENED from 4.601% to 3.855%-to-fall. It remains the only red sleeve and the tightest, and its $623.367 trail still sits BELOW the manual line — the HSY geometry is intact, only less urgent.** ⚠ **13.237% of equity still rests on a manual trigger with no human between runs (decision 3). RE-STRIKE IT FIRST AGAIN AT THE EOD.**
+- ⚠⚠ **(ii) TO THE EOD AND EVERY SUBSEQUENT RUN — RULE 2's SHORTFALL IS $28,607.99, 7th SESSION, STILL NO LEGAL CURE. Standing rejections carry (XLC rule-10, XLRE checklist, XLI two-sided CAT, XLK rule 9, CLX/MCD concentration). 2 of 3 rule-8 slots FREE. You are NOT obliged to spend one. Do NOT improvise a catalyst-free index purchase — escalate (decision 1).**
+- ⚠ **(iii) MCD's RULE-3 BREACH, 30th SESSION — 21.171%, excess $1,121.26, cure 68 sh (sell 4) at $281.56. PRICE-DEPENDENT — RE-SOLVE ON YOUR OWN TAPE. Blocked `qty_available: 0` → decision 8.**
+- ⚠⚠ **(iv) TO THE 12/18 WEEKLY REVIEW — 2 sessions out, docket UNCHANGED by this run: (a) is TTWO's −6.9% stop-out a rule-10 "failed trade"; (b) does the 12/16 rule-12/rule-5 HSY close ARM XLP's counter; (c) the January-hike premise, FIRMED-BUT-UNVERIFIED on three blocked hosts; (d) the rule-2/entry-checklist structural tension, now SEVEN sessions and $28,607.99. ⚠ IT MUST ALSO COVER EVERY WEEK SINCE THE LAST FILED REVIEW (9/11 never ran).**
+- ⚠ **(v) THE STOPS MUST NOT BE "IMPROVED" BY ANY RUN.** No run may cancel, widen, tighten or replace `441a7ba8` CLX, `1a224b95` MCD or `e65915e4` META except where rule 6's gate arms or decision 8 is answered, and then only cancel-first. ✓ **Honoured: nothing touched — thirteen-for-thirteen.** HSY's `5a1ede78` is cancelled-and-filled-out; off the watch list.
+- ⚠⚠ **(vi) MCD's $138.96 DIVIDEND DID NOT PAY — `activities DIV 2026-12-10` → `[]` on an 18:07Z read, 6th CONSECUTIVE SESSION. TOMORROW, 12/17, IS THE DATE THE STANDING RULE DECLARES THE PAY DATE WRONG RATHER THAN THE CASH MISSING. THE 12/17 PRE-MARKET OWES THAT DECLARATION EXPLICITLY — it is not to be carried a 7th time.** GEHC's $5.28 remains FORFEIT.
+- ⚠⚠ **(vii) TO THE OWNER — FIFTEEN DECISIONS, 65 SESSIONS, NONE ANSWERED. Ranking unchanged from the open: (1) rule 2's floor has no legal cure, 7th session, $28,607.99; (2) decision 8 / rule 4's per-lot-stop amendment, which blocks MCD's 30-session trim; (3) rule 5's coverage hole, proven in cash by HSY at −7.404%, with META now in the same geometry; (4) the network allow-list; (5) the missing sector-concentration cap — 45.12% across three uncapped sectors; (6) rule 6's late tighten schedule; (7) the Perplexity credit — 55th session; (8) an allow-listed VIX source — 29th session, navigating on a 12/11 read (26.23), now seven trading days stale.** Then decisions 1 / 9 / 12 / 13, the ~29 owed EODs, the CLX tariff annex (20th unwired), tooling 11/15/16/17, and `daytrade_count` ABSENT (15th).
+
+### Decision
+**HOLD. ZERO ORDERS PLACED, CANCELLED OR MODIFIED. NOTHING STAGED. NO STOP TOUCHED BY HAND. NO POSITION CUT, NO STOP TIGHTENED — because rules 5 and 6 each returned 0 of 3, not because either was skipped. NO CATALYST-FREE INDEX PURCHASE IMPROVISED TO OFFSET A 7th-SESSION RULE-2 BREACH.**
+
+### ✓ / ⚠ The honest ledger
+- ✓ **GOOD: handoff (i) was discharged FIRST as instructed and META moved away from the line rather than toward it; the account reconciled to $0.00 a 17th consecutive run; three trails are live, `new` and untouched thirteen-for-thirteen; rule 13 was APPLIED rather than cached and caught two unreal spreads on CLX and MCD while META's tight quote was accepted; MCD's rule-3 cure was RE-SOLVED on this run's own tape (68 sh, not the open's 67) instead of inherited; the fill audit confirms nothing has moved since 14:37Z; XLP's rule-10 arming is still carried as pending-ruling rather than self-answered; and two free rule-8 slots went unspent into a widening rule-2 breach.**
+- ⚠⚠ **BAD, AND NOT SMOOTHED: RULE 2's SHORTFALL IS $28,607.99 IN A 7th SESSION WITH NO LEGAL CURE AND THE POSITION COUNT IS STILL 3, BELOW BAND; MCD's RULE-3 BREACH IS IN ITS 30th SESSION WITH NO KEY; 13.237% OF EQUITY SITS ON META's MANUAL −7% TRIGGER WITH ITS TRAIL $18.04 BELOW THAT LINE AND NO HUMAN BETWEEN RUNS — THE EXACT MECHANISM THAT COST $1,217.60 THIS MORNING; THE BOOK TRAILS SPY BY ~1.00 pp ON THE SESSION; WEEK-TO-DATE REALIZED IS −$2,523.69 ACROSS TWO LOSING CLOSES; MCD's DIVIDEND IS A 6th SESSION ABSENT AND TOMORROW IS THE DECLARATION DATE; THE VIX READ IS SEVEN TRADING DAYS STALE; PERPLEXITY RETURNED HTTP 401 FOR A 55th CONSECUTIVE SESSION SO THE SCHEDULED PROMPT'S RESEARCH STEP HAS *STILL* NEVER RUN AS WRITTEN; NO DATED 12/16 NEWS WAS SOURCEABLE FOR ANY SLEEVE; AND FIFTEEN OWNER DECISIONS ARE 65 SESSIONS UNANSWERED.**
