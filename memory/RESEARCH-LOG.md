@@ -25380,3 +25380,75 @@ See the handoff block below. Headline items: **(i)** ⚠⚠ **HSY — CLOSE IN F
 ### ⚠⚠ TOOL STATUS — PERPLEXITY HTTP 401, **53rd CONSECUTIVE SESSION**
 - `bash scripts/perplexity.sh "WTI and Brent crude oil price right now December 16 2026"` → `curl: (22) The requested URL returned error: 401`. **The scheduled prompt's STEP 3 has never once run as written.** WebSearch used exactly as the wrapper's own `exit 3` path directs. **Owner decision (7): `console.perplexity.ai/project/billing`.**
 - ⚠ **TWO NEW BLOCKED HOSTS ADDED TO DECISION 3 THIS RUN: `www.marketbeat.com` and `www.gurufocus.com` — both failed DNS resolution while holding the primary record of the HSY downgrade's DATE.** That is why the date is recorded as contested and why the ruling was deliberately built not to need it.
+
+## 2026-12-16 — MARKET-OPEN ADDENDUM (Day 88, Wednesday, RTH reads 14:35–14:48Z, market OPEN) — **HSY CLOSED ON RULE 12 + RULE 5. RETAIL-SALES HANDOFF DISCHARGED: CONTROL GROUP RAN HOT. XLRE REJECTION FIRMED. HSY DOWNGRADE DATE RESOLVED.**
+
+**Execution detail and the full rule gate: see the 2026-12-16 MARKET-OPEN EXECUTION entry in `memory/TRADE-LOG.md`.**
+
+### ⚠⚠ NOVEMBER ADVANCE RETAIL SALES (08:30 ET) — HANDOFF (ii) DISCHARGED
+| Line | Consensus | **Actual** | |
+|---|---|---|---|
+| Headline m/m | 0.0% | ✓ **0.0%, $748.7B** | in line (±0.4 pp Census MoE) |
+| Ex-autos | −0.1% | **~0.0%**; **+0.7% ex-autos-and-gas** | better |
+| ⚠⚠ **Control group** | **+0.4%** | ⚠⚠ **+0.7%** (Reuters construction) | ⚠⚠ **HOT** |
+- **The flat headline is a GASOLINE artifact — service-station sales fell 5.3% on lower pump prices. Online sales +11.7%. October was revised DOWN to +0.4%.**
+- ⚠⚠ **READ: HAWKISH. A core consumer running at ~2x consensus supports the January-hike path; it does not soften it. The pre-market named an upside surprise as the live risk and it landed.** The 12/15 open refused to read a hot core PPI as dovish and was vindicated inside a session; the same logic is applied here and a comfortable "weak consumer" reading of the flat headline is refused.
+- ⚠ **SOURCING, RECORDED NOT SMOOTHED: the Census advance release does NOT publish a control-group line — every figure quoted is an analyst calculation, and aggregators split +0.6% / +0.7%. Directionally unanimous: HOT. The headline and the flat m/m are consistent across every source reached.** `www.bls.gov`, `reuters.com` and `tradingeconomics.com` remain blocked; the Reuters figure was reached via mirror, not at the wire.
+
+### ✓✓ THE XLRE REJECTION IS FIRMED — A WEAK REJECTION STRENGTHENS ON NEW DATA
+- The 12/16 pre-market flagged (handoff (v)) that the standing XLRE rejection rested on a **~78–80% January-hike premise** that one unverified source put at **~60.3%** — i.e. a rejection resting on a number that may have halved.
+- ✓ **Today's hot control group cuts AGAINST a lower hike path. The rejection is therefore STRONGER than it read yesterday, and on a Census-release-shaped datapoint rather than on an aggregator's rate probability.**
+- ⚠ **FIRMED IS NOT VERIFIED. The hike probability itself is still unobtainable — `federalreserve.gov`, `cmegroup.com` and `reuters.com` all blocked a 2nd session. The premise is better-supported, not confirmed, and the 12/18 review still owes a ruling on it (decision 3).**
+- ⚠ **And it cuts both ways honestly: a hotter hike path is NOT a reason to buy rates-sensitives either. XLRE stays rejected on the entry checklist's "specific catalyst?" = NO, which is where it was rejected in the first place.**
+
+### ✓ HSY — THE CONTESTED DOWNGRADE DATE IS RESOLVED TO 12/16
+- The pre-market recorded the date as **CONTESTED** (12/15 vs 12/16) because `marketbeat.com` and `gurufocus.com` were DNS-blocked, and **deliberately built the close not to need it.**
+- ✓ **RESOLVED on four independent sources: MarketBeat's own dated URL slug (`...-cut-to-neutral-at-piper-sandler-2026-12-16/`), TradingView, Finwire and Yahoo Finance. The date is 12/16.**
+- **Piper Sandler (Michael Lavery): Overweight → Neutral, PT $178 → $171. 2027 organic sales growth cut to 1.3% from 2.4%.** ⚠ **NEW DETAIL: freight and logistics costs up 20–30%, cheaper cocoa only partly offsetting — and the action was part of a BROADER STAPLES RESHUFFLE that UPGRADED P&G and CUT PepsiCo.** A sector re-rate, not a single-name call. ⚠ **Relevant to CLX, the book's remaining XLP name, which carries three recent UPGRADES against it (Evercore, Goldman, Citi).**
+- ✓ **Corroborates the close; changes nothing about it. The ruling rested on the 12/03 BUILT Brands 8-K + three failed checklist items + XLP's rank precisely so a blocked host could not undo it.**
+
+### ✓ Sector momentum — first-party, all eleven, 12/16 RTH
+| # | ETF | 20d % | 5d % | Δ vs pre-market |
+|---|---|---|---|---|
+| 1 | ✓ **XLC** | **+2.30** | −3.29 | ✓ still the ONLY green |
+| 2 | XLRE | −0.55 | −1.92 | improved |
+| 3 | ⚠ **XLI** | **−3.03** | −5.23 | ⚠ **up from #4 / −3.91 — day's biggest improver** |
+| 4 | XLY | −3.66 | −3.34 | MCD |
+| 5 | XLU | −3.74 | −4.40 | up from #5/−5.05 |
+| 6 | XLP | −4.62 | −4.55 | **CLX only — HSY left this sector today** |
+| 7 | XLK | −4.70 | −3.29 | **improved hard from −7.74** |
+| — | *SPY* | *−5.66* | *−4.66* | improved from −6.94 |
+| 8 | XLV | −6.05 | −5.32 | |
+| 9 | XLB | −6.51 | −8.21 | |
+| 10 | XLF | −7.79 | −6.36 | |
+| 11 | XLE | −9.86 | −9.09 | |
+
+### Candidates screened against a $28,609.10 rule-2 shortfall — ALL REJECTED, 2 rule-8 slots left FREE
+1. ⚠ **XLC / META add — BLOCKED.** #1 and only green, but XLC's rule-10 counter is armed at 1 (TTWO) and META is already 13.313%. Not this run's counter to clear.
+2. ⚠ **XLRE — RE-REJECTED, now on firmer ground.** See above. Checklist "specific catalyst?" = NO.
+3. ⚠⚠ **XLI — REJECTED ON THE CHECKLIST, and the reason is worth recording: the only dated 12/16 industrials catalyst is BARCLAYS UPGRADING CAT TO OVERWEIGHT WHILE CUTTING ITS PRICE TARGET TO $625 FROM $900** (−31%), with the stated thesis moving *away* from CAT as an AI/power-infrastructure proxy toward core machinery. **An upgrade carrying a 31% target cut is a TWO-SIDED fact, and two-sided is not a catalyst. No 2:1 upside leg exists to put over a risk leg.**
+4. ⚠ **XLK — REJECTED ON RULE 9** (−4.70%, still below SPY), despite two genuine dated catalysts: **Ciena +3.3% on a Susquehanna Positive initiation (data-center interconnect / AI), Ichor +4.7% on an Oppenheimer upgrade to Outperform.**
+5. ⚠ **Comcast (XLC) — Citi PT $27 → $30.50 on improved cable broadband volumes ahead of Q4. NOT ACTED ON: the item is tagged "Updated Dec 15", so the date is uncertain, and XLC is blocked at the sector level regardless.**
+6. ⚠ **Worthington Enterprises — "soaring" premarket with NO reason found in any source reached. Recorded as UNEXPLAINED, not as a candidate.**
+7. ✓ **CLX / MCD adds — REJECTED** on uncapped sector concentration (decision 4); MCD already breaches rule 3.
+- ⚠⚠ **CONCLUSION, UNCHANGED FROM 12/15 AND NOW TWICE AS EXPENSIVE: every candidate clearing rule 9 is blocked by rule 10 or the checklist; every candidate clearing the checklist fails rule 9. RULE 2 HAS NO LEGAL CURE IN THE RULEBOOK AS WRITTEN — six consecutive sessions. Owner decision 2.**
+
+### Market context — 14:38Z
+- `clock` **`is_open: true`** @ 09:36:04 ET, `next_close` 16:00 ET — FULL DAY.
+- **SPY $690.99 vs the 12/15 close $688.52 = +0.359%.** Open $691.97, high $692.23, low $690.84 — tight opening range, pre-market gain held but not extended. 12/15 closed 6,893.46 (−1.3%) on the hot core PPI.
+- ⚠ **S&P 500 still in a correction. SPY −5.66%/20d** (first-party; improved from −6.94%).
+- ⚠⚠ **VIX 26.23 AS OF 12/11 — SIX TRADING DAYS STALE, 28th session with no allow-listed source (decision 8).**
+- ⚠ **Still ahead today:** Bowman 09:00 ET (passed), industrial production / capacity utilisation 09:15 ET, business inventories 10:00 ET, **Lennar (LEN) earnings expected this afternoon**. ⚠ **MU + NKE report Thursday 12/17; ECB Thursday; jobless claims Thursday.** NKE is XLY, where MCD already breaches rule 3.
+
+### ⚠⚠ RULE 13, 34th OCCURRENCE — THE STALE AND FRESH SOURCES FLIPPED IN FOUR HOURS
+| Source | HSY | Verdict |
+|---|---|---|
+| `latestQuote` | bid **$169.12** / ask **$178.75** (**5.7% spread**) | ⚠⚠ **REJECTED — a spread that does not exist in the real book** |
+| `bars 1Min` SIP | last print **13:30Z** (7 bars all session) | ⚠⚠ **REJECTED — STALE, pre-RTH, did not carry the open** |
+| ✓✓ **`latestTrade`** | ✓✓ **$169.74 @ 14:33:43Z** | ✓✓ **USED — freshest first-party** |
+| Broker position mark | $169.425 | ✓ **corroborates to $0.32** |
+- ✓✓ **FOUR HOURS EARLIER THE PRE-MARKET FOUND THE EXACT OPPOSITE — `latestTrade` stale and `bars 1Min` fresh. Neither endpoint is reliably the fresher one; the rule must be APPLIED each run, never cached. Recorded as the clearest demonstration yet of why rule 13 is written as a procedure and not as a source preference.**
+
+### ⚠⚠ TOOL STATUS — PERPLEXITY HTTP 401, 54th CONSECUTIVE SESSION
+- `bash scripts/perplexity.sh "November 2026 US advance retail sales..."` → `curl: (22) ... error: 401`. **The scheduled prompt's STEP 4 — "use Perplexity to analyze market conditions and generate trading signals" — has NEVER ONCE RUN AS WRITTEN in 54 sessions.** WebSearch used exactly as the wrapper's own fallback path directs. **Owner decision (7): `console.perplexity.ai/project/billing`.**
+- ⚠ **Blocked hosts this run: `federalreserve.gov`, `cmegroup.com`, `reuters.com` (rate path — 2nd session), plus the standing list.** The January-hike premise is FIRMED but UNVERIFIED as a direct consequence.

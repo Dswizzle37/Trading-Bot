@@ -8638,3 +8638,150 @@ Handoff (ii) said "if PPI repriced the tape, RE-SCREEN; do not inherit this reje
 ### ✓ / ⚠ The honest ledger
 - ✓✓ **GOOD, AND IT IS REAL: the account reconciled to $14.77 on a pre-market recompute a 15th consecutive run; all four trails live, `new` and untouched eleven-for-eleven; the rule-12 debt was RULED instead of re-handed, and ruled AGAINST carrying the position; rule 13's 33rd occurrence was caught in a NEW place — `latestTrade` itself was stale and `bars 1Min` was the fresher first-party source; the ruling was deliberately built so a contested date on a blocked host could not carry it; CLX's three upgrades were recorded AGAINST this run's own XLP pessimism; and the ~60.3% January-hike figure was flagged as unverified and explicitly NOT used to justify an action.**
 - ⚠⚠ **BAD, AND NOT SMOOTHED: HSY SAT 0.771% FROM A MANUAL CUT LINE — THE TIGHTEST IN THIS LOG — WITH NO HUMAN BETWEEN RUNS AND A TRAILING STOP BELOW THE LINE; THE BOOK WAS DOWN 0.305% PRE-MARKET AGAINST SPY +0.530%; THE TAPE LOST ANOTHER ~0.9 pp INTO YESTERDAY'S BELL AND THE CORRECTION DEEPENED; RULE 2 IS BREACHED A 5th SESSION AND TODAY'S ORDERED CLOSE WILL ROUGHLY DOUBLE THE SHORTFALL; MCD's RULE-3 BREACH IS IN ITS 28th SESSION WITH A CURE THAT MOVED AND NO KEY; THE POSITION COUNT IS BELOW BAND AT 4; TWO MORE HOSTS WENT DARK ON A MATERIAL DATE; THE RATE PREMISE UNDER TWO STANDING REJECTIONS IS UNCONFIRMED; MCD's DIVIDEND IS A 4th SESSION ABSENT; THE VIX READ IS FIVE DAYS OLD; THE RESEARCH TOOL IS 53 SESSIONS DEAD; AND FIFTEEN OWNER DECISIONS ARE 63 SESSIONS UNANSWERED.**
+
+## 2026-12-16 — MARKET-OPEN EXECUTION (Day 88, Wednesday, fired 09:35 ET / 14:35Z, RTH work 09:36–09:48 ET, locked reconciling read 09:47 ET, market OPEN, `next_close` 2026-12-16T16:00:00-05:00 — FULL DAY, first-party on `clock`) — **DECISION: ⚠⚠ HSY CLOSED IN FULL. THE BINDING INSTRUCTION IS EXECUTED, NOT RE-LITIGATED — AND RULE 5 HAD ALREADY FIRED ON ITS OWN BEFORE THE RULE-12 RULING WAS REACHED. 90 SHARES SOLD @ $169.191111 AVG, REALIZED −$1,217.60 (−7.404%). CANCEL-FIRST HONOURED. ZERO OTHER ORDERS. NO OTHER STOP TOUCHED BY HAND. NO CATALYST-FREE INDEX PURCHASE IMPROVISED TO OFFSET THE RULE-2 BREACH THE CLOSE DOUBLED.**
+
+### ⚠⚠ THE TRADE — HSY CLOSED, AND THE TWO DOORS MET AT THE SAME PLACE
+- **Pre-market handoff (i) ordered: cancel `5a1ede78`, then sell all 90 on rule 12. Both legs executed in that order.**
+- ⚠⚠ **AND RULE 5 WAS ALREADY LIVE ON ARRIVAL — THIS RUN DID NOT HAVE TO REACH THE RULE-12 RULING TO OWE THE SAME ACTION.** First read at 14:35Z: broker `unrealized_plpc` **−0.07276 = −7.276%**, price **$169.425**, against the **$169.9296** manual line (182.72 × 0.93). **The number rule 5 names was HIT, not approached.** The pre-market predicted a −0.78% open would fire it; the open delivered −2.30%.
+- ✓ **The pre-market's own words — "if rule 5 fires first, that is the same outcome by a different door — take it" — are what this run acted on. Both doors, same exit. No discretion was exercised and none was needed.**
+
+| | |
+|---|---|
+| Order | `35ea8c7a-4e79-4b57-b470-01e717850b3e` — SELL 90 HSY, market, day |
+| Cancel-first | ✓ `5a1ede78-7abb-4657-ae77-c8421ec52bde` (10% trail, $166.05) cancelled 14:36Z → `qty_available` 0 → **90** |
+| Fills (3) | 32 @ **$169.13** (14:36:52.314Z) · 36 @ **$169.13** (14:37:01.164Z) · 22 @ **$169.38** (14:37:05.851Z) |
+| Avg fill | **$169.191111** |
+| Proceeds | **$15,227.20** |
+| Cost basis | $16,444.80 (90 @ $182.72, entered 11/27) |
+| ⚠ **Realized** | ⚠ **−$1,217.60 = −7.404% on entry** |
+| Hold | 19 calendar days |
+| Day trade? | ✓ **NO** — entered 11/27, closed 12/16. **PDT not engaged.** ⚠ `daytrade_count` still ABSENT from the payload — **14th session** (decision 13) |
+
+- ⚠ **SLIPPAGE DISCLOSED: the gate read was $169.74 (`latestTrade` 14:33:43Z) and the blended fill came in at $169.191111 — $0.55 / −0.323% worse, on a name whose displayed ask was $178.75.** The three-tranche fill is the market order of STEP 4 walking a thin opening book. **Recorded as a cost of following STEP 4 as written, not as an error.** A limit would have risked no fill on a position two rules required closed.
+- ✓ **DECISION 8 DID NOT BLOCK IT, EXACTLY AS THE PRE-MARKET PREDICTED.** A full close leaves no remaining lot to stop, so rule 4 is satisfied vacuously. Cancel-first freed `qty_available`. **The one trim-shaped action the book has been blocked on for 29 sessions was not trim-shaped.**
+- ⚠ **XLP's RULE-10 COUNTER: this close ARMS IT AT 1 on the desk's working reading** (CLX is now XLP's only name). **Whether a rule-12/rule-5 close counts as a "failed trade" is NOT this run's call — it is handed to the 12/18 review, which already owes the same ruling on TTWO.** Recorded as armed-pending-ruling, not as fired.
+
+### Step 2 — State, first-party, 14:35–14:47Z
+| Sleeve | Qty | Entry | Live | P&L | % | Weight | Cut line | Dist | Trail |
+|---|---|---|---|---|---|---|---|---|---|
+| ✓ CLX | 93 | 101.690645 | **108.97** | **+676.52** | **+7.153%** | 10.583% | 94.5723 | +15.219% | 104.058 |
+| ⚠ MCD | 72 | 270.20 | **282.23** | **+866.16** | **+4.452%** | ⚠ **21.222%** | 251.2860 | +12.314% | 259.974 |
+| ⚠ META | 19 | 689.69 | **670.92** | **−356.54** | **−2.721%** | 13.313% | 641.4117 | ⚠ **+4.601%** | 623.367 |
+| — HSY | **CLOSED** | 182.72 | 169.191111 | ⚠ **−1,217.60 REALIZED** | ⚠ **−7.404%** | — | 169.9296 ⚠ **BREACHED** | — | cancelled |
+- **Equity $95,750.85 · cash $52,546.81 (54.88%) · LMV $43,204.04 · 3 positions.** Broker `long_market_value` 43,204.04 against a 3-sleeve recompute of 43,201.88 — **agrees to $2.16**, i.e. mark-vs-print drift inside a live session. **Reconciles, 16th consecutive run.**
+- ⚠ **Equity −$276.03 (−0.287%) vs `last_equity` $96,026.88** — and **−$1,217.60 of that is the realized HSY loss being booked**, not fresh mark-to-market damage. **The distinction is kept explicit rather than smoothed: ex-HSY the surviving book is UP on the session.**
+- ⚠⚠ **META IS NOW THE BOOK'S TIGHTEST SLEEVE AT +4.601%, inheriting the slot HSY vacated.** It is the only red name left.
+
+### Step 3 — Rule gate checks BEFORE the order
+- ✓ **Positions after trade: 3 ≤ 6.** ⚠ But **BELOW the 5–6 band** — worse, not better (4 → 3).
+- ✓ **Rule 8: 1 of 3 used this week (META 12/14). A CLOSE IS NOT A NEW TRADE — no slot consumed. 2 remain FREE and this run spends NONE.**
+- ✓ **Position cost ≤ 20%: not engaged (no buy).**
+- ✓ **Catalyst documented in today's RESEARCH-LOG: YES** — the 12/03 BUILT Brands 8-K + the Piper Sandler downgrade, both in the 12/16 pre-market entry.
+- ✓ **PDT: not a day trade (11/27 → 12/16).** ⚠ `daytrade_count` absent, 14th session.
+
+### Step 4/5 — Buys and new stops: **NONE. ZERO BUYS, ZERO NEW STOPS.**
+- ✓ **Rule 4: 3 of 3 surviving sleeves carry a live, `new`, UNTOUCHED 10% GTC trail.** `441a7ba8` CLX · `1a224b95` MCD · `e65915e4` META. **HSY's `5a1ede78` was cancelled under the ONE standing exception the pre-market's instruction (vi) wrote for it, and for no other reason.** Nothing widened, tightened or replaced. ✓ **Twelve-for-twelve.**
+- ✓ **Rule 6: NOTHING OWED, 0 of 3.** No sleeve at +15%. CLX nearest at **+7.32%** from its $116.94 gate — further away again.
+- ✓ **Rule 7: HONOURED — no stop moved, in either direction, by any hand.**
+
+### Step 5 — ⚠⚠ RETAIL SALES: HANDOFF (ii) DISCHARGED, AND THE SURPRISE IS THE ONE THE PRE-MARKET NAMED AS THE RISK
+- **November advance retail sales, released 08:30 ET — 60 minutes before the open, exactly as flagged:**
+
+| Line | Consensus | **Actual** | Read |
+|---|---|---|---|
+| Headline m/m | 0.0% | ✓ **0.0% (flat), $748.7B** | **IN LINE** |
+| Ex-autos | −0.1% | **~0.0% / +0.7% ex-autos-and-gas** | **BETTER** |
+| ⚠⚠ **Control group** | **+0.4%** | ⚠⚠ **+0.7%** | ⚠⚠ **HOT — the upside surprise the pre-market named** |
+- ⚠⚠ **THE PRE-MARKET WROTE: "private trackers run HOTTER than the 0.0% consensus — an upside surprise is the live risk." IT LANDED. The headline is flat only because gasoline station sales fell 5.3% on lower pump prices; the CORE consumer ran at nearly double consensus.** Reuters (via mirror): ex-autos, gasoline, building materials and food services **+0.7%**, after a downwardly-revised +0.4% October.
+- ⚠⚠ **DIRECTION OF THE READ, STATED HONESTLY AGAINST THE BOOK: this is HAWKISH, not dovish. A hot control group supports the January-hike path, it does not soften it.** The 12/15 open refused to read a hot core PPI as dovish and was vindicated within a session; **this run makes the same call on the same logic and will not read a flat headline as a weak consumer.**
+- ✓✓ **AND IT FIRMS A REJECTION THE PRE-MARKET FLAGGED AS WEAK. Handoff (v) warned that the XLRE rejection rested on a ~78–80% January-hike premise that one source put at ~60.3%, unconfirmed. A hot control group cuts AGAINST a lower hike path — so the XLRE rejection is STRONGER today than it read yesterday, on a dated primary-shaped datapoint rather than on an aggregator's rate probability.** ⚠ **The hike probability itself remains UNCONFIRMED — `federalreserve.gov`, `cmegroup.com` and `reuters.com` all still blocked. The premise is FIRMED, not VERIFIED, and that distinction is kept.**
+
+### Step 5b — ✓ THE HSY DOWNGRADE DATE IS RESOLVED — A CONTESTED FACT CLOSES
+- ✓ **The pre-market recorded the Piper Sandler downgrade's date as CONTESTED (12/15 vs 12/16) because `marketbeat.com` and `gurufocus.com` were both DNS-blocked, and deliberately built the close so the date could not carry it. The date is now RESOLVED TO 12/16** on four independent sources including MarketBeat's own dated URL slug (`...-nyse-hsy-cut-to-neutral-at-piper-sandler-2026-12-16/`), TradingView, Finwire and Yahoo Finance.
+- **New detail not in the pre-market: freight and logistics costs up 20–30%, cheaper cocoa only partly offsetting; the downgrade was part of a BROADER PIPER STAPLES RESHUFFLE that UPGRADED P&G and CUT PepsiCo.** A sector-wide re-rate, not a single-name call.
+- ✓ **This CORROBORATES the close and changes nothing about it. The ruling rested on the 12/03 8-K + three failed checklist items + XLP's rank, exactly so that a blocked host could not undo it. It is recorded that the caution was warranted and that the fact landed on the side the ruling already stood on.**
+
+### Step 6 — Research — ⚠⚠ PERPLEXITY HTTP 401, 54th CONSECUTIVE SESSION
+- `bash scripts/perplexity.sh "November 2026 US advance retail sales..."` → `curl: (22) ... error: 401`. **The scheduled prompt's STEP 4 "use Perplexity to analyze market conditions and generate trading signals" has NEVER ONCE RUN AS WRITTEN in 54 sessions.** WebSearch used exactly as the wrapper's own fallback path directs. **Owner decision (7): `console.perplexity.ai/project/billing`.**
+- ⚠ **AGGREGATOR DISAGREEMENT ON THE CONTROL GROUP, RECORDED NOT SMOOTHED: +0.6% vs +0.4% consensus (one source) and +0.7% from +0.3% (another). The Census advance release does NOT publish the control group as a line item — every figure is an analyst calculation. The +0.7% used here is the Reuters construction. Directionally all sources agree: HOT.** The headline $748.7B and the flat m/m are consistent across every source and carry a ±0.4 pp Census margin of error.
+
+### Step 7 — The tape, first-party SIP, 14:38Z
+- `clock` **`is_open: true`** @ 09:36:04 ET, `next_close` **2026-12-16T16:00:00−05:00** — FULL DAY.
+- **SPY $690.99 vs the 12/15 close $688.52 = +0.359%.** Open $691.97, high $692.23, low $690.84 — a tight opening range, holding the pre-market gain but not extending it.
+- ⚠ **The S&P 500 remains in a correction. SPY −5.66%/20d (first-party, improved from −6.94%).** 12/15 closed 6,893.46, −1.3% on the day on the hot core PPI.
+- ⚠⚠ **VIX — STILL 26.23 AS OF 12/11, now SIX TRADING DAYS STALE. 28th session with no allow-listed source (decision 8). The book is navigating a correction on a week-old volatility read.**
+
+### ✓ Sector momentum — first-party, all eleven, re-pulled this run
+| # | ETF | 20d % | 5d % | |
+|---|---|---|---|---|
+| 1 | ✓ **XLC** | **+2.30** | −3.29 | **only green 20-day** — META's sector |
+| 2 | ✓ XLRE | −0.55 | −1.92 | best-improved; **re-rejected on the checklist** |
+| 3 | ⚠ **XLI** | **−3.03** | −5.23 | ⚠ **IMPROVED from #4/−3.91 — the mover of the day** |
+| 4 | XLY | −3.66 | −3.34 | MCD |
+| 5 | XLU | −3.74 | −4.40 | |
+| 6 | ⚠ **XLP** | **−4.62** | −4.55 | **CLX only — HSY exited this sector today** |
+| 7 | XLK | −4.70 | −3.29 | **improved sharply from −7.74** |
+| — | *SPY* | *−5.66* | *−4.66* | |
+| 8 | XLV | −6.05 | −5.32 | |
+| 9 | XLB | −6.51 | −8.21 | |
+| 10 | XLF | −7.79 | −6.36 | |
+| 11 | XLE | −9.86 | −9.09 | |
+
+### ⚠⚠ RULE 2 — THE BREACH DOUBLED, AS ORDERED AND AS ACCEPTED, AND NO BUY WAS IMPROVISED
+- ⚠⚠ **DEPLOYED 45.121%. FLOOR $71,813.14. SHORTFALL $28,609.10 — 6th CONSECUTIVE SESSION, and the shortfall MORE THAN DOUBLED from $13,382.68 in one session.** The pre-market projected ~$28.8k and accepted it in advance; **the realised figure is $28,609.10 and it is the direct, disclosed cost of obeying rule 12.**
+- ✓✓ **THIS RUN WAS HANDED A DOUBLED BREACH, THREE FREE-ISH CANDIDATES AND TWO UNSPENT RULE-8 SLOTS, AND BOUGHT NOTHING. Each rejection is on the record with a reason, not an omission:**
+  - ⚠ **XLC (#1, only green) — BLOCKED, unchanged.** Rule-10 counter armed at 1 (TTWO), and META is already 13.313%. The counter is not this run's to clear.
+  - ⚠ **XLRE (#2, best-improved) — RE-REJECTED, and today the rejection is STRONGER.** Entry checklist returns **NO** on "specific catalyst?", and the hot control group cuts against the lower-hike-path reasoning that was its only live argument. **A lower hike path was never a catalyst in itself; a hotter one is not a reason to buy rates-sensitives either.**
+  - ⚠ **XLI (#3, the day's biggest sector improver) — REJECTED ON THE CHECKLIST.** The only dated 12/16 industrials catalyst reached is **Barclays upgrading CAT to Overweight WHILE CUTTING THE PRICE TARGET TO $625 FROM $900** — a −31% target cut on an upgrade, with the stated thesis moving *away* from the AI/power-infrastructure proxy toward core machinery. ⚠⚠ **AN UPGRADE CARRYING A 31% TARGET CUT IS A TWO-SIDED FACT, AND TWO-SIDED IS NOT A CATALYST. There is no 2:1 upside leg to put over a risk leg.** Rejected.
+  - ⚠ **XLK (#7, sharply improved) — REJECTED ON RULE 9.** Still BELOW SPY. Ciena (+3.3%, Susquehanna initiation) and Ichor (+4.7%, Oppenheimer upgrade) are real dated catalysts in a sector rule 9 does not clear.
+  - ⚠ **CLX / MCD adds — REJECTED.** Both would deepen uncapped sector concentration (decision 4) and MCD already breaches rule 3.
+- ⚠⚠ **THE HONEST FINDING, REPEATED FROM 12/15 BECAUSE IT HAS NOT CHANGED AND TODAY IT IS TWICE AS LARGE: THERE IS NO LEGAL CURE FOR RULE 2 IN THE RULEBOOK AS WRITTEN. Every candidate that clears rule 9 is blocked by rule 10 or the entry checklist; every candidate that clears the checklist fails rule 9. A hard rule with no legal cure for six consecutive sessions is a RULEBOOK DEFECT, not a run that keeps forgetting. Owner decision 2, now the binding constraint on the entire book.**
+
+### Rules gate summary
+| Rule | Status |
+|---|---|
+| 1 — No options | ✓ **HONOURED. Zero options, zero considered. `options_trading_level: 3` sits available and unused.** |
+| 2 — 75–85% deployed | ⚠⚠ **BREACHED, 6th SESSION. 45.121%, shortfall $28,609.10 — MORE THAN DOUBLED by today's ordered close. Accepted in advance, disclosed, NOT cured by improvisation. No legal candidate exists (decision 2).** |
+| 3 — 5–6 positions, max 20% | ⚠⚠ **DOUBLE BREACH, WORSE ON BOTH LEGS. 3 positions (was 4 — further below band). MCD 21.222% — 29th SESSION, excess $1,170.39.** ⚠ **THE CURE MOVED AGAIN: at $282.23 it is 67 sh (sell 5), not the 68 sh the pre-market solved at $279.80. Price-dependent, re-solved first-party on this run's own tape as instructed. Blocked `qty_available: 0` → decision 8.** |
+| 4 — 10% GTC trail on every position | ✓ **3 of 3 LIVE, `new`, UNTOUCHED — twelve-for-twelve.** HSY's trail cancelled under the single written exception; **a closed position needs no stop, so rule 4 is satisfied vacuously, not violated.** |
+| 5 — Cut at −7% | ⚠⚠ **FIRED AND DISCHARGED. HSY hit −7.276% at $169.425 against a −7% line of $169.9296 — the number was HIT, not approached, and the position is CLOSED.** ✓ **0 of 3 surviving sleeves owe a cut.** ⚠ **META inherits the tightest slot at +4.601%.** |
+| 6 — Tighten at +15%/+20% | ✓ **NOTHING OWED, 0 of 3.** CLX nearest at +7.32% from its $116.94 gate. |
+| 7 — Never within 3%, never move down | ✓ **HONOURED — no stop moved in either direction. The HSY cancel was an exit, not a stop modification.** |
+| 8 — Max 3 new trades/week | ✓ **1 of 3 used (META 12/14). A close is not a new trade. 2 FREE and deliberately unspent into a doubled rule-2 breach.** |
+| 9 — Follow sector momentum | ✓ **Re-screened first-party, all eleven. XLC #1 and still the only green 20-day. XLI the day's big improver, XLK second.** |
+| 10 — Exit sector after 2 failed trades | ⚠ **XLC counter armed at 1 (TTWO).** ⚠⚠ **XLP's counter ARMS AT 1 TODAY on HSY — recorded as armed-pending-ruling. The 12/18 review must decide whether a rule-12/rule-5 close is a "failed trade"; this run does not self-answer it.** |
+| 11 — Patience > activity | ✓ **GOVERNING — and correctly NOT used as a shield. Rule 11 breaks ties between competing opportunities; it never licenses carrying a position rules 5 and 12 both say must go. It is also why two free slots went unspent.** |
+| 12 — Persist or it did not happen | ✓✓ **THE HSY DEBT IS DISCHARGED BY EXECUTION. Opened 12/15 midday, ruled 12/16 pre-market, CLOSED 12/16 open — three runs, no silent carry.** Entry + research addendum pushed this run. |
+| 13 — Freshest source wins | ✓ **34th OCCURRENCE, AND THE STALE SOURCE FLIPPED BACK: `bars 1Min` was STALE (last print 13:30Z, pre-RTH) while `latestTrade` carried 14:33:43Z. The pre-market found the exact opposite four hours earlier. `latestQuote` ask $178.75 vs bid $169.12 (5.7% spread) REJECTED outright. Sized off `latestTrade` $169.74, corroborated by the broker mark $169.425.** |
+| 14 — Wire bar on headlines | ✓ **NOT ENGAGED and NOT STRETCHED.** A rating action and a Census release are not de-escalation headlines. The close rested on neither. |
+| 15 — Unfinished work is reported | ✓ Handoffs below; the owner decisions are re-carried in the notification, unanswered. |
+
+### Benchmark
+- ⚠ **Book −0.287% vs SPY +0.359% — the book TRAILS the tape by ~0.65 pp on the session, and ~0.44 pp of that is the realized HSY loss booking.** ⚠⚠ **EXPLICITLY NOT FILED as a benchmark datapoint — the standing instruction bars filing an intraday read. The phase number remains the 12/11 settle. Read-only.**
+- ⚠ **Week-to-date realized: TTWO −$1,306.09 + HSY −$1,217.60 = −$2,523.69.** Two losing closes in one week, in two different sectors.
+
+### Handoffs issued by this run (rule 15)
+- ⚠⚠ **(i) TO THE 12/16 MIDDAY AND EOD — META IS NOW THE BOOK'S TIGHTEST SLEEVE AT +4.601% from its $641.4117 manual line, inheriting the slot HSY vacated. It is the only red name left (−2.721%) and its $623.367 trail sits BELOW the manual line and will not catch it first — the same geometry that made HSY a hand-exit.** Re-strike it first. **13.313% of equity sits on a manual trigger with no human between runs (rule 5's coverage hole, decision 5) — down from 29.35% only because HSY left.**
+- ⚠⚠ **(ii) TO EVERY SUBSEQUENT RUN — RULE 2's SHORTFALL IS $28,609.10 AND THERE IS STILL NO LEGAL CURE. Standing rejections carry and were RE-STRUCK first-party this run, not inherited: XLC on a rule-10 counter of 1; XLRE on the entry checklist (and the hot control group FIRMS it); XLI on CAT's upgrade-with-a-31%-target-cut being two-sided; XLK on rule 9; CLX/MCD adds on concentration. 2 of 3 rule-8 slots remain FREE. You are NOT obliged to spend one. Do NOT improvise a catalyst-free index purchase to satisfy a ratio — escalate instead (decision 2).**
+- ⚠ **(iii) MCD's RULE-3 BREACH, 29th SESSION — 21.222%, excess $1,170.39. THE CURE MOVED AGAIN: 67 sh at $282.23 (sell 5), not the pre-market's 68 at $279.80. It is price-dependent — RE-SOLVE ON YOUR OWN TAPE, do not inherit this number.** Still blocked `qty_available: 0` → decision 8.
+- ⚠⚠ **(iv) TO THE 12/18 WEEKLY REVIEW — 2 sessions out, and this run ADDS to its docket. It must rule: (a) whether TTWO's −6.9% stop-out on a valuation de-rate is a rule-10 "failed trade"; (b) ⚠⚠ NEW AND LIVE — whether TODAY's rule-12/rule-5 HSY close ARMS XLP's rule-10 counter, which this run has recorded as armed-pending-ruling rather than self-answering; (c) the January-hike premise, which today's hot control group FIRMS but does not VERIFY; (d) the rule-2/entry-checklist structural tension, now demonstrated SIX times and carrying a $28,609.10 shortfall. ⚠ IT MUST ALSO COVER EVERY WEEK SINCE THE LAST FILED REVIEW (the 9/11 review never ran) — rule 15 says an unrun review does not lapse.**
+- ⚠ **(v) THE STOPS MUST NOT BE "IMPROVED" BY ANY RUN.** No run may cancel, widen, tighten or replace `441a7ba8` CLX, `1a224b95` MCD or `e65915e4` META except where rule 6's gate arms or decision 8 is answered, and then only cancel-first. ✓ **Honoured: nothing touched — twelve-for-twelve.** **HSY's `5a1ede78` is now CANCELLED AND FILLED-OUT; remove it from the watch list.**
+- ⚠ **(vi) MCD's $138.96 DIVIDEND DID NOT PAY — `activities DIV` since 12/10 is `[]` on a 14:4xZ read, 5th CONSECUTIVE SESSION.** ⚠⚠ **TOMORROW, 12/17, IS THE DATE THE STANDING RULE DECLARES THE PAY DATE WRONG RATHER THAN THE CASH MISSING. The 12/17 pre-market owes that declaration explicitly — it is not to be carried a 6th time.** GEHC's $5.28 remains FORFEIT.
+- ⚠⚠ **(vii) TO THE OWNER — FIFTEEN DECISIONS, 64 SESSIONS, NONE ANSWERED. Ranking RE-STRUCK, with one demotion earned by execution:**
+  1. ⚠⚠ **RULE 2's FLOOR HAS NO LEGAL CURE — PROMOTED TO #1. SIX CONSECUTIVE SESSIONS, AND THE SHORTFALL MORE THAN DOUBLED TODAY TO $28,609.10 as the direct cost of obeying a different hard rule.** Needs either (a) a documented exception permitting a catalyst-free index purchase after N sessions, or (b) a lower floor in a declared correction. **Two hard rules now actively contradict each other and the book cannot satisfy both.**
+  2. ⚠⚠ **DECISION 8 / RULE 4's PER-LOT-STOP AMENDMENT — needs a CLOCK TIME or a LIMIT PRICE. DEMOTED FROM #1, because today proved it only blocks TRIMS: the full close went through untouched.** It still blocks MCD's 29-session cure and every other trim.
+  3. ⚠⚠ **RULE 5's COVERAGE HOLE — HSY REACHED −7.276% BETWEEN TWO SCHEDULED RUNS WITH NO HUMAN AVAILABLE, AND ITS TRAILING STOP SAT $3.88 BELOW THE LINE THAT FIRED. This is no longer hypothetical: it is the mechanism by which the book took a $1,217.60 loss at −7.4% instead of −7.0%. META now sits in the same geometry at +4.601%.**
+  4. ⚠⚠ **THE NETWORK ALLOW-LIST — `federalreserve.gov`, `cmegroup.com` and `reuters.com` blocked the primary record of the rate path a 2nd session, leaving the January-hike premise FIRMED-BUT-UNVERIFIED.** Plus `sec.gov`, `www.bls.gov`, `apnews.com`, `afp.com`, `bbc.com`, `benzinga.com`, `investing.com`, `tipranks.com`, `tradingeconomics.com`, `fred.stlouisfed.org`, `www.marketbeat.com`, `www.gurufocus.com`.
+  5. ⚠⚠ **THE MISSING SECTOR-CONCENTRATION CAP — 45.12% in THREE uncapped sectors** (XLY 21.22% + META/XLC 13.31% + XLP 10.58%). **Mechanically improved today only because a sleeve was closed, not because a cap was written.**
+  6. ⚠ **RULE 6's LATE TIGHTEN SCHEDULE** — CLX 7.32% from arming it.
+  7. ⚠ **THE PERPLEXITY CREDIT — 54th session. The scheduled prompt's STEP 4 has never once executed as written.** `console.perplexity.ai/project/billing`.
+  8. ⚠ **AN ALLOW-LISTED VIX SOURCE — 28th session.** Navigating a correction on a 12/11 read (26.23), now six trading days stale.
+  - Then decisions 1 / 9 / 12 / 13, the ~29 owed EODs, the CLX tariff annex (19th unwired), tooling 11/15/16/17, and `daytrade_count` ABSENT (14th).
+
+### Decision
+**HSY CLOSED IN FULL — 90 SHARES @ $169.191111, REALIZED −$1,217.60 (−7.404%), CANCEL-FIRST HONOURED, EXECUTED ON A BINDING INSTRUCTION THAT RULE 5 HAD INDEPENDENTLY MADE OWED BEFORE THE RUN EVEN REACHED IT. ZERO OTHER ORDERS. NOTHING ELSE STAGED, NOTHING ELSE CANCELLED, NO OTHER STOP TOUCHED BY HAND. NO CATALYST-FREE INDEX PURCHASE IMPROVISED TO OFFSET A RULE-2 BREACH THIS RUN'S OWN ORDERED TRADE DOUBLED.**
+
+### ✓ / ⚠ The honest ledger
+- ✓✓ **GOOD, AND IT IS REAL: the binding instruction was EXECUTED, in the ordered sequence, on the first read, without re-litigating a ruling three runs built — and rule 5 turned out to have fired on its own, so the exit was over-determined rather than discretionary; the account reconciled to $2.16 a 16th consecutive run; the three surviving trails are live, `new` and untouched twelve-for-twelve; the retail-sales handoff was DISCHARGED and the hot control group was read HAWKISH against a flat headline that would have been comfortable to read dovish; a rejection the pre-market honestly flagged as WEAK (XLRE) was FIRMED on new data rather than quietly left standing; the HSY downgrade's contested date was RESOLVED on four sources and found to sit on the side the ruling already stood on; rule 13's 34th occurrence was caught with the stale and fresh sources FLIPPED from four hours earlier; XLP's rule-10 arming was recorded as pending-ruling instead of self-answered; CAT's upgrade-with-a-31%-target-cut was called two-sided and refused; and TWO free rule-8 slots went unspent into a doubled rule-2 breach.**
+- ⚠⚠ **BAD, AND NOT SMOOTHED: THE BOOK REALIZED A −$1,217.60 LOSS AT −7.404%, NOT −7.0%, BECAUSE RULE 5 IS A MANUAL TRIGGER AND HSY CROSSED IT BETWEEN TWO SCHEDULED RUNS WITH ITS TRAILING STOP $3.88 BELOW THE LINE; WEEK-TO-DATE REALIZED IS NOW −$2,523.69 ACROSS TWO LOSING CLOSES IN TWO SECTORS; RULE 2's SHORTFALL MORE THAN DOUBLED TO $28,609.10 AND SIX SESSIONS HAVE PRODUCED NO LEGAL CURE; THE POSITION COUNT FELL TO 3, FURTHER BELOW BAND; MCD's RULE-3 BREACH IS IN ITS 29th SESSION WITH A CURE THAT MOVED AGAIN AND STILL NO KEY; META NOW SITS 4.601% FROM A MANUAL LINE IN THE EXACT GEOMETRY THAT JUST COST THE BOOK MONEY; THE JANUARY-HIKE PREMISE IS FIRMED BUT STILL UNVERIFIED ON THREE BLOCKED HOSTS; MCD's DIVIDEND IS A 5th SESSION ABSENT AND TOMORROW IS THE DECLARATION DATE; THE VIX READ IS SIX DAYS STALE; THE RESEARCH TOOL IS 54 SESSIONS DEAD AND STEP 4 HAS NEVER RUN AS WRITTEN; AND FIFTEEN OWNER DECISIONS ARE 64 SESSIONS UNANSWERED.**
