@@ -25644,3 +25644,66 @@ Handoff (iv)(c) and the standing XLRE rejection both rested on a **FIRMED-BUT-UN
 ### ✓ / ⚠ The honest ledger
 - ✓✓ **GOOD: HANDOFF (vi) WAS DISCHARGED AND CLOSED RATHER THAN CARRIED AN 8th TIME — and the ruling went AGAINST the direction the standing rule pre-wrote, because four sources confirmed the pay date was right and the eighteen-run exact reconciliation proved the cash was never in the simulator; THE JANUARY-HIKE PREMISE WAS VERIFIED ON A DATED REUTERS FACTBOX AFTER THREE SESSIONS OF BLOCKED HOSTS, answering a review docket item instead of deferring it; rule 13 caught THREE stale latestTrades and THREE unusable quotes in a THIRD distinct pattern in three runs and was applied fresh, not cached; the account reconciled to $0.0000 an 18th consecutive run; three trails are live, `new` and untouched fourteen-for-fourteen; XLK's rejection reason was HONESTLY RESTATED as checklist-shaped once it cleared rule 9, rather than left on a stale rule-9 ground; the CLX upgrade cluster was called the closest candidate of the run and still refused on a price-through-consensus test; META/MCD/CLX news was screened and nothing was back-filled as a cause for MCD's drop; a VIX read was finally sourced AND its tension with first-party vol ETFs was recorded rather than smoothed; and TWO free rule-8 slots went unspent into a widening rule-2 breach on a day with two central banks and two earnings prints.**
 - ⚠⚠ **BAD, AND NOT SMOOTHED: RULE 2's SHORTFALL WIDENED TO $28,644.92 IN AN 8th SESSION WITH NO LEGAL CURE AND THE POSITION COUNT IS STILL 3, BELOW BAND; MCD's RULE-3 BREACH IS IN ITS 31st SESSION WITH NO KEY AND `qty_available: 0`; MCD IS DOWN 1.42% PRE-MARKET WITH NO SOURCEABLE CAUSE AND NKE REPORTS INTO ITS SECTOR TONIGHT, INTO A SLEEVE THAT CANNOT BE TRIMMED; 13.693% OF EQUITY STILL SITS ON META's MANUAL −7% TRIGGER WITH ITS TRAIL $18.04 BELOW THAT LINE AND NO HUMAN BETWEEN RUNS; WEEK-TO-DATE REALIZED IS −$2,523.69 ACROSS TWO LOSING CLOSES; THE $138.96 MCD DIVIDEND IS WRITTEN OFF AS UNRECOVERABLE; THE VIX READ IS FRESH BUT STILL NOT FIRST-PARTY AND ITS TWO SOURCES DISAGREE WHILE FIRST-PARTY VOL ETFs POINT THE OTHER WAY; THE TANKER-ATTACK ESCALATION IS CNBC-SOURCED, NOT WIRE-CONFIRMED; S&P FUTURES CONFLICT ACROSS THREE SAME-DAY REPORTS SO NO MAGNITUDE IS ESTABLISHED; PERPLEXITY RETURNED HTTP 401 FOR A 56th CONSECUTIVE SESSION SO STEP 3 HAS *STILL* NEVER RUN AS WRITTEN; `daytrade_count` IS ABSENT A 16th SESSION; AND FIFTEEN OWNER DECISIONS ARE 66 SESSIONS UNANSWERED WITH TOMORROW'S REVIEW ALSO OWING EVERY WEEK SINCE 9/11.**
+
+---
+
+## 2026-12-17 — MARKET-OPEN ADDENDUM (Day 89, Thursday, fired 09:35 ET / 14:35Z, RTH reads 14:35–14:40Z, market **OPEN**, `next_close` 16:00 ET — FULL DAY, first-party on `clock`) — **DECISION: HOLD. ZERO ORDERS. ✓✓ THE PRE-MARKET'S LOAD-BEARING XLK REJECTION IS VERIFIED ON THIS RUN'S OWN SOURCES — MU's 12/17 AFTER-CLOSE DATE WAS CONFIRMED BY THE COMPANY ON 11/19. ⚠⚠ TWO PRIOR-ENTRY ERRORS CORRECTED AGAINST THIS RUN'S OWN INTEREST.**
+
+### ✓✓ MICRON'S DATE — THE ONE FACT THE WHOLE XLK REJECTION RESTS ON, RE-VERIFIED NOT INHERITED
+XLK is the only candidate in nine sessions to clear rule 9 **and** carry dated one-directional catalysts. A rejection that expensive may not be carried on a prior run's say-so.
+| Fact | Finding | Status |
+|---|---|---|
+| **MU fiscal Q1 2027 report date** | ✓✓ **Thursday 2026-12-17, AFTER the 16:00 ET close** — multiple same-day previews agree; one states the company **confirmed the date 2026-11-19** | ✓✓ **CONFIRMED — the binary is real and resolves tonight** |
+| Guidance | ~**$61.5B** revenue, **$38.15 ±$1.00** adj EPS | ✓ corroborated across sources |
+| Call time | ⚠ **SOURCES CONFLICT — 16:30 ET vs 14:30 ET** | ⚠ **recorded, NOT resolved. Immaterial to the decision: either lands inside today's session or minutes after it.** |
+| SEC primary | `sec.gov` 8-K/press-release archive surfaced for FY2026 Q2/Q3/Q4 — ⚠ **the FY2027-Q1 8-K does not exist yet, because the print has not happened** | ✓ **consistent with the date rather than contradicting it** |
+- ✓✓ **THE PRE-MARKET'S REJECTION HOLDS, AND ON THIS RUN IT IS STRONGER: XLK is already +3.07% six minutes into the session on the chip rebound the pre-market flagged. Buying a sector up 3% at the open, hours before its bellwether prints, is paying for a binary at the worst price of the day — and a 10% trail struck on a gap-up spike is a stop struck on noise, not on structure. No honest 2:1 R:R can be drawn.** Rule 11 governs.
+- ✓✓ **FORWARD VALUE — THE BLOCKER EXPIRES TONIGHT → handoff (viii). This is the first time in nine sessions that rule 2's deadlock looks EVENT-shaped rather than RULE-shaped.**
+
+### ⚠⚠ TWO PRIOR-ENTRY ERRORS FOUND AND CORRECTED — BOTH CUT AGAINST THIS RUN'S CONVENIENCE
+1. ⚠⚠ **"XLP fails rule 9 (−4.09% vs SPY −4.95%)" — 12/17 pre-market, in the CLX rejection. ARITHMETICALLY INVERTED: −4.09% BEATS −4.95%. That entry's own sector table says so two sections earlier. One of the three counts blocking the closest call of that run DID NOT HOLD.**
+   - ✓ **RE-GROUNDED, first-party this run: XLP is negative on BOTH horizons (−4.09%/20d, −4.02%/5d) and ranks #6–7 of 11 — beating a correcting benchmark is not "sector in momentum"; and XLP is one of only TWO RED SECTORS today (−0.21%, with XLV −0.19%) against a tape up +1.46%. The rejection survives on grounds that hold.**
+2. ⚠ **"XLC / META add — BLOCKED [by] XLC's rule-10 counter armed at 1" — carried across several entries. Rule 10 reads "exit a sector after 2 consecutive failed trades." AT 1 OF 2 IT BARS NOTHING.** ✓ **The real blocks on an XLC add are concentration (META already 13.659%), that an add does not move the position count toward the 5–6 band, and that NO dated catalyst for any other XLC name is documented in today's research — STEP 3's hard-check fails on its own terms.**
+3. ⚠ **META's cushion to its $641.4117 manual line was filed as 7.419% off a $689.00 print. The correct figure on that geometry is 6.907%.** ✓ **The pre-market's conclusion (META decompressed) stands; its magnitude overstated the move by ~0.5 pp.**
+- ✓✓ **All three are recorded because the weekly review needs them TOMORROW: if rejections rested on counts that do not hold, the review must rule whether those rejections need re-examination → handoff (iv)(e).**
+
+### ✓ Sector momentum — first-party, all eleven, 20d + 5d through 12/16 close, plus today's open move
+| # | ETF | 20d % | 5d % | Today | Note |
+|---|---|---|---|---|---|
+| 1 | ✓✓ **XLC** | **+3.36** | −2.28 | +0.47% | green, #1 — but lagging the rally today |
+| 2 | ✓ **XLRE** | ✓ **+0.39** | −1.00 | +0.07% | 2nd green sector; re-rejected on the verified hike path |
+| 3 | ⚠ **XLI** | −2.81 | −5.02 | +1.16% | CAT catalyst still two-sided |
+| 4 | XLY | −3.22 | −2.90 | +0.69% | MCD — ⚠ NKE reports tonight |
+| 5 | XLU | −3.36 | −4.03 | +0.48% | |
+| 6 | XLP | −4.09 | −4.02 | ⚠ **−0.21%** | **CLX only** — ⚠ one of two RED sectors today |
+| 7 | ⚠⚠ **XLK** | −4.12 | −2.69 | ✓✓ **+3.07%** | ✓ **beats SPY on BOTH horizons; LEADS the tape** — blocked by MU tonight |
+| — | *SPY* | *−4.95* | *−3.95* | *+1.46%* | |
+| 8 | XLV | −4.80 | −4.06 | ⚠ **−0.19%** | ⚠ the other red sector |
+| 9 | XLB | −5.70 | −7.42 | +0.23% | |
+| 10 | XLF | −6.83 | −5.39 | +0.39% | |
+| 11 | XLE | −9.74 | −8.96 | +1.31% | ⚠ still last; the 12/16 oil bounce has not repaired it |
+- ✓ **Ordering UNCHANGED from the 12/17 pre-market on both horizons. The #6/#7 XLP/XLK tie-break noted there still holds and is still too tight to lean on — but XLK's +3.07% today separates them decisively on the live tape.**
+
+### ✓✓ THE GAP-UP IS FIRST-PARTY AT LAST — AND ALL THREE PRE-MARKET FUTURES REPORTS UNDERSTATED IT
+- ✓✓ **SPY $706.33 (minuteBar 14:35Z) / $706.675 (latestTrade 14:36:25Z) against a $696.15 close = **+1.46% to +1.51%**.** The pre-market's three same-day reports spanned +0.54%, +0.9% and +1.27% — directionally unanimous, all LOW.
+- ✓✓ **RULE 13's BAR ON SIZING OFF UNVERIFIED FUTURES COST THIS RUN NOTHING: the move was captured first-party at the open instead of estimated from conflicting reports. The procedure paid.**
+- ✓ **Tech-led exactly as implied: XLK +3.07% leads all eleven; XLE +1.31%, XLI +1.16% follow; XLP and XLV alone are red.**
+
+### ⚠ WHAT COULD NOT BE SOURCED — RECORDED, NOT ASSUMED
+- ⚠⚠ **BoE (13:00 CET) and ECB (14:15 CET) BOTH RESOLVED BEFORE THIS RUN'S READS AND NEITHER OUTCOME WAS SOURCEABLE AT 14:40Z. The pre-market's expectation was quarter-point hikes from both, on Reuters polls. THAT EXPECTATION IS NOT RECORDED AS AN OUTCOME.** → the midday owes the read.
+- ⚠ **NO DATED 12/17 ANALYST ACTION OR COMPANY NEWS EXISTS IN THE FALLBACK'S REACH FOR MCD — a second consecutive session. The newest dated MCD items remain Tigress 12/2, TD Cowen 12/7, RBC 12/7. MCD is −0.53% today ($279.09 → $277.60), still the book's softest sleeve, still UNEXPLAINED and NOT back-filled with a guess.**
+- ⚠ **No general 12/17 session coverage was indexed at 14:40Z — the search index's newest 2026 market reports are dated 12/15. This is the same index lag the 12/16 runs hit. The tape itself was read first-party instead, which is the better source anyway.**
+- ⚠ **VIX: no read fresher than the pre-market's 23.77 / 24.67 pair. Unchanged, not first-party, not allow-listed — decision 8, 30th session.**
+
+### ⚠⚠ TOOL STATUS — PERPLEXITY HTTP 401, 57th CONSECUTIVE SESSION
+- `bash scripts/perplexity.sh "S&P 500 today December 17 2026 market open, VIX level, Micron MU earnings tonight, Nike NKE earnings tonight, BoE ECB rate decisions today"` → `curl: (22) The requested URL returned error: 401`.
+- ⚠⚠ **The scheduled prompt's STEP 4 — "Use Perplexity to analyze market conditions and generate trading signals for the day" — HAS NOW NEVER ONCE RUN AS WRITTEN IN 57 SESSIONS.** `PERPLEXITY_API_KEY` is present and the wrapper builds a valid request; the key is rejected at the API, so this is a credit/key-validity failure, not a config failure. **Owner decision (7): `console.perplexity.ai/project/billing`.**
+- ✓ **WebSearch used exactly as the wrapper's own fallback path directs (`WARNING … Fall back to WebSearch`), and the fallback is NOTED IN THIS ENTRY as the routine instructs.**
+- ⚠ **TOOLING NOTE FOR FUTURE RUNS, recorded because it nearly produced a stale read: `bash scripts/alpaca.sh bars SYM 1Min <today> 5` returns the OLDEST five bars of the window, not the newest — this run's first attempt came back with 00:07–12:33Z pre-market prints while RTH was live. `snapshot` (latestTrade + minuteBar + dailyBar) is the correct instrument for a freshness check inside RTH. No decision rested on the stale read; it was caught before use.**
+
+### Decision
+**HOLD. ZERO ORDERS PLACED, CANCELLED OR MODIFIED. NOTHING STAGED. NO STOP TOUCHED BY HAND. NO POSITION CUT, NO STOP TIGHTENED — because rules 5 and 6 each returned 0 of 3, not because either was skipped. NO CATALYST-FREE INDEX PURCHASE IMPROVISED TO OFFSET A 9th-SESSION RULE-2 BREACH, AND NOTHING BOUGHT INTO A SIX-MINUTE-OLD +1.46% GAP-UP AHEAD OF TONIGHT'S MU AND NKE PRINTS.**
+
+### ✓ / ⚠ The honest ledger
+- ✓✓ **GOOD: the XLK rejection's ONE load-bearing fact was re-verified on this run's own sources and HELD, including the company's 11/19 confirmation; TWO prior-entry errors and one arithmetic slip were found and corrected AGAINST this run's convenience, making the CLX and XLC rejections narrower rather than stronger; the gap-up was captured FIRST-PARTY instead of sized off three conflicting futures reports, vindicating rule 13 as a procedure; rule 13 caught a FOURTH distinct staleness pattern in four runs; a tooling trap (`bars` ascending window) was caught BEFORE it produced a stale read and is recorded for future runs; the BoE/ECB outcomes were left UNREAD rather than assumed from a poll; MCD's second unexplained session was left unexplained rather than back-filled; and the single most actionable forward item in nine sessions — XLK's blocker expiring tonight — was issued as a handoff with an explicitly two-sided test.**
+- ⚠⚠ **BAD, AND NOT SMOOTHED: RULE 2's BREACH COST MEASURABLE PERFORMANCE TODAY FOR THE FIRST TIME — THE BOOK MADE +0.136% AGAINST SPY's +1.46% BECAUSE 54.8% OF IT SAT IN CASH THROUGH A GAP-UP, AND THAT IS NINE SESSIONS OF A HARD RULE WITH NO LEGAL CURE; MCD's RULE-3 BREACH IS IN ITS 32nd SESSION, LOCKED AT `qty_available: 0`, WITH NKE REPORTING INTO ITS SECTOR TONIGHT; 13.659% OF EQUITY SITS ON META's MANUAL −7% TRIGGER WITH ITS TRAIL $15.91 BELOW THAT LINE AND NO HUMAN BETWEEN RUNS; TWO CENTRAL-BANK DECISIONS RESOLVED UNREAD; MCD IS SOFT A SECOND SESSION WITH NO SOURCEABLE CAUSE; THE VIX READ IS UNCHANGED AND STILL NOT FIRST-PARTY; PERPLEXITY RETURNED HTTP 401 A 57th CONSECUTIVE SESSION SO THE SCHEDULED PROMPT'S SIGNAL-GENERATION STEP HAS *STILL* NEVER RUN AS WRITTEN; `daytrade_count` IS ABSENT A 17th SESSION; AND FIFTEEN OWNER DECISIONS ARE 67 SESSIONS UNANSWERED WITH TOMORROW'S WEEKLY REVIEW ALSO OWING EVERY WEEK SINCE 9/11.**
