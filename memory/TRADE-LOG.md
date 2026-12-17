@@ -8972,3 +8972,145 @@ The pre-market rejected XLK on one load-bearing fact: **Micron reports after ton
 ### ✓ / ⚠ The honest ledger
 - ✓✓ **GOOD: THE XLK REJECTION WAS RE-VERIFIED ON THIS RUN'S OWN SOURCES RATHER THAN INHERITED — and the verification HELD, with the company's own 11/19 confirmation of tonight's date; TWO PRIOR-ENTRY ERRORS WERE FOUND AND CORRECTED AGAINST THIS RUN'S OWN CONVENIENCE (XLP does NOT fail rule 9, and rule 10 at 1 of 2 bars nothing) — which makes the CLX and XLC rejections narrower and more honest, not stronger; META's 7.419% cushion was RECOMPUTED to 6.879% rather than carried as filed; rule 13 caught a FOURTH distinct staleness pattern in four runs and was applied fresh; the broker-side trail ratchet was identified as the broker's, not logged as a touch; the account reconciled to $0.0000 a 19th consecutive run; three trails are live, `new` and untouched fifteen-for-fifteen; the gap-up was captured FIRST-PARTY at the open instead of sized off three conflicting futures reports; and TWO free rule-8 slots went unspent into a widening rule-2 breach on a day with two earnings binaries.**
 - ⚠⚠ **BAD, AND NOT SMOOTHED: RULE 2's SHORTFALL IS $28,594.74 IN A 9th SESSION AND THE POSITION COUNT IS STILL 3, BELOW BAND — AND TODAY THAT BREACH COST REAL PERFORMANCE: THE BOOK MADE +0.136% AGAINST SPY's +1.46% BECAUSE 54.8% OF IT SAT IN CASH THROUGH A GAP-UP; MCD's RULE-3 BREACH IS IN ITS 32nd SESSION WITH NO KEY AND `qty_available: 0`, WITH NKE REPORTING INTO ITS SECTOR TONIGHT; 13.659% OF EQUITY STILL SITS ON META's MANUAL −7% TRIGGER WITH ITS TRAIL $15.91 BELOW THAT LINE AND NO HUMAN BETWEEN RUNS — THE EXACT MECHANISM THAT COST $1,217.60 ON HSY; WEEK-TO-DATE REALIZED IS −$2,523.69 ACROSS TWO LOSING CLOSES; THE BoE AND ECB DECISIONS RESOLVED BEFORE THIS RUN AND NEITHER OUTCOME WAS SOURCEABLE; THE VIX READ IS UNCHANGED AND STILL NOT FIRST-PARTY; PERPLEXITY RETURNED HTTP 401 FOR A 57th CONSECUTIVE SESSION SO THE SCHEDULED PROMPT'S RESEARCH STEP HAS *STILL* NEVER ONCE RUN AS WRITTEN; `daytrade_count` IS ABSENT A 17th SESSION; AND FIFTEEN OWNER DECISIONS ARE 67 SESSIONS UNANSWERED WITH TOMORROW'S REVIEW ALSO OWING EVERY WEEK SINCE 9/11.**
+
+---
+
+## 2026-12-17 — MIDDAY SCAN (Day 89, Thursday, fired 13:05 ET / 18:05Z, reads 18:05–18:08Z, market **OPEN**, `next_close` 2026-12-17T16:00:00-05:00, first-party on `clock`) — **DECISION: HOLD. ZERO ORDERS PLACED, CANCELLED OR MODIFIED. NOTHING STAGED. NO STOP TOUCHED BY HAND. ✓✓ META's 68-SESSION STRUCTURAL HOLE HAS CLOSED ITSELF — THE TRAIL NOW SITS $0.24 FROM THE MANUAL LINE, DOWN FROM $15.91 THIS MORNING. ✓✓ AND META's +4.5% HAS A VERIFIED, DATED CAUSE WHOSE REPORTED PRICE MATCHES THIS RUN'S OWN TAPE TO $0.17.**
+
+### Account (reads 18:05–18:08Z, 2h54m before the close)
+| Field | Value |
+|---|---|
+| Equity (`account`) | **$96,236.16** |
+| Equity (re-struck on this run's fresh prints) | **$96,245.96** |
+| Last equity (12/16 settle) | $95,676.88 (**+0.585%** / +0.595% on fresh prints) |
+| Cash | $52,546.48 |
+| Long market value | $43,689.68 (`account`) / $43,699.48 (fresh prints) |
+| Reconciliation | ✓✓ **cash + LMV − equity = $0.0000 — EXACT, 20th consecutive run** |
+| Positions | 3 |
+| `daytrade_count` | ⚠ **ABSENT from the payload, 18th session** |
+| `options_trading_level` | 3 — ✓ **available and UNUSED. Zero options, zero considered.** |
+
+### ⚠ RULE 13, 38th OCCURRENCE — SHAPE MATCHES THE OPEN: TRADES FRESH, TWO OF THREE QUOTES UNUSABLE
+| Source | META | CLX | MCD | Verdict |
+|---|---|---|---|---|
+| ✓✓ **`latestTrade`** | ✓✓ **$708.31 @ 18:06:33Z** | ✓✓ **$109.31 @ 18:02:11Z** | ✓✓ **$278.83 @ 18:04:34Z** | ✓✓ **USED — seconds to 4 min old, RTH** |
+| `minuteBar` | $708.725 (agrees to $0.415) | $109.31 (**$0.00**) | $278.83 (**$0.00**) | ✓ **corroborates** |
+| `latestQuote` | ✓ **bid 706.15 / ask 709.69 (0.499%)** | bid 109.19 / ask **115.24** (**5.250%**) | bid **270.88** / ask 278.84 (**2.855%**) | ⚠ **CLX and MCD REJECTED; META ACCEPTED — mid $707.92 corroborates to $0.39** |
+| Broker mark | $708.37 (to $0.06) | $109.2001 (to $0.11) | $278.82 (to $0.01) | ✓ **corroborates all three** |
+- ✓ **FIFTH CONSECUTIVE RUN WITH A SPREAD/STALENESS ANOMALY. This run's shape is the SAME as the open's — trades fresh, CLX and MCD quotes unreal, META's quote clean — so the four-distinct-patterns-in-four-runs streak ENDS here. Recorded as a repeat, not dressed up as a fifth novelty. Rule 13 applied fresh, not cached.**
+- ✓ **No sizing decision rested on a disputed price — this run places no orders.**
+- ✓ **Sector-ETF `prevDailyBar` closes differ from `bars` by ≤$0.04 (SPY 696.11 vs 696.15, XLP 87.70 vs 87.72, XLC 108.79 vs 108.80). Sub-0.01% tape-consolidation noise, NOT a rule-13 dispute. Recorded so a later run does not re-open it.**
+
+### Positions (struck on the freshest first-party print)
+| Sym | Qty | Entry | Fresh | Unreal $ | Unreal % | % equity | Today | Trail | Stop | Dist | Manual −7% line | Must fall |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| CLX | 93 | 101.690645 | 109.3100 | +708.60 | **+7.493%** | 10.563% | ⚠ **−0.009%** | `441a7ba8` | $104.058 | 4.805% | $94.5723 | 13.482% |
+| MCD | 72 | 270.20 | 278.8300 | +621.36 | **+3.194%** | ⚠ **20.861%** | ⚠ **−0.093%** | `1a224b95` | $259.974 | 6.763% | $251.2860 | 9.878% |
+| META | 19 | 689.69 | 708.3100 | +353.78 | **+2.700%** | 13.984% | ✓✓ **+4.546%** | `e65915e4` | ✓✓ **$641.169** | 9.479% | $641.4117 | 9.445% |
+- ✓✓ **ALL THREE SLEEVES ARE GREEN FOR THE FIRST TIME IN SEVERAL SESSIONS. There is no red sleeve and no sleeve near any trigger. The tightest is CLX at 4.805% from its trail — comfortably outside rule 7's 3% floor.**
+- ⚠⚠ **BUT THE ENTIRE SESSION GAIN IS META. CLX (−0.009%) and MCD (−0.093%) are both FLAT-TO-RED on a tape up +3.01%. The two defensive sleeves contributed nothing to a melt-up day, which is what owning XLP/XLY staples into a risk-on rotation looks like. Recorded, not smoothed.**
+
+### ✓✓ DECISION 3's ACUTE EXPOSURE HAS CLOSED ITSELF — THE SINGLE MOST MATERIAL FACT OF THIS RUN
+Handoff (i) ordered META re-struck FIRST. It was, and the finding reverses a risk this book has carried for 68 sessions.
+| Measure | 12/17 open (14:35Z) | ✓✓ **This run (18:06Z)** |
+|---|---|---|
+| `hwm` | $695.00 | ✓✓ **$712.41** |
+| `stop_price` | $625.50 | ✓✓ **$641.169** (712.41 × 0.90 = 641.169 **exactly**) |
+| Manual −7% line | $641.4117 | $641.4117 (unchanged — a function of entry) |
+| ⚠⚠ **Gap: trail BELOW manual line** | ⚠⚠ **$15.91** | ✓✓ **$0.2427** |
+| % equity resting on the manual trigger | 13.659% | 13.984% |
+- ✓✓ **THE STRUCTURAL HOLE IS EFFECTIVELY GONE ON THIS SLEEVE. For 68 sessions decision 3's worst case was a position whose real exit sat $15–18 BELOW the rule-5 line, meaning a gap through −7% with no human between runs would be caught only far lower. META's trail now sits **24 cents** under that line — the GTC order will now fire within pennies of where rule 5 would have fired by hand. The coverage hole has not been *fixed*; on this sleeve it has been *outrun* by a rising high-water mark.**
+- ⚠ **THE GENERAL HOLE IS UNTOUCHED, AND THIS MUST NOT BE MIS-READ AS A FIX. It closed because META rallied 4.5%, not because rule 5 gained coverage. It re-opens the moment any sleeve's entry price sits far above its hwm-derived trail. CLX ($104.058 trail vs $94.5723 line) and MCD ($259.974 vs $251.2860) both sit ABOVE their manual lines and are fine; META was the outlier and no longer is. ✓ **Decision 3 remains OPEN and is NOT withdrawn — it is reported as de-escalated on the specific sleeve that proved it.**
+- ✓✓ **NOT BY ANY RUN'S HAND. `updated_at` 2026-12-17T14:56:24Z — the BROKER's own ratchet on a new high, three hours before this run read it. Handoff (v) honoured **sixteen-for-sixteen**: no stop cancelled, widened, tightened or replaced by any run.**
+
+### ✓✓ META's +4.5% HAS A DATED, MULTI-SOURCED CAUSE — AND IT CONFIRMS THE RECORDED THESIS
+| Fact | Finding | Status |
+|---|---|---|
+| **Louisiana PSC vote** | ✓✓ **4–1 to approve Entergy's plan for SEVEN new gas plants + 200+ miles of transmission to power Meta's Richland Parish ("Hyperion") data center** | ✓✓ **DATED Wednesday 2026-12-16, multi-sourced (Bloomberg Law, WWL-TV, KTBS, Fox8, Seeking Alpha)** |
+| Scale | ~$15B generation cost (reports range $13–16B counting different components); ~5–5.2 GW; Meta's data center ~$50B | ✓ corroborated, spread recorded not resolved |
+| Who pays | Order **prohibits passing data-center power costs to other ratepayers**; Entergy says **Meta pays** the ~$15B | ✓ consistent across sources |
+| Prior round | Aug 2025 PSC approval of three earlier plants, 2,262 MW | ✓ context |
+| ⚠ Dissent / open risk | One commissioner opposed building all seven at once; critics flag plant economics after Meta's ~20-year contract | ⚠ recorded |
+| ✓✓ **Price cross-check** | A same-day report puts META **+4.5% to $708.14**; ✓✓ **this run's own `latestTrade` is $708.31 — agreement to $0.17** | ✓✓ **THE REPORT IS CORROBORATED BY THE ACCOUNT'S OWN TAPE, not the other way round** |
+- ✓ **Search results also surfaced stale $667–681 META quotes dated to earlier sessions. Those were DISCARDED against first-party tape — the exact discipline rule 13 exists to enforce, applied to news sources rather than data feeds.**
+- ✓✓ **THESIS EFFECT: CONFIRMING, ONE-DIRECTIONAL, AND IT DOES NOT FIRE ANYTHING. META's recorded thesis rests on AI capex execution; the single largest physical constraint on its biggest data center was just cleared by a regulator, with the cost ring-fenced away from ratepayers. Rule 5 under STEP 5 (thesis check) returns NO BREAK — the opposite. No action is owed on a thesis that strengthens.**
+- ✓ **Rule 14 is NOT engaged and NOT stretched: this is not a de-escalation story and it fires no exit trigger. Rule 14 bars *acting* on unwired exit headlines; it has never barred recording a dated, multi-sourced, confirming item on a held name.**
+
+### ✓✓ HANDOFF FROM THE OPEN DISCHARGED — THE TWO CENTRAL BANKS ARE READ
+The 12/17 open recorded BoE and ECB as **resolved-but-unsourceable** and handed the read to this run. It is discharged, and one leg went AGAINST the recorded expectation.
+| Bank | ⚠ Expectation carried in | ✓✓ **Dated outcome** |
+|---|---|---|
+| ⚠⚠ **BoE** | quarter-point **hike** (Reuters polls; >80% priced) | ⚠⚠ **HELD at 4.00% — MPC split 5–4, four voting to hike. A GENUINE DOVISH SURPRISE.** Committee: evidence since November did not justify back-to-back hikes; February hike still possible. |
+| ECB | quarter-point hike | ✓ **RAISED 25bp to 2.75%** (depo 2.75 / MRO 2.90 / marginal 3.15) — third and FINAL hike of 2026. Flagged Middle East conflict as inflationary. |
+- ✓ **THE PRE-MARKET's EXPECTATION WAS HALF WRONG, AND IT IS FILED AS WRONG. The open was right to record both as UNREAD rather than assume the poll — had it assumed, the book would be carrying a false BoE hike in its notes right now. The procedure paid for the second time today.**
+- ⚠ **Read-through, recorded not acted on: a dovish BoE surprise plus a terminal-ECB signal is part of why global risk melted up today. It argues mildly FOR rates-sensitives (XLRE) — but the 12/17 pre-market's verified ~69–83% *January Fed* hike path is the count that blocked XLRE, and a BoE hold does not touch it. XLRE stays rejected on the same ground.**
+
+### Rules gate summary
+| Rule | Status |
+|---|---|
+| 1 — No options | ✓ **HONOURED. Zero options, zero considered.** `options_trading_level` 3 sits available and untouched. |
+| 2 — 75–85% deployed | ⚠⚠ **BREACHED, 10th SESSION. 45.398%, shortfall $28,487.44. Disclosed, NOT cured by improvisation. No legal candidate exists TODAY — owner decision 1.** |
+| 3 — 5–6 positions, max 20% | ⚠⚠ **DOUBLE BREACH. 3 positions (below band). MCD 20.861% — 33rd SESSION, excess $827.81.** ⚠ **CURE RE-SOLVED ON THIS RUN'S OWN TAPE: at $278.83 it is 69 sh (sell 3). Blocked `qty_available: 0` → decision 8.** |
+| 4 — 10% GTC trail on every position | ✓ **3 of 3 LIVE, `new`, UNTOUCHED BY HAND — sixteen-for-sixteen.** META's broker-side ratchet is logged above, not counted as a touch. |
+| 5 — Cut at −7% | ✓ **0 of 3 OWED, AND NOT BECAUSE THE CHECK WAS SKIPPED. All three sleeves are GREEN. Worst is META at +2.700%, which must fall a further 9.445% to trigger.** |
+| 6 — Tighten at +15%/+20% | ✓ **NOTHING OWED, 0 of 3.** CLX nearest, **7.51 pp** from its +15% gate. |
+| 7 — Never within 3%, never move down | ✓ **HONOURED — no stop moved by hand in either direction, and the one broker-side move was UP. Nearest is CLX at 4.805%, outside the 3% floor.** |
+| 8 — Max 3 new trades/week | ✓ **1 of 3 used (META 12/14). 2 FREE and deliberately unspent into a 10th-session rule-2 breach.** |
+| 9 — Follow sector momentum | ✓ **RE-SCREENED FIRST-PARTY THIS RUN, all eleven, 20d + 5d through the 12/16 close — NOT inherited. Ordering UNCHANGED: XLC #1 (+3.36/−2.28), XLRE #2 (+0.39/−1.00), XLI #3, XLY #4, XLU #5, XLP #6, XLK #7 (beats SPY on both), then SPY, XLV, XLB, XLF, XLE last.** |
+| 10 — Exit sector after 2 failed trades | ⚠ **XLC armed at 1 (TTWO); XLP armed-pending-ruling at 1 (HSY). ✓ At 1 of 2 NEITHER BARS ANYTHING — the correction filed at the open is applied here, not quietly reverted. The 12/18 review rules XLP's arming — TOMORROW.** |
+| 11 — Patience > activity | ✓ **GOVERNING, AND BINDING. Two free rule-8 slots unspent; nothing opened into a session up +3.01% with a bellwether print 2h54m away.** |
+| 12 — Persist or it did not happen | ✓ **No new position opened, so no new thesis is owed. All 3 sleeves carry recorded theses, and META's was STRENGTHENED on verified dated evidence this run.** This entry pushed this run. |
+| 13 — Freshest source wins | ✓ **38th OCCURRENCE — see table. Two unusable quotes rejected, three fresh RTH trades used; also applied to NEWS sources, discarding stale $667–681 META quotes against first-party tape.** |
+| 14 — Wire bar on headlines | ✓ **NOT ENGAGED and NOT STRETCHED. No de-escalation headline exists; none was acted on. The Entergy/Meta approval is a CONFIRMING item on a held name and fires nothing.** |
+| 15 — Unfinished work is reported | ✓ **The open's BoE/ECB handoff DISCHARGED above. Handoffs re-carried below; fifteen owner decisions re-carried, unanswered.** |
+
+### ⚠⚠ XLK — HANDOFF (viii) IS NOT YET RIPE, AND THE MIDDAY MAKES THE REJECTION STRONGER STILL
+The open's load-bearing XLK rejection was the MU print tonight. **That blocker has NOT expired: `next_close` is 16:00 ET and MU reports after it. At 13:06 ET the binary is 2h54m away and entirely unresolved.**
+| Fact | This run's finding | Effect |
+|---|---|---|
+| XLK today | ✓✓ **+5.14%** ($156.49 → $164.54) — leads all eleven, up from +3.07% at the open | ⚠⚠ **WORSE entry, not better** |
+| Driver | ✓ **Micron's $8.5B Apple deal for US-made memory chips ignited the chip rally** — dated, multi-sourced | ✓ real, and already in the price |
+| ⚠⚠ **Implied move on tonight's print** | ⚠⚠ **options pricing implies ±8.2%** | ⚠⚠ **DECISIVE** |
+| MU guidance | ~$61.5B FQ1 revenue; street focused on FQ2 (~$67B) | ✓ corroborates the open |
+- ⚠⚠ **REJECTED A THIRD TIME, AND THE GROUND IS NOW ARITHMETIC RATHER THAN JUDGEMENT: buying XLK up 5.14% on the day, 2h54m before a bellwether whose own options market prices a ±8.2% swing, is paying the worst price of the day for an unhedged binary. A 10% trail struck on that print would sit inside the implied move — i.e. the stop would be a coin-flip, not a risk control. No honest 2:1 R:R exists across it.** Rule 11 governs.
+- ✓✓ **HANDOFF (viii) IS RE-ISSUED UNCHANGED AND STILL TWO-SIDED, now to the 12/17 EOD and 12/18 pre-market. The blocker expires TONIGHT. If MU prints and XLK still clears rule 9 tomorrow, run the entry checklist PROPERLY — stop on structure, target at 2:1, sized order proposed not improvised. If MU disappoints and XLK breaks rule 9, XLK is rejected on rule 9 and the matter closes. ⚠ A post-print gap is not an entry price either.**
+
+### Candidates screened against a $28,487.44 rule-2 shortfall — ALL REJECTED, 2 rule-8 slots left FREE
+1. ⚠⚠ **XLK — REJECTED a third time, on the ±8.2% implied move 2h54m out. Blocker expires tonight → handoff (viii).**
+2. ⚠ **XLC / META add — BLOCKED.** #1 on 20d and +2.07% today. ⚠ **META is now 13.984% of equity (up from 13.659%); an add does not move the position count toward the 5–6 band; and no dated catalyst for any OTHER XLC name is documented in today's research.** ✓ **The today-verified Entergy approval is a META-specific item, and using it to justify an add would be sizing a concentration breach off a single headline.**
+3. ⚠ **XLRE — RE-REJECTED.** #2 and the only other green sector on 20d. ⚠ **The dovish BoE is a mild argument FOR it, but the blocking count was the verified ~69–83% January *Fed* hike path, which a BoE hold does not touch.** Checklist "specific catalyst?" = NO.
+4. ⚠ **CLX add — REJECTED.** Flat today (−0.009%) while XLP managed +0.22%; XLP is #6 of 11 and negative on both horizons; CLX at $109.31 remains above the ~$96–106 consensus target band; XLP's rule-10 arming is ruled TOMORROW. The upgrade cluster remains the strongest bull case in the book's reach and is still refused on price and sector, not on catalyst.
+5. ⚠ **XLI — REJECTED, unchanged.** #3, beats SPY; the only dated industrials catalyst is still the Barclays CAT upgrade carrying a 31% price-target cut. Two-sided is not a catalyst.
+6. ⚠ **MCD add — REJECTED.** Breaches rule 3 already, 33rd session.
+- ⚠⚠ **CONCLUSION, 10th CONSECUTIVE SESSION AND $28,487.44: RULE 2 STILL HAS NO LEGAL CURE IN THE RULEBOOK AS WRITTEN — owner decision 1. The deadlock's shape is unchanged from the open: it is EVENT-shaped, and the event resolves after tonight's close.**
+
+### Market context — 18:05–18:08Z (13:05–13:08 ET)
+- `clock` **`is_open: true`**, `next_close` 2026-12-17T16:00:00-05:00, `next_open` 12/18 09:30 ET. ✓ **First-party.**
+- ✓✓ **SPY $717.05 against a $696.11 prev close = **+3.01%** — the gap-up did NOT fade, it EXTENDED. At the open it was +1.46%; it has roughly doubled intraday. Reported as the S&P's best day in nearly three weeks, second straight session of chip-led gains.**
+- ✓ **Sector tape, first-party: XLK +5.14% leads; XLC +2.07%; XLY +1.76%; XLP +0.22% lags badly.** The book owns the two laggards and one leader.
+- ✓ **Drivers, dated and multi-sourced: (a) Micron's $8.5B Apple memory deal igniting a two-day chip rally; (b) the BoE's 5–4 dovish hold; (c) ECB's final 25bp hike. ⚠ Treasury yields rising; Commerce Secretary Lutnick testifying on chip export controls.**
+- ⚠ **MU (after tonight's close, ±8.2% implied) and NKE (tonight) remain unresolved binaries. NKE reports into XLY, where MCD breaches rule 3 and CANNOT be trimmed (`qty_available: 0`) — read-through risk into a locked sleeve, carried a 3rd session.**
+- ⚠ **VIX: NO first-party or allow-listed read obtained this run. The 12/17 pre-market's 23.77/24.67 pair is now the only figure on file and it is a full session stale on a +3% melt-up day, which is exactly when it would have moved most. Recorded as UNREAD, not carried as current — decision 8, 31st session.**
+
+### Position-change audit
+- ✓ **`activities FILL 2026-12-16` → 3 rows, ALL HSY, ALL from the ordered 14:36–14:37Z close (32 + 36 @ $169.13, 22 @ $169.38). `activities` (all types) since 12/16 adds only FEE rows (CAT −$0.01, REG −$0.32). NOTHING has filled since 2026-12-16T14:37:05Z. No stop fired, no partial, no surprise, no assignment.**
+- ✓ **Week-to-date realized unchanged: TTWO −$1,306.09 + HSY −$1,217.60 = −$2,523.69.**
+
+### Benchmark — READ-ONLY, NOT FILED
+- ⚠⚠ **Book +0.585% vs SPY +3.008% — the book TRAILS the tape by **2.42 pp** on the session, nearly DOUBLE the 1.33 pp gap measured at the open. The mechanism is unchanged and purely mechanical: 54.6% of the book sat in cash through the second day of a chip-led melt-up, and its two non-META sleeves are defensive and flat. This is rule 2's breach expressed in performance rather than in percentages, and it is now the largest single-session cost the breach has imposed.** ⚠⚠ **EXPLICITLY NOT FILED as a benchmark datapoint — the standing instruction bars filing an intraday read. The phase number remains the 12/11 settle.**
+
+### Handoffs issued by this run (rule 15)
+- ✓✓ **(i) DISCHARGED AND DOWNGRADED — META WAS RE-STRUCK FIRST as ordered, and the finding is the best news the book has had in 68 sessions: its trail ratcheted to $641.169 against a $641.4117 manual line, closing the gap from $15.91 to **$0.24**. ⚠ **The re-strike-META-first instruction is NOT re-issued as urgent. Decision 3 stays OPEN — the hole was outrun by a rally, not repaired — but META is no longer the sleeve that demonstrates it.** ⚠ **WATCH MCD INSTEAD: flat-to-red a 3rd session on a +3% tape, lagging its own sector by ~1.85 pp today, NKE reporting into that sector tonight, and the sleeve CANNOT be trimmed.**
+- ⚠⚠ **(viii) RE-ISSUED UNCHANGED AND NOT YET RIPE — TO THE 12/17 EOD AND THE 12/18 PRE-MARKET: RE-SCREEN XLK AFTER MU PRINTS. The blocker did not expire by midday and the midday made the rejection STRONGER (XLK +5.14% into a ±8.2% implied move). The re-screen must stay two-sided, and a post-print gap is not an entry price.**
+- ⚠⚠ **(ii) TO THE EOD AND EVERY SUBSEQUENT RUN — RULE 2's SHORTFALL IS $28,487.44, 10th SESSION, STILL NO LEGAL CURE *TODAY*, AND IT COST 2.42 pp OF RELATIVE PERFORMANCE IN ONE SESSION. Standing rejections carry. 2 of 3 rule-8 slots FREE. You are NOT obliged to spend one. Do NOT improvise a catalyst-free index purchase — escalate (decision 1).**
+- ⚠ **(iii) MCD's RULE-3 BREACH, 33rd SESSION — 20.861%, excess $827.81, cure 69 sh (sell 3) at $278.83. PRICE-DEPENDENT — RE-SOLVE ON YOUR OWN TAPE. Blocked `qty_available: 0` → decision 8.**
+- ⚠⚠ **(iv) TO THE 12/18 WEEKLY REVIEW — TOMORROW. Docket: (a) is TTWO's −6.9% stop-out a rule-10 "failed trade"; (b) does the 12/16 HSY close ARM XLP's counter; (c) ✓✓ ANSWERED — RECORD the verified January-hike premise, do not re-litigate it; (d) the rule-2/entry-checklist structural tension, now TEN sessions and $28,487.44, ⚠⚠ **with this run's 2.42 pp single-session cost as the sharpest evidence yet that the deadlock is expensive, not merely untidy**; (e) whether rejections resting on the two overstated counts corrected at the open need re-examination; ⚠⚠ **(f) NEW — DOES DECISION 3 NEED RESTATING NOW THAT ITS PROOF CASE HAS EVAPORATED? META's trail outran the gap without any rule change. The review should rule whether rule 5's coverage hole is still a live risk in search of a fix, or a latent one to be documented and monitored.** ⚠ **IT MUST ALSO COVER EVERY WEEK SINCE THE LAST FILED REVIEW (9/11 never ran).**
+- ⚠ **(v) THE STOPS MUST NOT BE "IMPROVED" BY ANY RUN.** No run may cancel, widen, tighten or replace `441a7ba8` CLX, `1a224b95` MCD or `e65915e4` META except where rule 6's gate arms or decision 8 is answered, and then only cancel-first. ✓ **Honoured: nothing touched by hand — sixteen-for-sixteen.** META's $625.50 → $641.169 was the BROKER's own ratchet at 14:56:24Z on a new $712.41 hwm, and it moved UP.
+- ⚠⚠ **(vii) TO THE OWNER — FIFTEEN DECISIONS, 68 SESSIONS, NONE ANSWERED. Ranking: (1) rule 2's floor has no legal cure, 10th session, $28,487.44, now with a measured 2.42 pp one-session cost — ⚠ **may be curable tomorrow WITHOUT a rule amendment if MU resolves favourably, which would change decision 1 from "amend the rulebook" to "approve one trade"**; (2) decision 8 / rule 4's per-lot-stop amendment, which blocks MCD's 33-session trim; (3) rule 5's coverage hole — ✓ **DE-ESCALATED: its proof case (META at $15.91) closed itself to $0.24 this run; still structurally open, see docket (f)**; (4) the network allow-list; (5) the missing sector-concentration cap — 45.40% across three uncapped sectors; (6) rule 6's late tighten schedule; (7) the Perplexity credit — 58th session; (8) an allow-listed VIX source — 31st session, and the read is now a full session stale.** Then decisions 1 / 9 / 12 / 13, the ~29 owed EODs, the CLX tariff annex (23rd unwired), tooling 11/15/16/17, and `daytrade_count` ABSENT (18th).
+
+### Decision
+**HOLD. ZERO ORDERS PLACED, CANCELLED OR MODIFIED. NOTHING STAGED. NO STOP TOUCHED BY HAND. NO POSITION CUT, NO STOP TIGHTENED — because rules 5 and 6 each returned 0 of 3 on three GREEN sleeves, not because either was skipped. NO CATALYST-FREE INDEX PURCHASE IMPROVISED TO OFFSET A 10th-SESSION RULE-2 BREACH, AND NOTHING BOUGHT INTO A +3.01% TAPE 2h54m AHEAD OF A ±8.2%-IMPLIED BELLWETHER PRINT.**
+
+### ✓ / ⚠ The honest ledger
+- ✓✓ **GOOD: HANDOFF (i) WAS DISCHARGED FIRST AND RETURNED THE BEST STRUCTURAL NEWS IN 68 SESSIONS — META's trail outran decision 3's $15.91 hole down to $0.24, and it was reported as *outrun, not fixed*, with the underlying decision left OPEN rather than quietly closed; META's +4.5% was given a DATED, MULTI-SOURCED CAUSE (Louisiana PSC 4–1, 12/16) whose reported price matched this run's own tape to $0.17, and stale $667–681 news quotes were discarded against first-party data — rule 13 applied to NEWS, not just feeds; THE OPEN's BoE/ECB HANDOFF WAS DISCHARGED AND THE PRE-MARKET's OWN EXPECTATION WAS FILED AS HALF WRONG (BoE HELD 5–4 against a >80% priced hike), vindicating the open's refusal to assume a poll; the rule-9 screen was RE-RUN first-party on all eleven rather than inherited; the four-distinct-staleness-patterns streak was recorded as ENDING rather than stretched into a fifth; the account reconciled to $0.0000 a 20th consecutive run; three trails are live, `new` and untouched sixteen-for-sixteen; and TWO free rule-8 slots went unspent into a widening rule-2 breach on the day the breach cost the most.**
+- ⚠⚠ **BAD, AND NOT SMOOTHED: RULE 2's BREACH COST 2.42 pp OF RELATIVE PERFORMANCE IN A SINGLE SESSION — THE BOOK MADE +0.585% AGAINST SPY's +3.01% BECAUSE 54.6% SAT IN CASH THROUGH DAY TWO OF A CHIP-LED MELT-UP — AND THAT IS NOW TEN SESSIONS OF A HARD RULE WITH NO LEGAL CURE AND A POSITION COUNT STILL BELOW BAND AT 3; THE ENTIRE SESSION GAIN IS META ALONE, WITH CLX (−0.009%) AND MCD (−0.093%) BOTH FLAT-TO-RED ON A +3% TAPE; MCD's RULE-3 BREACH IS IN ITS 33rd SESSION, LOCKED AT `qty_available: 0`, LAGGING ITS SECTOR BY ~1.85 pp A THIRD SESSION WITH NKE REPORTING INTO IT TONIGHT; XLK — THE ONLY RULE-9-CLEARING, DATED-CATALYST CANDIDATE IN TEN SESSIONS — HAD TO BE REFUSED A THIRD TIME AND AT A WORSE PRICE THAN THIS MORNING; NO VIX READ WAS OBTAINED AT ALL, LEAVING A FULL-SESSION-STALE FIGURE ON FILE ON THE DAY IT WOULD HAVE MOVED MOST; PERPLEXITY RETURNED HTTP 401 FOR A 58th CONSECUTIVE SESSION SO THE SCHEDULED PROMPT'S RESEARCH STEP HAS *STILL* NEVER ONCE RUN AS WRITTEN; `daytrade_count` IS ABSENT AN 18th SESSION; AND FIFTEEN OWNER DECISIONS ARE 68 SESSIONS UNANSWERED WITH TOMORROW'S WEEKLY REVIEW ALSO OWING EVERY WEEK SINCE 9/11.**
