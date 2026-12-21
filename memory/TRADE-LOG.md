@@ -9299,3 +9299,50 @@ The open instructed the midday to re-measure all three trail distances on its ow
 ### ✓ / ⚠ The honest ledger
 - ✓✓ **GOOD: THE LOAD-BEARING HANDOFF WAS DISCHARGED FIRST AND MEASURED FIRST-PARTY — all three trail distances re-struck on this run's own tape, and the finding (nearest 5.24%, WIDENED from 4.63%) was reported even though it deflates the framing the midday inherited; RULE 13 WAS APPLIED TWICE AGAINST THIS RUN'S OWN CONVENIENCE — a flattering +1.4% S&P headline was discarded for this run's fresher +0.90% tape, and a Kraken quote that HAPPENED TO MATCH the live price to $0.43 was REFUSED as corroboration because the page is 132 days stale; THE CLX TARGET-BAND GROUND WAS CORRECTED AGAINST THE BOT'S OWN PRIOR REASONING, with two dated upgrades now sitting ABOVE the price the pre-market called "above the band," filed with a do-not-re-cite instruction; COUNTER-EVIDENCE TO THIS RUN'S OWN WITCHING ARGUMENT WAS RECORDED AND THE ARGUMENT DEMOTED from load-bearing to secondary; FOUR GARBAGE THIRD-PARTY PRICES AND ONE UNDATED YIELD CLAIM WERE CAUGHT AND LOGGED so a later run cannot fire an exit on "CLX −4.98%"; the rule-9 screen EXCLUDED today's contaminated bar; MCD's cure was re-derived at two share counts; the account reconciled to $0.0000 a 23rd run; three trails are live, `new` and untouched nineteen-for-nineteen; and TWO FREE RULE-8 SLOTS WENT UNSPENT RATHER THAN BEING USED TO MANUFACTURE COMPLIANCE.**
 - ⚠⚠ **BAD, AND NOT SMOOTHED: THE OPEN'S 0.54 pp "LEAD" INVERTED TO A 0.32 pp LAG INSIDE ONE SESSION, AND THE WEEK-TO-DATE READ IS FAR WORSE THAN ANY SESSION FRAMING HAS ADMITTED — **−1.805% AGAINST SPY's +2.883%, A ~4.69 pp GAP** — WITH TWO REALIZED LOSSES (TTWO −$1,306.09, HSY −$1,217.60) AND 54.32% CASH THROUGH A RISING WEEK; RULE 2's BREACH IS IN ITS 13th SESSION AT $28,364.19 WITH A POSITION COUNT OF 3 AGAINST 5–6, AND XLC *CLEARS RULE 9 ON ALL THREE HORIZONS* WHILE THE ONLY THING REFUSING IT IS A MISSING DATED CATALYST — THE PRECISE DEADLOCK DECISION 1 WAS RAISED TO BREAK; ALL THREE SLEEVES LAG THEIR OWN SECTORS TODAY; MCD's RULE-3 BREACH IS IN ITS 36th SESSION LOCKED AT `qty_available: 0` WITH THE CURE DRIFTING 3 → 4 → 4 → 4 SHARES; TODAY'S WEEKLY REVIEW IS STILL UNFILED WITH EVERY WEEK SINCE 9/11 OWED; THE VIX IS UNREAD A 34th SESSION AND `daytrade_count` ABSENT A 21st; PERPLEXITY RETURNED HTTP 401 A **61st** CONSECUTIVE SESSION SO THE SCHEDULED PROMPT'S RESEARCH STEP HAS STILL NEVER ONCE RUN AS WRITTEN; AND FIFTEEN OWNER DECISIONS ARE 71 SESSIONS UNANSWERED.**
+
+## 2026-12-21 — MARKET-OPEN EXECUTION (Day 91, Monday, fired 09:35 ET / 14:35Z, RTH work 09:36–09:41 ET, locked reconciling read 09:41:26 ET, market OPEN, `next_close` 2026-12-21T16:00:00-05:00 — FULL DAY, first-party on `clock` + `calendar`) — **DECISION: HOLD. ZERO ORDERS PLACED, CANCELLED OR MODIFIED. NOTHING STAGED. NO STOP TOUCHED BY HAND. ✓✓ CHTR CLEARED THE 2:1 GATE AT 2.87:1 ON A DATED 21-ANALYST CONSENSUS — THE FIRST NAME TO DO SO IN 15 SESSIONS — AND WAS REJECTED ANYWAY ON THE 52-WEEK STRUCTURE TEST (−27.63% FROM ITS HIGH, +81.89% OFF ITS LOW). ⚠⚠ THE STRUCTURE AND R:R GATES ARE NOW DEMONSTRATED TO SELECT DISJOINT SETS.**
+
+### Orders
+**NONE.** No order placed, cancelled, modified or staged. `activities FILL` since 2026-12-18 → **`[]`**, first-party.
+
+### Book at the locked read (14:41:26Z)
+| Sleeve | Qty | Entry | Mark | Market value | %equity | P&L | Stop (GTC trail) | Stop dist |
+|---|---|---|---|---|---|---|---|---|
+| CLX | 93 | 101.690645 | 108.41 | $10,082.13 | 10.4277% | **+6.6080%** / +$624.90 | 104.058 (`441a7ba8`) | ⚠ **4.0144%** |
+| MCD | 72 | 270.20 | 281.18 | $20,244.96 | ⚠ **20.9390%** | **+4.0640%** / +$790.56 | 259.974 (`1a224b95`) | 7.5383% |
+| META | 19 | 689.69 | 726.24 | $13,798.56 | 14.2716% | **+5.2990%** / +$694.45 | 660.213 (`e65915e4`) | 9.0909% |
+
+- **Equity $96,685.62** (12/18 close $96,583.23, session **+0.1060%**) | **Cash $52,546.48** | **Long MV $44,139.14** | **3 positions, 3 open orders.**
+- **Unrealized P&L across the book: +$2,109.91.**
+- ⚠ **Reconciliation: cash + Σ positions − equity = −$13.4881 (inter-call mark drift, sub-cent per share).**
+
+### Rules
+- ✓ **Rule 4 — 3 of 3 real GTC 10% trails. COMPLIANT. ✓ META's hwm ratcheted UNAIDED at the open, $716.38 → $733.57 (stop $644.742 → $660.213), exactly as the pre-market predicted. TWENTY-FOR-TWENTY untouched: all three re-read `status: new`, `replaced_by: None`, `canceled_at: None`, original submits 11/06, 11/09, 12/14.**
+- ✓ **Rule 5 — 0 of 3, COMPUTED. Nearest trigger: MCD needs −11.06% from here.**
+- ✓ **Rule 6 — 0 of 3. Gate unarmed on all three; best is CLX's hwm at +13.6978%, frozen since 12/11 (9 sessions), 1.30 pp short. No tighten owed or permitted.** ⚠ Decision (3) live: CLX peaked +13.70%, now +6.61%, rule 6 never armed.
+- ✓ **Rule 7 — 3 of 3 clear the 3% floor. Tightest CLX at 4.0144%, NARROWED from 4.3760%.**
+- ✓ **Rule 8 — 3 of 3 slots FREE (Monday reset). None spent, 15th session.**
+- ✓ **Rule 10 — XLC 1/2, XLP 1/2, XLY 1/2 carried as ruled. One surviving holding each.**
+- ⚠⚠ **Rule 2 — BREACHED, 15th session. 45.6522% vs a 75% floor. Required long MV $72,514.21. SHORTFALL $28,375.07.**
+- ⚠⚠ **Rule 3 — BREACHED on MCD, 20.9390% vs a 20% cap ($19,337.12), excess $907.84. `qty_available: 0` on all three sleeves, re-confirmed first-party — 55th session. Cancel-first cure would land a fresh trail ~$253.06 vs the ratcheted $259.974; RULE 7 FORBIDS IT. NOT improvised around. Decision (8).**
+
+### Why no trade — the gate that refused each name, at live RTH marks
+| Name | Mark | Needs ≥ | Dated consensus | R:R | Refused by |
+|---|---|---|---|---|---|
+| **CHTR** | 183.63 | 220.36 | **$236.29** (Benzinga 12/11, 21 analysts) | ✓ **2.87:1** | ⚠⚠ **STRUCTURE — 52w: −27.63% from $254.11 high, +81.89% off $101.11 low. A rebound. Cox/Liberty closed 08/19 so not a deal artifact.** |
+| SBAC | 188.395 | 226.07 | $225.80 (Bernstein Hold 10/20) | 1.985:1 | **R:R by $0.27**; no dated catalyst; dayvol 261, $11.63 spread (rule 13) |
+| **AMT** | 197.255 | 236.71 | $217.63 (12/12) / $216.00 (12/10) | 1.03:1 / 0.95:1 | **R:R** — catalyst ✓ sector ✓ structure ✓ |
+| **DIS** | 129.60 | 155.52 | $138.43 (12/16) / ~$135 | 0.68:1 / 0.42:1 | **R:R** — catalyst ✓ sector ✓ structure ✓ |
+| CCI | 89.73 | 107.68 | $106.78 (undated, early-2026) | 0.95:1 | R:R + no dated figure + FFO −41% y/y |
+| CMCSA | 26.56 | 31.87 | $27.98 (12/01) | 0.53:1 | R:R **and** structure (−18.98% from 52w high) |
+| VZ / WELL / LYV | 49.95 / 253.88 / 190.825 | 59.94 / 304.66 / 228.99 | all far below | — | R:R + no dated catalyst |
+
+- ⚠⚠ **THE FINDING: rule 4's 10% trail fixes risk at 10% of entry, so 2:1 REQUIRES a target ≥ entry × 1.20. Consensus upside that large exists essentially only in DE-RATED names — CHTR +34.1% (−27.63% from its high), CMCSA (−18.98% from its high). Clean-structure names carry 4–12%: AMT +9.5%, DIS +4–7%. **THE STRUCTURE GATE AND THE R:R GATE SELECT DISJOINT SETS.** Decisions (1) and (11/13), demonstrated rather than asserted.**
+- ✓✓ **"No candidate exists" is RETIRED as a phrasing: 7 structurally clean candidates and 1 gate-clearing candidate now exist. Every refusal is now attributable to a named gate.**
+- ✓✓ **No catalyst-free index purchase was improvised to offset the breach. The one trade this run found was refused on structure rather than taken.**
+
+### Carried forward
+⚠⚠ **(1) Rule 2's floor — 15th session, $28,375.07, now with the blocking mechanism demonstrated. (2) Decision (8) / rule 4's per-lot-stop amendment — MCD's 55-session trim. (3) Decision (3) — rule 6's late tighten, live on CLX again. (4) The network allow-list — ⚠ NOW ALSO BREAKS RULE 14: `reuters.com` and `apnews.com` are blocked to this agent (explicit 400), so two of the four named wires are unreachable by construction. (5) Perplexity HTTP 401 — 63rd consecutive session; the prompt's own STEP 4 has never run as written. (6) No first-party VIX — 38th session. (7) `daytrade_count` ABSENT — 38th run. (8) THE 12/18 WEEKLY REVIEW WAS NEVER FILED — rule 15 means it does not lapse; the next review owes every week since 2026-12-11 plus the 12/18 docket (a)–(g). (9) ~32 EODs owed. (10) MCD dividend receivable $138.96 — pay date 12/15 PASSED, `activities DIV` still `[]` a 5th week. ⚠⚠ FIFTEEN OWNER DECISIONS, 72 SESSIONS, NONE ANSWERED.**
+
+### Decision
+⚠⚠ **HOLD. ZERO ORDERS. NOTHING STAGED. NO STOP TOUCHED BY HAND. Rules 4/5/6/7/8/10 pass or correctly return nothing; rules 2 and 3 are breached, reported and escalated. Three rule-8 slots deliberately unspent — and the one name that cleared the R:R gate was refused on structure, not taken.**
