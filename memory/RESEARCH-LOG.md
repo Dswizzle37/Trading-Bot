@@ -26366,3 +26366,47 @@ Handoff (ii) asked only that AMT and DIS be re-solved at RTH. Both were. **This 
 - ✓✓ **THE SCREEN WAS WIDENED BEYOND WHAT THE HANDOFF ASKED — 20 unscreened constituents, 7 new clean candidates — and the result is that "no candidate exists" is now provably FALSE and has been RETIRED as a phrasing. The breach's true cause is named and demonstrated: the structure and R:R gates select disjoint sets.**
 - ✓ **The pre-market's AMT street-high ($223) was CORRECTED to $260 even though the correction helps nothing, and SBAC's 27-cent miss was reported rather than rounded into a pass.**
 - ⚠⚠ **BAD, AND NOT SMOOTHED: the book LAGGED AGAIN — +0.1060% against SPY's +0.4881%, −0.3821 pp, a FIFTH consecutive up-tape session against a 45.65%-deployed defensive book, on top of last week's measured ~4.69 pp. RULE 2 IS IN ITS 15th SESSION AT $28,375.07. MCD's RULE-3 BREACH IS IN ITS 55th SESSION. CLX's STOP DISTANCE NARROWED TO 4.0144% WITH ITS hwm FROZEN NINE SESSIONS. THE 12/18 WEEKLY REVIEW WAS NEVER FILED AND ITS SEVEN-ITEM DOCKET IS STILL OWED. PERPLEXITY FAILED A 63rd STRAIGHT SESSION SO THE PROMPT'S OWN STEP 4 HAS NEVER RUN. TWO OF RULE 14's FOUR NAMED WIRES ARE UNREACHABLE BY CONSTRUCTION. `daytrade_count` ABSENT A 38th RUN. AND FIFTEEN OWNER DECISIONS ARE 72 SESSIONS UNANSWERED.**
+
+## 2026-12-21 — MIDDAY SCAN AFTERNOON ADDENDUM (Day 91, Monday, fired 13:05 ET / 18:05Z, locked read 13:06:40 ET, market **OPEN**) — **STEP 6 TRIGGERED LEGITIMATELY AND RETURNED A NEGATIVE: CLX FELL 3.02% WITH NO DATED 12/21 CATALYST. THE NEGATIVE IS THE FINDING.**
+
+### ⚠⚠ Why CLX was researched
+CLX moved sharply intraday (prev close $109.18 → session low **$104.98** at 11:55 ET → $105.88 at the locked read, **−3.02%** on 57,850 shares) — exactly STEP 6's trigger condition. **The open's handoff (vii) had already flagged CLX as the fragile sleeve and asked for a midday re-check on accumulated volume. Discharged: volume is now a real tape (57,850 vs the open's 526 shares), and the finding is worse than the handoff anticipated.**
+
+### ✓ What the research returned — and what was REFUSED
+| Item | Read | Verdict |
+|---|---|---|
+| **12/21-dated CLX news** | ⚠⚠ **NONE EXISTS.** Searched; freshest coverage is a 12/20 weekend review of the 12/18 close. | ✓ **NEGATIVE — no thesis break filed.** |
+| Wells Fargo PT $90 → **$110**, Equal Weight | dated **2026-12-16** | ✓ Already filed. **ABOVE** the $105.86 price. |
+| Citigroup PT $95 → **$118**, Neutral | dated **2026-12-17** | ✓ Already filed. **ABOVE** the price. |
+| ⚠ Wall Street Zen cut Hold → **Sell** | dated **2026-11-28** | ⚠⚠ **STALE — REFUSED as today's cause.** |
+| ⚠⚠ "Raymond James downgrades, guidance cut after cyber attack" | ⚠⚠ **The cyber-attack is the 2023 event.** | ⚠⚠ **STALE BY ~3 YEARS — REFUSED. An aggregator surfaced it against a 2026 query. Any run citing this as 12/21 news is WRONG.** |
+| Consensus | 18 analysts, score 2.83 (Hold) | ⚠ undated aggregator — recorded, not relied on. |
+
+- ✓✓ **THE CONVENIENT EXPLANATION WAS THE ONE REFUSED. Two downgrade headlines sat right there and would have given the −3.02% a tidy cause. Both are stale and neither is filed. The honest answer is that this run does not know why CLX fell today.**
+
+### ⚠⚠ Sector read — RECORDED AS SUSPECT, NOT FILED
+- **XLP $89.13 → $87.31 = −2.04%**, gapping open to $88.002 (−1.28%) then sliding to a $86.865 low.
+- ⚠⚠ **THAT NUMBER DOES NOT RECONCILE WITH ITS OWN CONSTITUENTS and is therefore NOT filed as a staples selloff: PG **−0.64%**, CL **−0.94%**, KMB **−0.08%**, CHD **−0.14%** — all first-party. A −1.28% opening gap in the wrapper against sub-1% moves in its top holdings is **EX-DIVIDEND-SHAPED** (XLP's December distribution falls in this window). Pending a dated distribution confirmation, the −2.04% is treated as a live hypothesis contaminated by a probable distribution, per rule 13's spirit.**
+- ✓ **WHAT SURVIVES THE CAVEAT, AND IT IS FIRST-PARTY: CLX at −3.02% is the WORST NAME IN ITS OWN PEER GROUP by a wide margin. Whatever XLP's print means, CLX is not simply tracking its sector down.**
+
+### ✓ Market context
+| Item | Read | Source |
+|---|---|---|
+| ✓ **SPY live 18:06:49Z** | **$730.555**, session **+0.4462%** vs the $727.31 close | ✓ first-party `snapshot` |
+| ✓ **Book session** | ⚠ **−0.1878%** | ✓ first-party `account` |
+| ⚠⚠ **Session delta** | ⚠⚠ **−0.6340 pp — RED BOOK AGAINST A GREEN TAPE, SIXTH CONSECUTIVE UP-TAPE LAG** | ✓ first-party both legs |
+| ✓ **Week ahead** | **PCE Wed 12/23 08:30 ET**; ✓ **13:00 ET early close Thu 12/24, CLOSED Fri 12/25 — CONFIRMED FIRST-PARTY on `calendar`** | ✓ first-party `calendar` |
+| ⚠ VIX | **UNREAD — 39th session.** No allow-listed source. | ⚠⚠ **NOT back-filled with a proxy guess.** |
+
+- ⚠⚠ **The composition cost is now a SIXTH consecutive measured session. Today it is not a narrower gain — the defensive book is OUTRIGHT RED while SPY is up 0.45%. A 45.49%-deployed staples/discretionary book cannot follow a rotation into risk, and today it went the other way.**
+
+### ✓ Screen — DELIBERATELY NOT RE-RUN
+- ✓✓ **The open's handoff (ii) states the screen is NOT the bottleneck and the midday MUST NOT re-run it as if it were. HONOURED. The seven structurally clean candidates (AMT, DIS, SBAC, CCI, VZ, WELL, LYV) and the one gate-clearing name (**CHTR, 2.87:1 on a dated 21-analyst consensus, REJECTED ON STRUCTURE** at −27.63% from its 52w high) stand exactly as filed. **CHTR's rejection is NOT reversed here, and no later run may reverse it by citing the 63-day number.**
+- ⚠ **No new dated intraday catalyst emerged on any of the eight. Three rule-8 slots remain FREE and UNSPENT, 16th session.**
+
+### ⚠⚠ TOOL STATUS — PERPLEXITY HTTP 401, 64th CONSECUTIVE SESSION
+- ⚠⚠ **`bash scripts/perplexity.sh` → `curl: (22) ... error: 401`, re-confirmed LIVE this run, not inherited. **STEP 3 of the scheduled prompt ("Use Perplexity to analyze market conditions and identify trading signals") HAS NEVER ONCE RUN AS WRITTEN IN 64 SESSIONS.** The entire research leg above ran on the WebSearch fallback — the wrapper's own documented fallback path — and that is disclosed, as the routine requires. **OWNER BILLING ACTION, decision (7).**
+- ⚠ **`reuters.com` and `apnews.com` remain BLOCKED to this agent. Rule 14 remains unsatisfiable as written — two of its four named wires are unreachable by construction. Decision (4). No run may report this as "no wire found."**
+
+### Decision
+⚠⚠ **HOLD. ZERO ORDERS. NO STOP TOUCHED BY HAND. ⚠⚠ CLX TRADED WITHIN $0.922 (0.88%) OF ITS TRAILING STOP AT 11:55 ET AND SITS 1.6976% AWAY — RULE 7's 3% FLOOR IS BREACHED AND UNCURABLE, SINCE THE ONLY CURE IS WIDENING THE STOP, WHICH RULE 7 ITSELF FORBIDS. NEW OWNER DECISION 16. ✓ A CLX STOP-OUT WOULD REALIZE +$220.16 (+2.328%) — A PROFITABLE, MECHANICAL EXIT, NOT A LOSS.**
