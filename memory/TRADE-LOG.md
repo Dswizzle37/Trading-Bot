@@ -9596,3 +9596,90 @@ The open instructed the midday to re-measure all three trail distances on its ow
 
 ### Decision
 ⚠⚠ **HOLD. ZERO ORDERS PLACED, CANCELLED OR MODIFIED. NOTHING STAGED. NO STOP TOUCHED BY HAND.** No position cut and no stop tightened — because rules 5 and 6 each returned 0 of 3 on three sleeves still green on entry basis, not because either was skipped. **CLX's 0.0115% clearance WAS NOT "FIXED" BY WIDENING A STOP**, and the run's own too-generous 09:50 reading was corrected DOWNWARD on its own tape rather than left standing. Rules 2, 3 and 7 are breached, reported and escalated, none papered over. **EQIX was re-tested on the MEDIAN the pre-market demanded — the median was FOUND ($1,237.50) and EQIX STILL FAILS (1.7287:1), so it was rejected on arithmetic rather than reinstated.** No catalyst-free purchase was improvised to offset a 21st-session rule-2 breach.
+
+## 2026-12-23 — MIDDAY SCAN (Day 93, Wednesday, fired 13:05 ET / 18:05Z, reads 18:06–18:09Z, market **OPEN**, `next_close` 2026-12-23T16:00:00-05:00 — FULL DAY, first-party on `clock`) — **DECISION: HOLD ON THE REMAINING TWO. ZERO ORDERS PLACED, CANCELLED OR MODIFIED BY THIS RUN. ⚠⚠ THE RUN'S CENTRAL EVENT: **CLX STOPPED OUT.** THE TRAIL `441a7ba8` FILLED ON ITS OWN AT **11:07:47 ET / 16:07:47.881901Z, 93 SH @ $103.97** — AFTER SIX CONSECUTIVE RUNS MEASURED ITS CLEARANCE TIGHTENING FROM $1.87 TO 1.2 CENTS. ✓✓ IT FILLED AS A **REALISED GAIN OF +$211.98 / +2.2415%**, EXACTLY AS EVERY PRIOR RUN PROMISED IT WOULD BE REPORTED. ⚠ BUT **$8.18 LESS THAN THE +$220.16 ALL SIX RUNS PROJECTED**, BECAUSE THE FILL CAME **8.8 CENTS BELOW** THE $104.058 STOP. THE PROJECTION WAS CORRECTED DOWNWARD ON THE ACTUAL FILL RATHER THAN RE-QUOTED.**
+
+### Orders
+- ⚠⚠ **ONE FILL, NOT PLACED BY ANY RUN: `441a7ba8` CLX trailing stop (10%, submitted 2026-11-09) TRIGGERED AND FILLED. 93 sh @ $103.97, `status: filled`, `filled_qty: 93`, `cum_qty: 93`, `leaves_qty: 0`, `filled_at` 2026-12-23T16:07:47.881901Z.** Confirmed on **two** first-party endpoints: `orders all` and `activities FILL` (activity id `20261223110747881::c36ac8b6...`). **This was the stop doing its job, not a hand-placed exit.**
+- ✓ **THIS RUN PLACED, CANCELLED, MODIFIED AND STAGED NOTHING.** The two surviving trails re-read `status: new`, `filled_qty: 0`, `canceled_at: null`, `replaced_by: null`, original submits 11/06 MCD, 12/14 META. **TWENTY-SEVEN-FOR-TWENTY-SEVEN untouched by hand.**
+- ✓ **No rule-8 slot was spent.** A stop-out is not a new trade. 3 of 3 slots remain free.
+
+### CLX — CLOSED. Realised result, computed first-party
+| Field | Value |
+|---|---|
+| Entry (order `dae18701`, 2026-11-09) | **$101.690646** × 93 |
+| Exit (order `441a7ba8`, 2026-12-23 11:07:47 ET) | **$103.97** × 93 |
+| Proceeds | **$9,669.21** |
+| **Realised P&L** | ✓✓ **+$211.98 / +2.2415%** |
+| Hold | 44 calendar days |
+| vs the $220.16 projected by 6 runs | ⚠ **−$8.18** (fill 8.8c under the stop) |
+
+- ✓✓ **Cash moved $52,546.48 → $62,215.69 = +$9,669.21 — EXACTLY the proceeds. Reconciled to the cent, not asserted.**
+- ⚠⚠ **AND THE STOP WAS RIGHT, ON THIS RUN'S OWN TAPE: CLX kept falling after the fill to a session low of **$103.54 at 16:27:00Z** — 43c BELOW the fill. Holding through would have been **$39.99 worse at the low.** ⚠ **Stated against that same interest: CLX has since recovered to $104.29 (17:52Z), so measured at THIS MOMENT the exit is $29.76 worse than holding. Both numbers are filed; neither is selected.**
+- ⚠ **Trigger confirmed on the minute tape: the 16:07:00Z bar ran o=104.15 h=104.20 **l=103.9518** c=103.9703 on 7,237 sh (n=205, the heaviest print of the hour). The $104.058 stop was crossed inside that minute and the market order filled 47.9s into it.**
+- ⚠ **Third consecutive session of idiosyncratic CLX weakness with NO dated catalyst, and it is what killed the position: CLX **−0.3630%** today while **XLP +0.4830%** — a **0.8460 pp** divergence from its own green sector. Searched; no dated 12/23 CLX news exists.**
+- ⚠⚠ **RULE 10 — THE EXPLICIT RULING THE LAST THREE RUNS DEMANDED, NOW OWED AND GIVEN: a stop-out at a **+2.2415% REALISED GAIN IS NOT A FAILED TRADE.** The XLP counter therefore does **NOT** increment. Further, rule 10 counts *consecutive* failures, and a winner breaks a chain: **XLP RESETS 1/2 → 0/2.** Filed as a ruling, with its reasoning, so no later run re-derives it or silently reads the exit as a failure.
+
+### Book — locked read 18:09Z / 13:09 ET
+| Sleeve | Qty | Entry | Mark | %equity | P&L | hwm (vs entry) | Stop (GTC trail) | Clearance | Session |
+|---|---|---|---|---|---|---|---|---|---|
+| ⚠ MCD | 72 | 270.20 | 284.735 | ⚠ **21.2198%** | **+$1,046.52 / +5.3790%** | 288.86 (+6.9060%) | 259.974 (`1a224b95`) | 8.6962% | +0.2910% |
+| ✓ META | 19 | 689.69 | 731.34 | 14.3827% | **+$791.35 / +6.0390%** | 736.98 (+6.8567%) | 663.282 (`e65915e4`) | 9.3059% | −0.0960% |
+
+- **Equity $96,612.07** (12/22 `last_equity` $96,631.07 → **−0.0197% / −$19.00**) | **Cash $62,215.69** | **Long MV $34,396.38** | ⚠ **2 positions, 2 open orders.**
+- **Unrealized P&L across the book: +$1,837.87.** Realised today: **+$211.98.**
+- ✓ **Reconciliation: cash + Σ positions − equity = $0.0000 — EXACT.**
+- ✓ **Endpoint re-verified this run: `paper-api.alpaca.markets/v2` — PAPER. Not altered.** No `.env` created, written or sourced.
+- ⚠ `daytrade_count` **ABSENT from the paper `account` payload — 45th run.** CLX was bought 11/09 and sold 12/23 — **not a day trade**, so the gap stays moot.
+- ⚠ **MCD dividend $138.96 receivable, pay date 12/15 PASSED, `activities DIV` → `[]` a 10th week.** Equity understated ~0.144 pt. **NOT performance when it lands.**
+- ✓ **META's live quote corroborates its mark (bid 729.32 / ask 732.99 @ 18:08:08Z, tight and two-sided).** ⚠ **MCD's does NOT — bid 271.04 / ask 290.00 is a 19-point non-quote and was DISCARDED; the position mark was used.** ⚠ CLX's quote is still the degenerate 99.43/110.19 — moot, position closed.
+- ✓ **META's trail ratcheted ON ITS OWN earlier today (hwm 736.98, stop 663.282, off a 737.00 high at 14:33Z). Recorded again so no later run reads it as a manual tighten.**
+
+### Rules
+- ✓ **Rule 1 — NO OPTIONS. Zero options activity. `options_trading_level: 3` present and NEVER used; stocks only, 93 sessions.**
+- ⚠⚠ **Rule 2 — BREACHED, 21st session, AND IT NEARLY DOUBLED IN ONE FILL. **35.6026%** vs a 75% floor. Required long MV $72,459.05. **SHORTFALL $38,062.67 — WIDENED $9,695.39 FROM THE OPEN'S $28,367.28.** ⚠⚠ **AND THIS MOVE IS NOT A MARK DRIFT — IT IS THE FIRST REAL CHANGE IN 21 SESSIONS. Every prior session's move was price; this one is $9,669.21 of stock turning into cash. Cash is now 64.40% of equity. THE "GAP MOVES ON PRICE, NEVER ON ACTION" NOTE THAT RAN FOR 21 SESSIONS NO LONGER HOLDS AND IS RETIRED HERE.**
+- ⚠⚠ **Rule 3 — BREACHED on MCD, **21.2198%** vs a 20% cap ($19,322.41), **excess $1,178.51** — NARROWED $16.13 from the open's $1,194.64, and note the cap itself FELL with equity. **62nd SESSION.** `qty_available: 0` re-confirmed first-party on both sleeves. ⚠ **Cure re-solved on THIS run's mark: 67 sh = 19.7462% ✓ (68 sh = 20.0410% ✗) → SELL 5.** A cancel-first cure would land a fresh trail at **$256.2615 vs the ratcheted $259.974 — RULE 7 FORBIDS MOVING A STOP DOWN.** NOT improvised around. **DECISION (8).**
+- ✓ **Rule 4 — 2 of 2 real GTC 10% trails. COMPLIANT. TWENTY-SEVEN-FOR-TWENTY-SEVEN untouched by hand.** The third trail is gone because it FILLED, not because it was cancelled.
+- ✓ **Rule 5 — 0 of 2, COMPUTED not skipped. Both green on entry basis. Nearest trigger: MCD needs −11.75% from its mark, META −12.30%. NO POSITION CUT.**
+- ✓ **Rule 6 — 0 of 2. Gate unarmed on both. MCD +6.9060%, META +6.8567% — each ~8 pp short of the +15% arm. NO STOP TIGHTENED — not owed and not permitted.** ✓✓ **Decision (3) — CLX's hwm frozen at +13.6978% since 12/11, live 15 sessions — is now MOOT: the position it concerned is closed. It cost the book nothing, because the exit was a gain. RETIRED, not carried.**
+- ✓✓ **Rule 7 — 2 of 2, **COMPLIANT FOR THE FIRST TIME IN 6 SESSIONS.** MCD 8.6962%, META 9.3059%, both clear of the 3% band. ⚠ **Stated plainly: the breach was NOT cured, it EXPIRED — the breaching position stopped out. DECISION 16 IS DISCHARGED BY EVENT, NOT BY FIX, and the underlying defect (rule 7's second clause forbids the only available cure) is UNCHANGED and will recur on the next position that trails into its stop. IT IS NOT MARKED RESOLVED.**
+- ✓ **Rule 8 — 3 of 3 slots FREE. Zero spent this week (reset Mon 12/21). 22nd consecutive session with slots unspent. A stop-out spends no slot.**
+- ⚠⚠ **Rule 10 — **XLP RESET 1/2 → 0/2 BY EXPLICIT RULING THIS RUN** (see above: the CLX exit was a +2.2415% WIN, not a failure, and a winner breaks a consecutive chain). XLC 1/2 and XLY 1/2 carried AS RULED, not re-derived.**
+- ✓ **Rule 11 — patience over activity. Two sleeves held, nothing bought into the cash.**
+
+### Why no trade — and why $62,215.69 of cash was NOT deployed today
+- ✓✓ **NO CATALYST-FREE PURCHASE WAS IMPROVISED TO CLOSE A $38,062.67 RULE-2 GAP, even though the gap nearly doubled this session and three rule-8 slots sit free. That is the single most tempting action available to this run and it was declined.**
+- ✓ **The 12/23 pre-market's 22-name screen stands AS FILED and was NOT re-run (handoff iv): AMT, EQIX, UPS, OMC, LMT pass structure, ALL fail R:R; EQIX was re-tested on its median at the open and still fails (1.7287:1). **CLX's exit does not change any of that arithmetic** — the candidates fail on their own numbers, not for want of cash.
+- ✓ **No NEW dated 12/23 catalyst exists for any name.** Searched per sleeve and for the two held names: **nothing dated today for CLX, MCD or META.**
+- ⚠ **And the regime argues against haste: November core PCE printed **3.4% y/y**, the highest since Nov 2023, with ~83% priced for a January HIKE. Deploying $38k into a tightening regime to satisfy a deployment floor would be the wrong trade in the right spreadsheet.**
+
+### Sector tape — first-party daily bars, held + exited sectors
+| ETF | Last (12/23) | Prev close | 1d | Read |
+|---|---|---|---|---|
+| ⚠⚠ **XLP** | 88.30 | 87.96 | **+0.3865%** | **CLX stopped out of a GREEN sector. The sleeve, not the sector, failed.** XLP's 21d remains the board's only negative. |
+| ✓ XLC | 116.48 | 116.23 | +0.2151% | Held via META. #1 on 21d (+16.20%). |
+| ⚠ XLY | 118.08 | 118.08 | **0.0000%** | Held via MCD. Dead flat on the daily; intraday 118.15. |
+| ✓ SPY | 731.61 | 728.70 | **+0.3993%** | A 3-year-high core print and the index is UP. Filed as observed, not explained. |
+| ✓ VIXY | 18.08 | 18.37 | −1.5787% | Vol proxy compressing further into year-end. VIX itself unread, 44th session. |
+
+### Benchmark — READ-ONLY, NOT FILED
+- **Book −0.0197% vs SPY +0.3993% = a −0.4190 pp session LAG.** ⚠ **NOT CLAIMED AS PERFORMANCE AND NOT FILED** — it is an intraday tape and the standing instruction bars filing one. Honest note: the book's documented weakness is an **up-tape lag**, and today is an up tape, so this is that weakness behaving exactly as filed. The phase number remains the 12/11 settle.
+
+### ⚠⚠ Tool status and sourcing
+- ⚠⚠ **PERPLEXITY HTTP 401 — **69th CONSECUTIVE SESSION**, re-confirmed **LIVE this run**. Measured precisely this time: the key IS set, so the wrapper does **not** take its documented `exit 3` fallback path — it builds a valid request and `curl` dies with **exit 22 / HTTP 401**. The scheduled prompt's STEP 3 ("Use Perplexity to analyze market conditions and identify trading signals") **HAS STILL NEVER ONCE RUN AS WRITTEN, ON ANY OF 69 SESSIONS.** Key present, request valid, API rejects it — a credit/validity failure, not config. **OWNER DECISION 7, BILLING ACTION.** ✓ WebSearch used as the fallback and **disclosed as a fallback** here and in the notification.
+- ⚠⚠ **RULE 13, FOURTH CONSECUTIVE SESSION OF BAD THIRD-PARTY MARKS: CLX served at **$95.54** AGAIN (Google Finance — the identical wrong figure contradicted on 12/22 and 12/23 pre-market) and at **$127.16**; MCD at a claimed "2-year low / bear market" that first-party flatly contradicts (MCD is +5.38% on entry and 1.4% off its hwm). **ALL DISCARDED, NOT FILED.** Third-party price feeds are now **4-for-4 wrong** on this book's sleeves.**
+- ✓ **Handoff honoured — nothing re-discovered as fresh: CLX's Fabian Garcia CEO appointment (effective 2027-01-05) surfaced AGAIN and is already on file (13+ prior mentions); the $1.25 dividend declared 11/17 is on file. Neither re-filed as a catalyst.** ⚠ A META item surfaced — a House panel advancing a 12-bill online child-safety package — **UNDATED, aggregator-sourced, NOT a wire. NOT FILED as thesis-relevant** (rule 14). Recorded only so a later run does not meet it as news.
+- ⚠ **`reuters.com`, `apnews.com`, `fred.stlouisfed.org`, `bea.gov`, `unusualwhales.com` remain DNS-blocked to this agent. Rule 14 unsatisfiable as written; VIX unreadable at primary source — **44th session unread**, last confirmed 12/11 = 23.25. Decisions (4) + (9).**
+
+### Handoffs issued by this run (rule 15)
+- ⚠⚠ **(i) TO THE 12/23 EOD / DAILY-SUMMARY — **CLX IS CLOSED. REPORT THE REALISED +$211.98 / +2.2415%, NOT THE +$220.16 SIX RUNS PROJECTED.** The fill was 8.8c under the stop. Re-read `activities FILL` first-party; do not inherit this run's figures. **The book is now TWO positions and 64.40% cash.**
+- ⚠⚠ **(ii) THE TWO REMAINING STOPS MUST NOT BE "IMPROVED" BY ANY RUN.** No run may cancel, widen, tighten or replace `1a224b95` MCD or `e65915e4` META except where rule 6's gate arms or decision 8 is answered, and then only cancel-first. ✓ **Honoured: TWENTY-SEVEN-FOR-TWENTY-SEVEN.**
+- ⚠⚠ **(iii) TO THE OWNER — **RULE 2 IS NOW THE DOMINANT PROBLEM AND IT CHANGED CHARACTER TODAY.** $38,062.67 short, 64.40% in cash, two positions against a 5–6 target. For 21 sessions the gap moved only on marks; today it moved **$9,669.21 on an actual event**. The joint R:R-plus-structure gate (decision 17) has admitted **zero** names in 22 sessions, so the gap cannot close by screening as currently specified. **Either rule 4's 10% trail or the 2:1 R:R gate has to give, or the 75% floor has to be restated as an aspiration.** This is a rulebook contradiction, not a market problem, and it is now costing real deployment.
+- ⚠ **(iv) DO NOT RE-RUN THE 12/23 PRE-MARKET SCREEN.** It stands as filed; EQIX is NOT to be reinstated (median found, 1.7287:1, fails). Act only on a NEW dated catalyst. **And treat third-party price feeds on this book as unreliable — four consecutive sessions of contradicted marks.**
+- ⚠⚠ **(v) THE WEEKLY REVIEW — 5 SESSIONS OVERDUE AND IT CANNOT FIRE FOR THREE WEEKS RUNNING.** `calendar` (12/23 pre-market, first-party): **12/25 NO SESSION, 1/1 NO SESSION, next Friday session 2027-01-08.** Rule 15: it does NOT lapse — the next review owes **every week since the last filed one (week ending 2026-12-11)**, i.e. weeks ending **12/18, 12/25 AND 1/1**, plus the 12/18 docket (a)–(g) intact, plus item (g) (the superseded CLX target band, DO-NOT-RE-CITE) — **and now the CLX post-mortem: a 44-day hold that ratcheted to +13.70% and gave it all back to a +2.24% stop-out.** ⚠⚠ **SESSIONS LEFT IN 2026: 12/24 (13:00 ET HALF DAY) AND 12/28–12/31. THE OWNER MUST RE-POINT THE ROUTINE — most plainly to the 12/24 half-day morning or 12/31 — OR THE CHALLENGE CROSSES INTO 2027 WITH NO FILED REVIEW SINCE 12/11.**
+- ⚠ **(vi) ~37 EODs OWED, zero filed in November or December. File or formally retire the class.**
+- ⚠⚠ **(vii) TO THE OWNER — **SIXTEEN DECISIONS LIVE, 77 SESSIONS, NONE ANSWERED.** Re-ranked on today's event: (1) **rule 2's floor — $38,062.67, now moving on action, not marks**; (2) decision 17, the structure/R:R anti-correlation that keeps the gate empty, quantified on a 22-name screen; (3) decision 8 / rule 4's per-lot-stop amendment, blocking MCD's 62-session trim, excess **$1,178.51**; (4) **decision 16 — DISCHARGED BY EVENT today, NOT fixed; the defect recurs on the next position that trails into its stop**; (5) the network allow-list — five blocked hosts including `bea.gov`; (6) the missing sector-concentration cap; (7) **the Perplexity credit — 69th CONSECUTIVE session of HTTP 401, STEP 3 never once run**; (8) an allow-listed VIX source — 44th session unread. ✓ **Decision (3) RETIRED as moot (CLX closed).** Then decisions 1 / 9 / 11–13, the ~37 owed EODs, the CLX tariff annex, and `daytrade_count` ABSENT (45th).**
+- **Persistence (rule 12): this run commits and pushes via `scripts/gitpush.sh`.**
+
+### Decision
+⚠⚠ **HOLD ON THE REMAINING TWO. ZERO ORDERS PLACED, CANCELLED OR MODIFIED BY THIS RUN. NOTHING STAGED. NO STOP TOUCHED BY HAND.** The one change to the book was `441a7ba8` **filling on its own** — the CLX 10% trail, submitted 11/09, triggered at 11:07:47 ET and sold 93 sh @ $103.97 for a **realised +$211.98 / +2.2415%**. ✓✓ **It is reported as the GAIN every prior run promised it would be, and the $220.16 those runs projected is CORRECTED DOWNWARD to the actual $211.98 rather than re-quoted.** No position cut and no stop tightened — rules 5 and 6 each returned **0 of 2** on two sleeves still green on entry basis, computed not skipped. **Rule 10's XLP counter was RULED on explicitly (a +2.24% stop-out is not a failed trade → reset to 0/2) rather than left for a later run to guess.** Rules 2 and 3 remain breached, reported and escalated; **rule 7 reads compliant only because the breaching position closed, and is filed as DISCHARGED BY EVENT, NOT FIXED.** ⚠⚠ **And $62,215.69 of cash — 64.40% of equity — was left undeployed rather than spent on a catalyst-free purchase to make a $38,062.67 rule-2 gap look smaller.**

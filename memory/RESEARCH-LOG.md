@@ -26861,3 +26861,46 @@ Structure survivors (above 50d AND 200d, within ~8% of the 52w high, no paraboli
 
 ### Decision
 ⚠⚠ **HOLD. ZERO ORDERS PLACED, CANCELLED OR MODIFIED. NOTHING STAGED. NO STOP TOUCHED BY HAND.** Rules 5 and 6 each returned 0 of 3 on a computed basis on three sleeves still green on entry basis. **CLX's 1.2-cent approach was reported, not smoothed, and the run's own earlier benign reading was retracted on its own tape.** Rules 2, 3 and 7 are breached, reported and escalated, none papered over. **EQIX got the median re-test the handoff demanded and was rejected on arithmetic — 1.7287:1 — rather than rounded through, and the hawkish PCE strengthened the independent reason not to own a REIT today.** No catalyst-free purchase was improvised to offset a 21st-session rule-2 breach, and the PCE actual was confirmed on independent sources rather than inherited from a single aggregator.
+
+## 2026-12-23 — MIDDAY ADDENDUM (Day 93, Wednesday, fired 13:05 ET / 18:05Z, reads 18:06–18:09Z, market **OPEN**, `next_close` 16:00 ET — FULL DAY, first-party on `clock`) — **DECISION: HOLD ON TWO. ZERO ORDERS BY THIS RUN. ⚠⚠ CLX STOPPED OUT AT 11:07:47 ET, 93 SH @ $103.97, REALISED **+$211.98 / +2.2415%** — THE SIX-RUN DETERIORATION ($1.87 → 1.2 CENTS) COMPLETED. ⚠ THE FILL CAME 8.8c UNDER THE STOP, SO THE +$220.16 EVERY PRIOR RUN PROJECTED IS CORRECTED DOWNWARD TO THE ACTUAL, NOT RE-QUOTED.**
+
+### Environment / preflight
+- ✓ **All 6 scheduled-prompt vars + 5 others present**: ALPACA_API_KEY, ALPACA_SECRET_KEY, ALPACA_ENDPOINT, ALPACA_DATA_ENDPOINT, PERPLEXITY_API_KEY, PERPLEXITY_MODEL, RESEND_API_KEY, NOTIFY_FROM, NOTIFY_TO, GH_TOKEN, GH_REPO. **No missing-variable alert owed** (scheduled STEP 1 satisfied).
+- ✓ **Endpoint re-verified: `paper-api.alpaca.markets/v2` — PAPER. Not altered.** No `.env` created, written or sourced.
+- ✓ **DATE resolved `2026-12-23` via `date +%Y-%m-%d` (scheduled STEP 2).**
+
+### ⚠⚠ The event — CLX's trail filled, and the prior runs' prior was right
+- ⚠⚠ **`441a7ba8` (CLX 10% GTC trail, submitted 2026-11-09) TRIGGERED AND FILLED: 93 sh @ $103.97, 2026-12-23T16:07:47.881901Z = 11:07:47 ET.** Confirmed on `orders all` **and** `activities FILL` (id `20261223110747881::c36ac8b6…`). Trigger reproduced on the SIP minute tape: the **16:07:00Z** bar ran o=104.15 h=104.20 **l=103.9518** c=103.9703 on **7,237 sh / n=205**, the heaviest print of the hour.
+- ⚠⚠ **THE SEQUENCE COMPLETED EXACTLY AS THE PRE-MARKET PREDICTED AND AGAINST WHAT TWO RUNS HOPED: 12/22 open $1.87 → 12/22 midday $1.277 → 12/22 close $0.612 → 12/22 low $0.562 → 12/23 09:50 $1.082 → 12/23 14:48Z $0.012 → **FILLED.** The pre-market's "the correct prior is that it keeps tightening, not that it reverts" is **VINDICATED IN FULL.** Two intermediate runs each filed a benign reading ("resolved benignly", "moved away") and both were wrong.**
+- ✓✓ **Realised result, computed not asserted: 93 × ($103.97 − $101.690646) = **+$211.98 / +2.2415%**, a 44-day hold. Cash moved $52,546.48 → $62,215.69 = **+$9,669.21**, exactly the proceeds.**
+- ⚠ **AND THE PROJECTION IS CORRECTED, NOT DEFENDED: six consecutive runs filed "+$220.16" off the $104.058 stop price. The actual fill was **8.8 cents lower**, so the realised figure is **$8.18 short** of what every one of them promised. A trailing stop is a market order on trigger; the stop price was never the fill price, and six runs quoted it as though it were.**
+- ⚠⚠ **WAS THE STOP RIGHT? BOTH ANSWERS FILED, NEITHER SELECTED: CLX fell on to a session low of **$103.54 (16:27:00Z)** — holding would have been **$39.99 worse** there. It then recovered to **$104.29 (17:52:00Z)** — measured at this moment the exit is **$29.76 worse** than holding. The stop beat the low and lost to the bounce.**
+- ⚠ **No dated catalyst for the decline, third session running: CLX **−0.3630%** today while **XLP +0.4830%** — a **0.8460 pp** divergence from its own green sector. The sleeve failed, not the sector.**
+
+### Market context — PCE aftermath, confirmed at the open and unchanged
+- ✓ **November core PCE **3.4% y/y** (highest since Nov 2023), headline 3.8% y/y / +0.1% m/m — CONFIRMED multi-source at the 12/23 open. Not re-litigated here.**
+- ⚠⚠ **REGIME: ~83% priced for a 25bp **HIKE** at the Jan 26–27 FOMC. This is a tightening regime. **BOTH REMAINING SLEEVES ARE RATE-EXPOSED** (MCD a defensive bond-proxy, META long-duration growth). Neither benefits. **This is the main argument against deploying the new cash in a hurry.**
+- ✓ **The tape is shrugging: SPY **731.61, +0.3993%** on a 3-year-high core print. Filed as observed, NOT explained.** VIXY 18.08, −1.5787% — vol compressing further into year-end.
+
+### Sector momentum — first-party daily bars
+| ETF | Last (12/23) | Prev | 1d | Note |
+|---|---|---|---|---|
+| ⚠⚠ **XLP** | 88.30 | 87.96 | **+0.3865%** | **CLX stopped out of a GREEN sector.** Rule 10 ruled: XLP **1/2 → 0/2** (the exit was a WIN). |
+| ✓ XLC | 116.48 | 116.23 | +0.2151% | Held via META. #1 on 21d (+16.20%). |
+| ⚠ XLY | 118.08 | 118.08 | **0.0000%** | Held via MCD. Flat on the daily; 118.15 intraday. |
+| ✓ SPY | 731.61 | 728.70 | +0.3993% | Benchmark. Book −0.0197% = **−0.4190 pp lag**, READ-ONLY, NOT FILED. |
+
+### Signals / trade ideas — NONE ACTIONABLE
+- ✓ **The 12/23 pre-market's 22-name screen was NOT re-run (handoff iv). It stands as filed: AMT, EQIX, UPS, OMC, LMT pass structure; ALL fail the 2:1 R:R gate. EQIX was re-tested on its median at the open — median FOUND ($1,237.50), EQIX **STILL FAILS at 1.7287:1** — and is NOT reinstated.**
+- ✓ **CLX's exit does not change that arithmetic.** The candidates fail on their own numbers, not for want of cash. **Freeing $9,669.21 does not convert a 1.73:1 into a 2:1.**
+- ✓ **NO new dated 2026-12-23 catalyst for any name.** Searched per held sleeve and for the exited one: **nothing dated today for CLX, MCD or META.**
+- ⚠ **One undated META item surfaced (a House panel advancing a 12-bill online child-safety package). Aggregator-sourced, UNDATED, NOT a wire → **NOT FILED as thesis-relevant** per rule 14.** Recorded only so a later run does not meet it as news.
+- ✓✓ **NO CATALYST-FREE PURCHASE WAS IMPROVISED. Three rule-8 slots and $62,215.69 of cash went unspent rather than being used to shrink a $38,062.67 rule-2 gap on paper.**
+
+### ⚠⚠ Tool status (scheduled STEP 3, and it still has not run as written)
+- ⚠⚠ **PERPLEXITY HTTP 401 — 69th CONSECUTIVE SESSION, re-confirmed LIVE. Diagnosed more precisely this run: the key IS set, so the wrapper does NOT take its documented `exit 3` fallback — it builds a valid request and `curl` exits **22 / HTTP 401**. The scheduled prompt's STEP 3 ("Use Perplexity to analyze market conditions and identify trading signals") **HAS NEVER ONCE EXECUTED AS WRITTEN IN 69 SESSIONS.** Credit/validity failure, not config. **OWNER DECISION 7, BILLING ACTION.** ✓ WebSearch used as fallback, disclosed here and in the email.**
+- ⚠⚠ **RULE 13 — FOURTH CONSECUTIVE SESSION of contradicted third-party marks: CLX served at **$95.54** AGAIN (the identical wrong figure from 12/22 and this morning) and **$127.16**; MCD described as at a "2-year low" in a "bear market" when first-party has it **+5.38% on entry and 1.4% off its hwm**. **ALL DISCARDED, NOT FILED.** Third-party feeds are **4-for-4 wrong** on this book.**
+- ⚠ **Five hosts still DNS-blocked: `reuters.com`, `apnews.com`, `fred.stlouisfed.org`, `bea.gov`, `unusualwhales.com`. Rule 14 unsatisfiable as written. VIX unread a 44th session (last confirmed 12/11 = 23.25); VIXY carried as the first-party proxy.**
+
+### Decision
+⚠⚠ **HOLD ON THE REMAINING TWO. ZERO ORDERS PLACED, CANCELLED OR MODIFIED BY THIS RUN.** The sole change was the CLX trail **filling on its own** for a realised **+$211.98 / +2.2415%** — reported as the gain prior runs promised, with their $220.16 projection corrected downward to the actual fill. Rules 5 and 6 returned **0 of 2** each, computed. Rule 10's XLP counter was **ruled on explicitly and reset to 0/2**. Rule 2 is now **$38,062.67 short and moved on an ACTUAL EVENT for the first time in 21 sessions** — escalated to the owner as the dominant problem, not papered over, and **not "fixed" by buying something into 64.40% cash.**
