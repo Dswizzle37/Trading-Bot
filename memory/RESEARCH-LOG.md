@@ -27040,3 +27040,47 @@ Structure survivors (above 50d AND 200d, within ~8% of the 52w high, no paraboli
 
 ### Decision
 ⚠⚠ **HOLD ON BOTH. ZERO ORDERS PLACED, CANCELLED OR MODIFIED BY THIS RUN. NOTHING STAGED. NO STOP TOUCHED BY HAND.** Rules 5 and 6 each returned **0 of 2**, computed on first-party marks rather than skipped. ✓✓ **The run's own finding is that a genuinely new, Reuters-dated macro catalyst — the six-month US-China truce extension — arrived on the one morning when $62,215.48 of idle cash, three free rule-8 slots and a $38,069.69 rule-2 gap made deploying it maximally tempting, and it was REJECTED ANYWAY** because its first-order equity effect today is negative (rare earths −5% to −9%), it carries a chip-retaliation clause, and it names no ticker, no entry, no stop and no target. ⚠⚠ **A second finding is filed against this run's own record-keeping: rule 3 is breached on MCD at 21.2087% and has been for 63 sessions, and calling it "decision 8's blocked trim" understated it — it is an active breach of a hard rule, reported here as one.** ⚠ **Rules 2, 3 and 3b remain breached, reported and escalated; rule 7 reads compliant only because CLX closed and stays filed as DISCHARGED BY EVENT, NOT FIXED.** ⚠⚠ **And $62,215.48 — 64.42% of equity — was left undeployed into a 3.5-hour holiday half-day rather than spent to make a rule-2 gap look smaller. Patience > activity.**
+
+---
+
+## 2026-12-24 — MARKET OPEN (Day 94, **Thursday**, fired 09:35 ET / 14:35Z, reads 14:36–14:38Z, market **OPEN**, closes **13:00 ET — HALF DAY**) — **DECISION: HOLD BOTH. ZERO ORDERS.**
+
+### ⚠⚠ Scheduled STEP 4 — Perplexity, and it STILL has not run as written
+- ⚠⚠ **PERPLEXITY HTTP 401 — 71st CONSECUTIVE SESSION, re-probed LIVE this run** (`curl (22) … error: 401`). The key **is** set (53 chars), so the wrapper does **not** take its documented `exit 3` path — it builds a valid request and the API **rejects the credential**. **STEP 4 of the scheduled prompt ("Use Perplexity to analyze market conditions and generate trading signals for the day") HAS NEVER ONCE EXECUTED AS WRITTEN IN 71 SESSIONS.** Credit/validity failure, not configuration. **OWNER DECISION 7 — BILLING ACTION.** ✓ **WebSearch used as the fallback, disclosed as a fallback here and in the email.**
+
+### Market conditions — 2026-12-24, live at the open
+| Item | Read | Source quality |
+|---|---|---|
+| ⚠⚠ **Session length** | **HALF DAY — opened 09:30 ET, closes 13:00 ET. 3.5 hours.** Next session **12/28** (full). | ✓ **FIRST-PARTY** `clock` + `calendar` (`"close":"13:00"`). Unambiguous. |
+| ✓ **SPY, live** | **737.57, +0.4207%** vs a 734.48 close | ✓ **FIRST-PARTY `snapshot`, t=14:36:47Z — 1 s old.** |
+| ✓ **Open tape** | **Broad green. XLC +0.8449%, XLY +0.3969%, XLK +0.3626%, XLP +0.2150%; VIXY −2.0567% to 17.62.** | ✓ **FIRST-PARTY, all prints inside 60 s of the read.** |
+| ⚠ **"Today's" headlines** | ⚠⚠ **Dow +0.7% ≈50,106 / S&P +0.8% ≈7,378 / Nasdaq +1.1% ≈25,029 is YESTERDAY'S CLOSE, not today's** — it reconciles with the 12/23 settle already on file (7,378.44). **Attributed to 12/23. NOT re-filed as today's tape.** | ⚠ AFP/AP via republishers, **dated 12/24 but describing 12/23**. A genuine trap, filed as one. |
+| ⚠ **Search artefact** | **Queries for "December 24 2026" returned mostly December 24 **2025** Christmas-Eve coverage** (records, "Santa rally", half-day explainers). **DISCARDED WHOLESALE.** | ⚠⚠ Filed so a later run does not mistake 2025 for today. |
+| ✓ **US-China truce extension** | Six-month extension to 2027-07-10. **ALREADY ON FILE from this morning's pre-market, which REJECTED it as a long trigger. NOT re-filed, NOT re-litigated.** | ✓ Reuters 12/23, Beijing confirmed 12/24 — on file. |
+| ⚠ **PCE** | A **"3.8% y/y November"** headline figure surfaced against the **3.4% core** already on file. ✓ **Headline vs core — NOT a contradiction. Neither re-filed as fresh.** | ⚠ Third-party. |
+| ⚠ **10-yr Treasury** | **"Near 5%"** — now a **second** third-party source for the pre-market's single unhardened one. **Still not hardened.** | ⚠ Third-party ×2. |
+| ⚠⚠ **VIX** | **UNREAD AT A PRIMARY SOURCE — 46th CONSECUTIVE SESSION.** Last confirmed prints 23.25 (12/11), 23.77 (12/16). | ⚠⚠ `fred.stlouisfed.org` blocked, Cboe unread. **Decisions (4) + (9).** |
+| ✓ **VIXY (vol proxy)** | **17.62, −2.0567%.** Year-end compression intact. | ✓ **FIRST-PARTY — the only volatility read this run stands behind.** |
+| Next macro event | FOMC (January) — **~83% priced for a HIKE.** | ⚠ Third-party, on file. |
+
+### ⚠⚠ Rule 13 — third-party price feeds are now 8-FOR-8 WRONG on this book
+- **META served at $577.22 (+1.70%) and $691.15 (−2.03%).** First-party: **$737.12 trade / $738.99 mark.** Wrong by **$159.90 (21.7%)** and **$47.84 (6.5%)**. **BOTH DISCARDED.**
+- **MCD served at a $281.44 "previous close" and an undated "$239.31, −4.4% Investor Day".** First-party 12/23 close: **$284.715.** **BOTH DISCARDED.**
+- ⚠ **MCD's own first-party `latestQuote` is ALSO degenerate — bid 270.27 / ask 290.00, a $19.73 / 6.9% non-quote. DISCARDED; the trade print and position mark were used.** ✓ **META's quote is two-sided (733.51/739.50) and BRACKETS its marks — corroborated, not assumed.**
+- ✓ **Every price in today's entries is first-party Alpaca.**
+
+### ⚠⚠ Tooling correction — the inherited "15:00 feed delay" is a `bars`-only property
+- ✓✓ **`snapshot` / `latestTrade` / `latestQuote` ARE LIVE TO THE SECOND.** MCD trade t=**14:35:52.890Z**, META t=**14:35:56.745Z**, quotes t=**14:36:18Z / 14:36:29Z**, six ETFs all inside 60 s of the read. **This run read the opening auction at fire time + 60 s.**
+- ⚠ **`bars 1Min sip` IS delayed, and the 15:00 figure holds there:** at 14:36:48Z the latest MCD minute bar was **13:51:00Z** — nothing at or after 14:21Z, exactly a 15-minute cut, so **no RTH bar existed 7 minutes into the session.**
+- ⚠⚠ **The 12/23 midday and 12/24 pre-market both filed the blanket claim that a 09:35 ET fire time "CANNOT see the opening auction at fire time." That is WRONG for `snapshot` and RIGHT for `bars`. REFINED, NOT OVERTURNED — and corrected against this run's own interest, since carrying it would have excused reading nothing.**
+
+### Signals / trade ideas — NONE ACTIONABLE
+- ⚠⚠ **ZERO NAMES ADVANCED TO ORDERABLE.**
+- ⚠ **Handoff (v) HONOURED: the 12/23 22-name screen STANDS AS FILED and was NOT re-run.** AMT, EQIX, UPS, OMC, LMT pass structure, **ALL fail the 2:1 R:R gate**; **EQIX NOT reinstated** (1.7287:1 on its found median).
+- ⚠ **NO NEW DATED, NAME-SPECIFIC CATALYST for any name on this book.** Searched both sleeves individually: **nothing dated 12/23 or 12/24 for MCD or META.** The truce extension is dated but **macro and ambiguous in sign** and was rejected this morning — it names no ticker, entry, stop or target.
+- ⚠ **One undated aggregator item on a META "youth-safety trial" surfaced. NOT a wire, NOT dated → NOT FILED as thesis-relevant (rule 14).** Recorded only so a later run does not meet it as news. ⚠ Consistent with the undated House child-safety package noted 12/23 — **neither has acquired a date.**
+- ⚠ **The only actionable item is a SELL of 5 MCD shares on rule 3 (21.2194%, excess $1,180.29) — BLOCKED, not skipped.** `qty_available: 0`; a cancel-first cure lands a fresh trail at **$256.743 vs the ratcheted $259.974**, which **rule 7 forbids**. **Rules 3 and 4 conflict on an encumbered position. ESCALATED — decision 8, 64 sessions.**
+- ✓✓ **NO CATALYST-FREE PURCHASE WAS IMPROVISED. Three rule-8 slots and $62,215.48 (64.28% of equity) went unspent rather than being used to shrink a $38,016.55 rule-2 gap on paper — into the worst execution window of the year (3.5 hours, holiday books, a 6.9% non-quote on our own largest sleeve) and a regime ~83% priced for a January hike.**
+
+### Decision
+⚠⚠ **HOLD BOTH. ZERO ORDERS PLACED, CANCELLED OR MODIFIED.** Rules 5 and 6 returned **0 of 2** each, computed. ✓✓ **META's 10% trail ratcheted TWICE unaided inside this run's own reads (hwm 736.98 → 738.93, stop 663.282 → 665.037) — the mechanism working, recorded so no later run reads it as a manual tighten.** ⚠ **Rules 2, 3 and 3b remain breached, reported and escalated; rule 7 reads compliant and stays filed as DISCHARGED BY EVENT, NOT FIXED.**
