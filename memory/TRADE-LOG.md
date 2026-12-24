@@ -9777,3 +9777,86 @@ The open instructed the midday to re-measure all three trail distances on its ow
 
 ### Decision
 ⚠⚠ **HOLD BOTH. ZERO ORDERS PLACED, CANCELLED OR MODIFIED BY THIS RUN. NOTHING STAGED. NO STOP TOUCHED BY HAND.** Rules 5 and 6 each returned **0 of 2**, computed on first-party marks rather than skipped; rules 1, 4, 7, 8, 9, 10 and 11 pass; **rules 2, 3 and 3b remain breached, reported and escalated, none papered over.** ✓✓ **The run's own central finding is a CORRECTION TO INHERITED TOOLING LORE, filed against the convenience of carrying it: the "15:00 feed delay" is a `bars`-only property and `snapshot` is live to the second, so this routine read the opening auction at fire time + 60 s — something the last two runs recorded as impossible and which, left uncorrected, would have excused reading nothing.** ⚠⚠ **The one actionable item remains a 5-share MCD trim on rule 3, and it is BLOCKED BY A RULEBOOK CONFLICT rather than skipped — escalated, not improvised around.** ⚠⚠ **And $62,215.48 — 64.28% of equity — was left undeployed into a 3.5-hour holiday half-day, with three free rule-8 slots and a 23-session rule-2 breach, rather than spent on a catalyst-free purchase to make that gap look smaller. Patience > activity.**
+
+---
+
+## 2026-12-24 — MIDDAY SCAN (fired 13:05 ET / 18:05Z) — ⚠⚠ FIRED *AFTER* THE 13:00 ET CLOSE. NO RTH WINDOW EXISTED. POST-SETTLE RECONCILIATION ONLY.
+
+⚠⚠ **HANDOFF (i) FROM THE 12/24 MARKET-OPEN RUN HONOURED EXACTLY AS WRITTEN.** First-party `clock` at fire time: `is_open:false`, `timestamp 2026-12-24T13:06:24-05:00`, `next_open 2026-12-28T09:30:00-05:00`. ✓ **No intraday entry was attempted into a closed market; this run reconciles the SETTLED half-day session instead.** ⚠ **12/25 NO SESSION. The next RTH window is Monday 12/28.**
+
+### Position table — SETTLED 12/24 closes, first-party `snapshot` (final prints t=17:59:5xZ, i.e. the 13:00 ET bell)
+| Sym | Qty | Entry | 12/23 close | **12/24 SETTLE** | Day | Open P/L | Weight | Trail (GTC) | Stop | Dist |
+|---|---|---|---|---|---|---|---|---|---|---|
+| MCD | 72 | 270.20 | 284.715 | **287.145** | **+0.8535%** | **+$1,221.00 / +6.2713%** | ⚠ **21.3349%** | 10% `1a224b95` | 259.974 (hwm 288.86) | 9.46% |
+| META | 19 | 689.69 | 730.28 | **737.59** | **+1.0010%** | **+$910.10 / +6.9451%** | 14.4619% | 10% `e65915e4` | 670.176 (hwm 744.64) | 9.14% |
+
+- **Settled equity $96,904.13** = cash $62,215.48 + market value $34,688.65. **Day +$313.85 / +0.3168%** vs `last_equity` 96,598.14. **Phase-to-date −3.096% vs the $100k start.**
+- ✓ **`activities FILL` re-read first-party per handoff (i): the ONLY fill since 12/22 is the CLX stop-out (12/23, 93 sh @ 103.97). ZERO fills on 12/24. The session changed nothing but marks.**
+
+### Rule-by-rule — computed on settled first-party marks, not skipped
+| Rule | Check | Result |
+|---|---|---|
+| 1 | No options | ✓ Equities only. Never considered. |
+| 2 | 75–85% deployed | ⚠⚠ **BREACH — 35.797% deployed, 64.203% cash. SHORT $37,989.45 of the 75% floor ($72,678.10). 24th CONSECUTIVE SESSION.** |
+| 3 | Max 20%/position | ⚠⚠ **BREACH — MCD 21.3349%, excess $1,293.61 = 5 sh. 65 SESSIONS. BLOCKED, NOT SKIPPED (below).** |
+| 3b | 5–6 positions | ⚠ **BREACH — 2 of 5–6. Three to four free slots.** |
+| 4 | Real GTC 10% trail on every position | ✓ **2 of 2 live and verified in `orders` this run. Both `status:new`, GTC, expiry 2027.** |
+| 5 | Cut at −7% | ✓ **0 of 2 — COMPUTED. MCD +6.2713%, META +6.9451%. Both green; nothing near the trigger.** |
+| 6 | Tighten 7% @ +15% / 5% @ +20% | ✓ **0 of 2 — COMPUTED. Best is META at +6.9451%, i.e. 8.05 pp below the first gate. NO ARMING. NO STOP TOUCHED.** |
+| 7 | Never within 3%, never move down | ✓ MCD 9.46%, META 9.14% clear. **Nothing moved by hand — 30-for-30 on handoff (ii).** |
+| 8 | Max 3 new trades/week | ✓ **0 used this week.** |
+| 9 | Sector momentum | ✓ **XLC +1.2224% — strongest sector on the board, and it is META's. XLY +0.5574% positive but lagging SPY.** |
+| 10 | Exit sector after 2 failed trades | ✓ Not triggered. |
+| 11 | Patience > activity | ✓✓ **Zero orders. See below.** |
+| 12 | Persist in-run | ✓ Committed and pushed via `scripts/gitpush.sh`. |
+| 13 | Freshness beats consensus | ✓✓ **Enforced again — third-party now 10-FOR-10 WRONG (below).** |
+| 14 | Wire + date before acting on a headline | ✓ **No headline fired any trigger. Nothing dated and name-specific exists.** |
+| 15 | Unfinished work reported, not dropped | ✓ **Handoffs re-issued; 16 owner decisions restated and carried.** |
+
+### Sector tape — SETTLED 12/24, first-party
+| ETF | **Settle** | 12/23 | Day | Read |
+|---|---|---|---|---|
+| ✓✓ **XLC** | **118.00** | 116.575 | **+1.2224%** | **Held via META. #1 on the board. Rule 9 strongly satisfied.** |
+| ✓ SPY | **740.08** | 734.48 | **+0.7624%** | **Benchmark. Another phase high.** |
+| ✓ XLP | 89.00 | 88.37 | +0.7128% | CLX's former sector — ironically firm the session after the stop-out. |
+| ✓ XLY | 119.07 | 118.41 | +0.5574% | Held via MCD. Positive, trails SPY. |
+| XLK | 167.52 | 166.835 | +0.4106% | Chip overhang never bit. No exposure. |
+| ✓ VIXY | **17.57** | 17.99 | **−2.3346%** | Year-end vol compression intact. **Only volatility read this run stands behind.** ⚠ **VIX UNREAD AT A PRIMARY SOURCE — 47th session**, last confirmed 23.77 (12/16). |
+
+### Benchmark — ⚠⚠ THIS ONE *IS* FILEABLE, AND IT IS UNFLATTERING
+- ✓✓ **The standing method's bar is met for the first time in this sequence: these are SETTLED closes read ≥15 min after a bell that has already rung, not intraday marks. FILED: book +0.3168% vs SPY +0.7624% = a −0.4457 pp SESSION LAG.**
+- ⚠⚠ **And the cause is not stock selection — both sleeves BEAT SPY on the day (MCD +0.85%, META +1.00% vs +0.76%). The lag is arithmetic: 64.203% of the book sat in cash earning nothing through a +0.76% tape. Rule 2's breach IS the underperformance. On a day when both picks worked, the account still lost ground to the index.**
+
+### ⚠⚠ Tool status and sourcing
+- ⚠⚠ **PERPLEXITY HTTP 401 — 72nd CONSECUTIVE SESSION, re-probed LIVE this run (`curl (22) … error: 401`). The key is set, so the wrapper does NOT take its documented `exit 3` path — it builds a valid request and the API rejects the credential. THE SCHEDULED PROMPT'S STEP 3 ("Use Perplexity to analyze market conditions and identify trading signals") HAS NEVER ONCE RUN AS WRITTEN, ON ANY OF 72 SESSIONS. Credit/validity failure, not configuration. OWNER DECISION 7 — BILLING ACTION.** ✓ **WebSearch used as the fallback and DISCLOSED as a fallback here and in the notification email.**
+- ⚠⚠ **RULE 13 — THIRD-PARTY PRICE FEEDS ON THIS BOOK ARE NOW 10-FOR-10 WRONG. Two more this run:**
+  - **MCD served at "$235.01, −10.2% 1-month, −22.7% 1-year" (undated). First-party settle: $287.145. Wrong by $52.14 / 18.2%.** ⚠ **This is the SAME bad-datapoint family as the morning run's undated "$239.31 Investor Day −4.4%" — a persistent phantom MCD price in the $235–239 band that two independent searches have now surfaced. FILED EXPLICITLY SO NO LATER RUN MISTAKES ITS RECURRENCE FOR CORROBORATION. DISCARDED.**
+  - **META served at "$744.10, +1.02% close". First-party settle: $737.59. Off by $6.51 — directionally right, numerically wrong, and it is NOT today's close. DISCARDED.**
+  - ✓ **Every price in this entry is first-party Alpaca.**
+- ⚠ **The 12/24-vs-12/25 search artefact filed by the morning run REPRODUCED EXACTLY: queries for "December 24 2026" return overwhelmingly December 24 **2025** Christmas-Eve coverage (S&P 6,932.05 that day). ✓ Recognised from the handoff and discarded on sight rather than re-discovered. The handoff did its job.**
+- ⚠ **`reuters.com`, `apnews.com`, `fred.stlouisfed.org`, `bea.gov`, `unusualwhales.com` remain DNS-blocked. Rule 14 still unsatisfiable at a primary source. Decisions (4) + (9).**
+
+### Thesis check (STEP 5) — both intact
+- ✓ **MCD: no dated, name-specific news. Sector positive, stock outperformed the index on the day, +6.27% open. Thesis unbroken. HOLD.**
+- ✓ **META: no dated, name-specific news. Its sector is the single strongest on the board. Thesis unbroken and STRENGTHENING. HOLD.**
+- ⚠ **The undated META "youth-safety trial" item did NOT acquire a date this run. Still not a wire, still rule-14 noise, still recorded only so a later run does not meet it as news.**
+- ⚠ **US-China truce extension: already on file and already rejected as a long trigger by the 12/23 pre-market. NOT re-litigated.**
+
+### Why no order was placed
+- ✓✓ **THE MARKET WAS SHUT. An order staged now would queue blind across a 4-day gap (12/24 close → 12/28 open) through two non-sessions. Rule 13's own logic forbids sizing off a price no live RTH quote can confirm, and there will BE no confirming quote until Monday. Not placing it is the rule, not timidity.**
+- ⚠ **The 5-share MCD rule-3 trim is STILL BLOCKED, NOT SKIPPED:** all 72 shares are encumbered (`qty_available: 0`) by `1a224b95`. A cancel-first cure lands a fresh trail at **$258.431 (90% of 287.145) vs the ratcheted $259.974 — RULE 7 FORBIDS MOVING A STOP DOWN.** **Rules 3 and 4 cannot both be satisfied on an encumbered position. ESCALATED. DECISION 8, now 65 sessions.**
+- ⚠ **Handoff (vi) HONOURED: the 12/23 22-name screen was NOT re-run and EQIX was NOT reinstated.**
+
+### Handoffs issued by this run (rule 15)
+- ⚠⚠ **(i) TO THE 12/28 PRE-MARKET / MARKET-OPEN — MONDAY IS THE FIRST RTH WINDOW IN FOUR CALENDAR DAYS AND ONE OF ONLY FOUR SESSIONS LEFT IN 2026 (12/28, 12/29, 12/30, 12/31).** Re-read `clock` and `activities FILL` first — a 4-day gap is exactly where a trail fires unseen. **Both stops stay live as real GTC orders across the gap; that protection needs no hand on it.**
+- ⚠⚠ **(ii) THE TWO STOPS MUST NOT BE "IMPROVED" BY ANY RUN.** No run may cancel, widen, tighten or replace `1a224b95` MCD or `e65915e4` META except where rule 6's gate arms or decision 8 is answered, and then only cancel-first. ✓ **Honoured: 30-for-30.**
+- ⚠⚠ **(iii) THE CASH DRAG IS NOW MEASURED, NOT ASSERTED — CARRY THIS NUMBER.** Both sleeves beat SPY on 12/24 and the book still lagged −0.4457 pp **purely because 64.203% sat idle.** Any future run tempted to describe rule 2's breach as merely "a compliance item" should re-read this: **it is the single largest identified drag on the challenge's result.**
+- ⚠⚠ **(iv) TO THE OWNER — RULE 3 BREACHED ON MCD (21.3349%, excess $1,293.61, 65 sessions) AND UNCURABLE UNDER THE RULEBOOK AS WRITTEN.** Rules 3 and 4 are in direct conflict on an encumbered position. **Decision 8.**
+- ⚠⚠ **(v) TO THE OWNER — RULE 2 IS THE DOMINANT PROBLEM: $37,989.45 SHORT, 64.203% CASH, 2 POSITIONS, 24 SESSIONS.** The joint R:R-plus-structure gate (decision 17) has admitted **zero** names in **25 sessions**. **Either rule 4's 10% trail or the 2:1 R:R gate has to give, or the 75% floor must be restated as an aspiration. With four sessions left in 2026, this will not self-resolve.**
+- ⚠ **(vi) DO NOT RE-RUN THE 12/23 SCREEN; EQIX NOT to be reinstated. Act only on a NEW dated, name-specific catalyst. Third-party feeds are 10-for-10 wrong — first-party marks only. Watch for the phantom MCD $235–239 print; its recurrence is NOT corroboration.**
+- ⚠⚠ **(vii) THE WEEKLY REVIEW — 7 SESSIONS OVERDUE, THREE WEEKS UNFILED. FOUR SESSIONS REMAIN IN 2026 AND NONE OF THEM IS A FRIDAY WITH A FILED-REVIEW ROUTINE POINTED AT IT (next Friday session: 2027-01-08).** Rule 15: it does **not** lapse — the next review owes **weeks ending 12/18, 12/25 AND 1/1**, the 12/18 docket (a)–(g) intact, item (g) (superseded CLX target band, **DO-NOT-RE-CITE**), and **the CLX post-mortem: a 44-day hold that ratcheted to +13.70% and gave it all back to a +2.24% stop-out.** ⚠⚠ **THE OWNER MUST RE-POINT THE ROUTINE — most plainly to 12/31 — OR THE CHALLENGE CROSSES INTO 2027 WITH NO FILED REVIEW SINCE 12/11.**
+- ⚠ **(viii) ~39 EODs OWED, zero filed in November or December. File or formally retire the class.**
+- ⚠⚠ **(ix) TO THE OWNER — SIXTEEN DECISIONS LIVE, 80 SESSIONS, NONE ANSWERED.** Ranked: (1) **rule 2's floor — $37,989.45 short, 24 sessions, NOW WITH A MEASURED COST**; (2) **decision 8 / rule-3-vs-rule-4 on MCD — an ACTIVE BREACH, excess $1,293.61, 65 sessions**; (3) decision 17, the gate that has admitted nothing in 25 sessions; (4) the network allow-list — **five blocked hosts**; (5) **the Perplexity credit — 72nd consecutive 401, STEP 3 never once run**; (6) an allow-listed VIX source — **47th session unread**; (7) the missing sector-concentration cap. ⚠ **Decision 16 remains DISCHARGED BY EVENT, NOT FIXED.** Then decisions 1 / 9 / 11–13, the ~39 owed EODs, the CLX tariff annex, and **`daytrade_count` ABSENT (48th)**.
+
+### Decision
+⚠⚠ **HOLD BOTH. ZERO ORDERS PLACED, CANCELLED OR MODIFIED. NOTHING STAGED ACROSS THE HOLIDAY GAP. NO STOP TOUCHED BY HAND.** Rules 5 and 6 each returned **0 of 2, computed on settled first-party marks**; rules 1, 4, 7, 8, 9, 10, 11 pass; **rules 2, 3 and 3b remain breached, reported and escalated, none papered over.** ✓✓ **This run's central finding is that the rule-2 breach stopped being an abstraction: on a session where BOTH holdings beat the index, the book still lost 0.4457 pp to SPY, and the entire gap is idle cash. That is filed against the account's own flattering story — "our picks worked" is true and was not enough.** ⚠⚠ **The one actionable item remains the 5-share MCD trim, BLOCKED BY A RULEBOOK CONFLICT rather than skipped. And the weekly review now has four sessions of runway before the challenge crosses into 2027 unreviewed since 12/11.**
