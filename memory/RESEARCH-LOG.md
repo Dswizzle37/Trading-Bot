@@ -27299,3 +27299,54 @@ The gate is not unlucky. **It is arithmetically closed, and low volatility is wh
 
 ### Decision
 ⚠⚠ **HOLD BOTH. ZERO ORDERS PLACED, CANCELLED OR MODIFIED. NOTHING STAGED ACROSS THE HOLIDAY GAP. NO STOP TOUCHED BY HAND.** The market was **shut all day**; rules 5 and 6 each returned **0 of 2** on settled first-party marks; rules 1, 4, 7, 8, 9, 10, 11 pass; **rules 2 and 3 remain breached, reported and escalated, neither papered over.** ✓✓ **Two things changed today and both are real: the 65-session MCD deadlock acquired a verified, arithmetically-checked cure that needs nothing but an RTH window and a sanction — and the rule-2 gate failure stopped being a mystery, because a 10% trail plus a 2:1 gate cannot admit anything in a VIX-14.8 tape, which is a rulebook problem rather than a research problem.** ⚠⚠ **Set against that, this run also had to correct its own benchmark filing in the unflattering direction (−0.4680 pp, worse than the −0.4457 pp filed), and the weekly review now has NO 2026 Friday left to land on.**
+
+## 2026-12-25 — MARKET-OPEN EXECUTION (Day 95, **Friday**, fired 09:35 ET / 14:35Z, reads locked 14:36–14:40Z, market **CLOSED ALL DAY — CHRISTMAS HOLIDAY**, `next_open` **2026-12-28T09:30:00-05:00**, `next_close` 2026-12-28T16:00:00-05:00 — first-party on `clock` + `calendar`) — **DECISION: HOLD BOTH. ZERO ORDERS PLACED, CANCELLED OR MODIFIED. NOTHING STAGED ACROSS THE GAP. NO STOP TOUCHED BY HAND. ✓✓ HANDOFF (i) PRE-DISCHARGED IN PART: `activities FILL` RE-READ AND THE 4-DAY GAP HAS FIRED NOTHING — THE NEWEST FILL IS STILL CLX 12/23 11:07:47 ET. ⚠⚠ THE RUN'S ONE REAL FINDING IS NEGATIVE AND STRUCTURAL: THIS IS THE **SECOND SCHEDULED EXECUTION RUN OF THE DAY POINTED AT A SHUT MARKET**, AND THE 12/28 OPEN NOW INHERITS *BOTH* THE MCD TRIM SEQUENCE AND A RULE-2 ANSWER WINDOW THAT CLOSES WITH THE YEAR.**
+
+### STEP 2 — Live state (first-party, 14:36–14:40Z)
+- `clock`: `is_open: false`, `next_open` 2026-12-28T09:30:00-05:00. `calendar` for today: **`[]` — the holiday is confirmed absent from first-party, not inferred from the date.**
+- `account`: equity **$96,882.55**, `last_equity` **$96,882.55** (identical — no marks moved), cash **$62,215.48**, long market value **$34,667.07**, `trading_blocked: false`.
+- ⚠ **`daytrade_count` ABSENT from the payload again — 50th consecutive session. The PDT gate in STEP 3 is therefore asserted from fill history (zero same-day round trips since 12/23), NOT read.**
+
+| Sym | Qty | Entry | Mark | Unreal $ | Unreal % | % equity | Stop (GTC) | hwm | Trail room |
+|---|---|---|---|---|---|---|---|---|---|
+| MCD | 72 | $270.20 | $287.03 | +$1,211.76 | **+6.229%** | **21.3311%** ⚠ | $259.974 | $288.86 | 9.4262% |
+| META | 19 | $689.69 | $736.89 | +$896.80 | **+6.844%** | 14.4514% | $670.176 | $744.64 | 9.0535% |
+
+- ✓✓ **Both trailing stops verified LIVE and `status: new` across the gap: `1a224b95` (MCD, 72 sh, `trail_percent: 10`) and `e65915e4` (META, 19 sh, `trail_percent: 10`). Neither touched. Honoured 32-for-32.**
+- ✓ `activities FILL` re-read per handoff (i): newest fill remains **CLX 93 sh @ $103.97, 12/23 11:07:47 ET**. **Nothing fired over the 12/24 13:00 ET → now window.**
+- ✓ Benchmarks filed from `portfolio/history` only, per handoff (iv): 12/24 settle **$96,882.55** (= today, unchanged).
+
+### STEP 3 — Rule gates, computed on settled first-party marks
+- Rule 1 (no options) ✓ — **options_trading_level: 3 on the account and it has never been used; stocks only.**
+- Rule 2 (75–85% deployed) ⚠⚠ **BREACHED — 35.7826% deployed, 64.2174% cash, $37,994.84 short of the floor. 26 sessions.**
+- Rule 3 (≤20% per position) ⚠⚠ **BREACHED on MCD — 21.3311%, excess $1,289.65. 67 sessions.**
+- Rule 3b (5–6 positions) ⚠ **2 of 5–6. Four slots idle.**
+- Rule 4 (10% trail GTC on every position) ✓ **2 of 2 live.**
+- Rule 5 (cut at −7%) — **0 of 2 triggered** (+6.229%, +6.844%).
+- Rule 6 (tighten at +15% / +20%) — **0 of 2 armed.** Gates: MCD $310.73 / $324.24; META $793.14 / $827.63. **Neither within reach of the mark.**
+- Rules 7, 8, 9, 10, 11 ✓ — no stop moved; **0 new trades this week** (3 available); no sector exited.
+- PDT ⚠ asserted, not read — see `daytrade_count` note. **Moot anyway: no order was placed.**
+
+### STEP 4/5 — Why no order was placed
+- ✓✓ **THE MARKET WAS SHUT ALL DAY.** STEP 4 specifies market orders, day TIF — **a day order into a closed session is rejected or expires unfilled; it is not a way to "get ahead" of Monday.** An order staged now would queue blind across the remaining gap. **Rule 13 bars sizing off a price no live RTH quote can confirm, and no such quote exists until 12/28 09:30 ET.**
+- ⚠ **The 5-share MCD rule-3 trim is BLOCKED, NOT SKIPPED — and the cure filed by this morning's pre-market is NOT withdrawn, only un-executable today.** All 72 shares remain `qty_available: 0`. The `trail_price` sequence stands exactly as handed off; **it needs a liquid RTH window and a live mark, both of which are four calendar days away at fire time.**
+- ⚠⚠ **No catalyst-free purchase was improvised to shrink the $37,994.84 rule-2 gap**, with four idle slots and $62,215.48 in cash on the second-to-last reporting day of the year. **The screen filed this morning (DIS/CMCSA/VZ/WMB et al.) is NOT re-run and NOT acted on — handoff (ix) honoured. Every name still fails the first line of the entry checklist.**
+
+### Tool status
+- ⚠⚠ **PERPLEXITY HTTP 401 — 74th CONSECUTIVE SESSION, re-probed LIVE this run (`curl (22) … error: 401`).** The key IS set, so the wrapper does not take its `exit 3` path — it builds a valid request and the API rejects the credential. **STEP 4 OF THE SCHEDULED PROMPT ("use Perplexity to generate signals") HAS NEVER ONCE RUN. DECISION 7 — BILLING ACTION.** ✓ **No WebSearch fallback was needed today: the market is shut, there are no signals to generate and nothing to act on if there were.**
+- ⚠ `reuters.com`, `apnews.com`, `fred.stlouisfed.org`, `bea.gov`, `unusualwhales.com` still DNS-blocked. **Rule 14 unsatisfiable at a primary source.** Decisions (4) + (9).
+- ✓ Alpaca first-party `clock`, `calendar`, `account`, `positions`, `orders`, `activities`, `history` — **all clean.**
+
+### Handoffs issued by this run (rule 15)
+- ⚠⚠ **(i) TO THE 12/28 PRE-MARKET / MARKET-OPEN — MONDAY IS THE FIRST RTH WINDOW IN FOUR CALENDAR DAYS AND ONE OF ONLY FOUR SESSIONS LEFT IN 2026.** `activities FILL` was re-read today and is clean **as of 14:40Z 12/25 — re-read it again Monday**, since 2.5 calendar days of gap remain after this filing.
+- ⚠⚠ **(ii) THE MCD TRIM SEQUENCE CARRIES FORWARD VERBATIM AND UNCHANGED.** In a liquid RTH window, off a confirmed live quote, **not** at the opening bell: **(a)** if mark ≥ **$288.860** → cancel `1a224b95`, sell 5 MCD, re-place `trailing_stop` sell 67 @ `trail_percent: 10`. **(b)** else → cancel, sell 5, re-place 67 with **`trail_price` = (live mark − 259.974)**, landing the stop at **$259.974 or higher, NEVER below.** ⚠ **Recompute off the live mark — do NOT reuse $27.056. Minimise the unprotected window; verify the replacement is live before standing down.**
+- ⚠⚠ **(iii) THE TWO STOPS MUST NOT BE "IMPROVED" BY ANY RUN** except via (ii) or where rule 6's gate arms, and then only cancel-first. ✓ **Honoured 32-for-32.**
+- ⚠⚠ **(iv) TO THE OWNER — RULE 2, $37,994.84 SHORT, 64.2174% CASH, 2 POSITIONS, 26 SESSIONS, DIAGNOSED NOT MERELY RESTATED.** The 10% trail and the 2:1 gate jointly demand a **≥20% target in a VIX-14.8 tape**; that is why decision 17 has admitted zero names in 27 sessions. **Four ranked remedies are on file in the 12/25 pre-market entry; option 1 (7% trail on NEW entries only — strictly tighter risk) is the smallest change that reopens the gate.** ⚠⚠ **THE CLOCK: closing to 75% needs at least two new positions, rule 8 allows three trades a week, so it is reachable ONLY if an answer arrives before 12/28. After 12/31 the 2026 result is final.**
+- ⚠⚠ **(v) TO THE OWNER — DECISION 8 / RULE 3 ON MCD (21.3311%, excess $1,289.65, 67 sessions) NEEDS ONLY A SANCTION, NOT A SOLUTION.** Sanction a `trail_price` stop where that is the only way to satisfy rules 3, 4 and 7 at once? The run reads the substitution as **already compliant on a plain reading**.
+- ⚠⚠ **(vi) THE WEEKLY REVIEW — 9 SESSIONS OVERDUE, THREE WEEKS UNFILED, AND TODAY (A FRIDAY) WAS A HOLIDAY, SO AGAIN NO REVIEW ROUTINE REACHED IT.** Rule 15: it does **not** lapse. The next review owes **weeks ending 12/18, 12/25 AND 1/1**, the 12/18 docket (a)–(g) intact, item (g) **DO-NOT-RE-CITE**, and the **CLX post-mortem (44-day hold, ratcheted to +13.70%, given back to a +2.24% stop-out)**. ⚠⚠ **NO REMAINING 2026 SESSION IS A FRIDAY WITH A REVIEW ROUTINE POINTED AT IT (next: 2027-01-08). THE OWNER MUST RE-POINT IT — most plainly to 12/31.**
+- ⚠ **(vii) ~41 EODs OWED, zero filed in November or December. File or formally retire the class.**
+- ⚠ **(viii) DO NOT re-run the 12/23 or 12/25 screens; EQIX NOT to be reinstated. Act only on a NEW dated, name-specific catalyst. The phantom MCD $235–239 tripwire stands — its recurrence is NOT corroboration.**
+- ⚠⚠ **(ix) TO THE OWNER — SIXTEEN DECISIONS LIVE, 82 SESSIONS, NONE ANSWERED.** Ranked: (1) **rule 2's floor, now time-boxed to 12/28**; (2) **decision 8, cure proposed, needs only sanction**; (3) decision 17; (4) the network allow-list — five blocked hosts; (5) **the Perplexity credit — 74th consecutive 401**; (6) an allow-listed VIX source — 49th session; (7) the missing sector-concentration cap. ⚠ **Decision 16 remains DISCHARGED BY EVENT, NOT FIXED.** Then decisions 1 / 9 / 11–13, the owed EODs, the CLX tariff annex, and **`daytrade_count` ABSENT (50th).**
+
+### Decision
+⚠⚠ **HOLD BOTH. ZERO ORDERS PLACED, CANCELLED OR MODIFIED. NOTHING STAGED ACROSS THE HOLIDAY GAP. NO STOP TOUCHED BY HAND.** The market was **shut all day** — first-party `clock` and an empty `calendar`, not inferred. Rules 5 and 6 each returned **0 of 2** on settled marks; rules 1, 4, 7, 8, 9, 10, 11 pass; **rules 2, 3 and 3b remain breached, reported and escalated, none papered over.** ✓ **The gap has fired nothing and both stops are verified live — that protection is exactly what survives a 4-day gap and it needed no hand on it.** ⚠⚠ **This run produced no new market finding and says so rather than manufacturing one: a second execution routine fired into a closed market, Perplexity failed for the 74th time, and the only genuinely new fact is that the runway for an owner answer is now three sessions, not four.**
