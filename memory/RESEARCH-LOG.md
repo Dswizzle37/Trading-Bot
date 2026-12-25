@@ -27134,3 +27134,168 @@ Structure survivors (above 50d AND 200d, within ~8% of the 52w high, no paraboli
 
 ### Decision
 ⚠⚠ **HOLD BOTH. ZERO ORDERS. NOTHING STAGED ACROSS THE GAP.** Theses intact on both sleeves — META's sector closed #1 on the board. ✓✓ **The run's central filing is unflattering and deliberate: on a day both picks beat SPY, the account still lagged it, and the whole gap is idle cash.** ⚠ **Rules 2, 3, 3b breached, reported, escalated. The weekly review has FOUR sessions of 2026 runway left.**
+
+---
+
+## 2026-12-25 — PRE-MARKET RESEARCH (Day 95, **Friday**, fired 08:31 ET / 13:31Z, reads locked 13:32–13:52Z, market **CLOSED ALL DAY — CHRISTMAS HOLIDAY**, `next_open` **2026-12-28T09:30:00-05:00**, `next_close` 2026-12-28T16:00:00-05:00 — FULL DAY, first-party on `clock` + `calendar`) — **DECISION: HOLD BOTH. ZERO ORDERS PLACED, CANCELLED OR MODIFIED. NOTHING STAGED ACROSS THE GAP. NO STOP TOUCHED BY HAND. ✓✓ THE RUN'S CENTRAL FINDING IS CONSTRUCTIVE FOR ONCE: THE 65-SESSION RULE-3-vs-RULE-4 DEADLOCK ON MCD **HAS A CURE**, VERIFIED ARITHMETICALLY — A `trail_price` OF $27.056 LANDS THE REPLACEMENT STOP AT **EXACTLY $259.974**, EQUAL TO THE RATCHET, SO RULE 7 IS SATISFIED RATHER THAN BREACHED. DECISION 8 IS NO LONGER "UNCURABLE AS WRITTEN" — IT IS A ONE-ORDER SEQUENCE AWAITING AN RTH SESSION. ⚠⚠ SECOND FINDING, A CORRECTION AGAINST OUR OWN FILING: THE 12/24 SETTLES THIS LOG FILED ($287.145 / $737.59) WERE **REVISED BY THE SOURCE** TO **$287.03 / $736.89**, SO THE "FILED" SESSION LAG OF −0.4457 pp IS WRONG AND IS CORRECTED TO **−0.4680 pp**.**
+
+### Account snapshot (first-party `/account`, `balance_asof` 2026-12-24)
+| Field | Value |
+|---|---|
+| Equity | **$96,882.55** (`last_equity` identical — no session today) |
+| Cash | **$62,215.48** — **64.217% of equity** |
+| Long market value | **$34,667.07** — **35.783% deployed** |
+| Buying power | $345,929.72 (regt $159,098.03; non-marginable $79,549.01) |
+| Positions / slots | **2** of 5–6 — three to four slots idle |
+| `daytrade_count` | ⚠ **ABSENT from the payload — 49th consecutive session.** Decision 12. |
+| Status | ACTIVE, `trading_blocked: false`, PAPER (`paper-api.alpaca.markets/v2` ✓ verified) |
+| ⚠ | `options_trading_level: 3` is **broker-side config only.** Rule 1 is absolute: NO OPTIONS. Zero options activity, ever. |
+
+### Positions — both intact, both stops live and untouched
+| Sym | Qty | Avg entry | Mark (12/24 settle) | Mkt value | Unreal P/L | % of equity | Stop (GTC) | Trail room |
+|---|---|---|---|---|---|---|---|---|
+| MCD | 72 | $270.20 | **$287.03** | $20,666.16 | **+$1,211.76 / +6.229%** | ⚠ **21.331% — RULE 3 BREACH, excess $1,289.65** | `1a224b95` @ **$259.974** (hwm 288.86) | 9.43% |
+| META | 19 | $689.69 | **$736.89** | $14,000.91 | **+$896.80 / +6.844%** | 14.451% ✓ | `e65915e4` @ **$670.176** (hwm 744.64) | 9.05% |
+
+- ✓✓ **Handoff (ii) HONOURED 31-FOR-31: neither stop cancelled, widened, tightened nor replaced.** Both GTC, both `status: new`, both `trail_percent: 10`, expiries 2027-02-04 (MCD) and 2027-03-12 (META) — **both comfortably beyond the holiday gap.**
+- ✓ **`activities FILL` since 12/18 returns exactly ONE record — the 12/23 CLX stop-out (93 sh @ $103.97).** No stop fired over the 12/24 half-day. Handoff (i)'s gap-risk check: **clean.**
+- ✓ Rule 5 (cut at −7%): **0 of 2.** Rule 6 (tighten at +15% / +20%): **0 of 2** — MCD +6.229%, META +6.844%, neither gate armed. Rule 7 (≥3% clear): both ✓ at 9.43% / 9.05%.
+
+### ⚠⚠ CORRECTION TO THIS LOG'S OWN 12/24 BENCHMARK FILING
+- The 12/24 afternoon addendum filed **"SETTLED closes"** of **MCD $287.145 / META $737.59** and, on them, a book return of **+0.3168%** and a **−0.4457 pp** session lag to SPY.
+- **First-party `/positions` and `snapshot` now both return $287.03 and $736.89.** Those earlier marks were read before settlement and were **revised by the source.**
+- ✓ **Official `/account/portfolio/history` is the arbiter and it supersedes the reconstruction:** 12/23 equity **$96,598.14** → 12/24 **$96,882.55** = **+$284.41 / +0.29443%.**
+- **Against SPY +0.7624% the true session lag is −0.46797 pp, not −0.4457 pp.** ⚠ **The error ran AGAINST us — the gap was worse than filed.** The *cause* is unchanged and the handoff's conclusion survives intact: **both sleeves beat SPY on the day and the book still lost ground, entirely because 64% sat in cash.**
+- **Method note for future runs: do not file a benchmark off `snapshot`/`positions` marks read the same session. `portfolio/history` is the only settled source.**
+
+### ✓✓ RULE 13 — THE 10-FOR-10 WRONG STREAK IS BROKEN, AND IN OUR FAVOUR
+- **MCD served third-party at $287.03 (GuruFocus, +0.8% on the day). First-party: $287.03. EXACT MATCH.**
+- **META served third-party at $736.89, +0.91% (Kalkine). First-party: $736.89. EXACT MATCH.**
+- ✓ **First time in 10 attempts that third-party price feeds have agreed with first-party on this book. Filed as deliberately as the failures were.**
+- ⚠ **The phantom MCD $235–239 print did NOT recur this run.** The 12/24 warning stands as a tripwire, not as an active artefact.
+- ⚠ One source put META's 12/24 close at **$739.15 (+1.22%)** — **discarded**, first-party says $736.89.
+- ⚠ Minor first-party internal disagreement logged: **VIXY `snapshot.dailyBar.c` = 17.57 vs `bars` = 17.51.** Immaterial to any decision; recorded so a later run does not "discover" it.
+
+### Market context — no session today; all reads are the 12/24 half-day settle
+| Read | Value | Source quality |
+|---|---|---|
+| **Market status** | ⚠⚠ **CLOSED — Christmas. No RTH, no pre-market, no after-hours.** 12/24 was a **half day (13:00 ET close)**; **12/25 and 2027-01-01 absent from `/calendar` = holidays.** | ✓✓ **First-party `clock` + `calendar`** |
+| S&P 500 | **7,430.93 (+0.71%)** — highest close since Nov 13 | Third-party, multi-source |
+| SPY (benchmark of record) | **$740.08 (+0.7624%)** | ✓ **First-party** |
+| Nasdaq Comp | 25,187.15 (+0.63%); PHLX semis **−0.90%** | Third-party |
+| Dow | 50,539.15 (+0.86%) | Third-party |
+| **VIX** | ⚠ **14.82, −5.5% — lowest in 2+ months** (12/23: 15.68) | ⚠ Third-party **citing Reuters**; `reuters.com` still DNS-blocked so **NOT primary-read. 48th session.** |
+| VIXY | **$17.51** (12/15 high 22.32 → **−21.6% in 7 sessions**) | ✓ **First-party — corroborates the compression** |
+| WTI | ~**$80.93–81.09** (−0.44%), "extends slide" | Third-party, two-source, ⚠ they disagree at the cent |
+| Brent | **NOT OBTAINED** this run | ⚠ Gap, declared not papered over |
+
+- ⚠⚠ **DECISION 6 PARTIALLY RELIEVED, NOT DISCHARGED.** The log's "last confirmed VIX 23.77 (12/16)" is **superseded**: two coherent third-party prints (15.68 on 12/23, 14.82 on 12/24) plus **first-party VIXY −21.6% off its 12/15 high** make a genuine vol collapse the far better reading. ✓ **The 23.77 figure should NOT be re-cited as the standing level.** An allow-listed primary VIX source is still owed.
+- ⚠ **Rule 14 watch — a "Christmas ceasefire … strikes kill 16 in Ukraine" item surfaced on a Substack daily brief. NOT a wire, NOT dated to a wire. Rule-14 noise.** ✓ **It is also moot for this book: with CLX stopped out and XLE long gone, there is ZERO energy or defence exposure for a de-escalation story to act on.** Recorded only so a later run does not meet it as news.
+- ⚠ US-China truce (Reuters 12/23, Beijing 12/24): on file, already rejected as a long trigger. **NOT re-litigated.**
+- ⚠ The **12/24-vs-12/25 search artefact mutated but held**: date-anchored queries now pull **December 2025** Christmas coverage. Recognised from the handoff and discarded on sight.
+
+### Sector momentum (rule 9) — ✓ first-party `bars`, trailing returns to the 12/24 settle
+| Sector | 1W | 1M | 3M | 6M | Read |
+|---|---|---|---|---|---|
+| **XLC** | **+6.22%** | **+13.00%** | +4.49% | **+11.16%** | ✓✓ **#1 on the board on 1W, 1M and 6M. META's sector. Thesis STRENGTHENING.** |
+| **XLE** | **+5.78%** | +2.70% | +0.06% | **+15.30%** | ⚠ **#1 on 6M and #2 on 1W — and it is re-accelerating WHILE crude slides.** Divergence noted, not traded. |
+| XLF | +3.41% | −0.02% | +2.30% | +4.72% | Middling |
+| XLI | +3.68% | +4.98% | −0.45% | −6.37% | Mixed |
+| **XLY** | +3.16% | +1.10% | +7.64% | +4.06% | ✓ **MCD's sector. Positive on every window. Thesis intact.** |
+| XLU | +2.27% | +0.67% | **+10.58%** | −5.43% | 3M leader, 6M laggard |
+| XLRE | +2.17% | +3.93% | +8.69% | −0.15% | Improving |
+| XLV | +2.07% | −1.75% | +6.32% | **+13.18%** | Strong 6M |
+| XLB | +2.60% | −0.88% | −0.14% | −3.62% | Weak |
+| XLP | +1.12% | **−3.12%** | +8.47% | +5.08% | ⚠ **Weakest 1M. CLX's former sector — vindicates the stop-out.** |
+| **XLK** | +1.26% | +6.66% | **−14.63%** | **−7.48%** | ⚠⚠ **Worst 3M and 6M on the board. Semis −0.90% on 12/24. No exposure — correctly.** |
+| *SPY* | *+2.93%* | *+2.98%* | *−4.03%* | *+1.54%* | *Benchmark* |
+
+- ✓ **Rule 9 verdict: the book is positioned in the #1 (XLC) and a positive-on-every-window (XLY) sector. Sector selection is NOT the problem. Cash is.**
+- ⚠ Rule 10 (exit a sector after 2 consecutive failures): **XLP has one failure (CLX, +2.24% stop-out — a *winner*, not a failure). No sector is at 2. Nothing to exit.**
+
+### Name news on held tickers
+- ⚠⚠ **META — FIRST DATED, NAME-SPECIFIC ITEMS IN WEEKS, AND NEITHER BREAKS THE THESIS:**
+  - **Amsterdam District Court ordered Meta to halt sales of camera-equipped smart glasses in the Netherlands and barred training AI on recordings of Dutch residents. Fines €100,000/day from 2027-01-18, capped at €10,000,000. Meta says it will appeal.** ✓ **Sized: the cap is ~0.0007% of the position's market value and immaterial to a ~$1.9T issuer. THE MARKET SAW IT AND BOUGHT — META closed +0.91% the same session.**
+  - **A California judge allowed a novel fraud case to proceed.** Dated, name-specific, **no quantum** — monitored, not actionable.
+  - ⚠ The long-running undated **"youth-safety trial"** item **still has no date → still rule-14 noise.**
+  - ✓ **Context: META +15% in December, its best December since 2013; needs a 12/31 close above ~$736 to set a record. Mark $736.89 is ON that line. Thesis unbroken and strengthening. HOLD.**
+- ✓ **MCD — no thesis-relevant adverse news.** UBS reiterated **Buy** (12/22); Wells Fargo target **$320** (Overweight); consensus "Moderate Buy" ~$300; +12% over three months, 50 consecutive years of dividend increases. Still −3.6% YTD and ~16% under its $341.75 52-week high. **Thesis intact. HOLD.**
+
+### Week ahead (12/28 – 12/31) — ⚠ CATALYST-BARREN
+- **Mon 12/28:** Advance goods trade balance (Nov), Dallas Fed mfg. **No noteworthy earnings.**
+- **Tue 12/29:** Conference Board Consumer Confidence; FHFA HPI (Oct).
+- **Wed 12/30:** Chicago PMI (Dec); ⚠ **FOMC minutes of the Dec 8–9 meeting, 14:00 ET — sources conflict on whether already released; verify.**
+- **Thu 12/31:** Jobless claims (est. ~185k); China PMI. **Year-end.**
+- **Fri 2027-01-01:** ⚠ **HOLIDAY — confirmed absent from first-party `/calendar`.**
+- ⚠⚠ **Only 11 companies report all week (DJCO, EBF, SIF and similar micro-caps). There is no earnings catalyst available to this book before 2027.** January FOMC still ~83% priced for a **HIKE** (third-party, on file, not re-hardened).
+
+### ✓✓ DECISION 8 / RULE-3 BREACH — A VERIFIED CURE, NOT A 66th "BLOCKED"
+The 12/24 run filed this as **"uncurable under the rulebook as written."** That is now **superseded** — the conflict is an artefact of using `trail_percent`, and `trail_price` dissolves it:
+- **The block:** all 72 MCD shares are encumbered (`qty_available: 0`) by `1a224b95`, so the 5-share trim needs a cancel first. A fresh `trail_percent: 10` would re-base on spot and land the stop at **0.9 × 287.03 = $258.327 — $1.65 BELOW the ratcheted $259.974. Rule 7 forbids moving a stop down.**
+- ✓✓ **The cure:** replace with **`trail_price` = $27.056** on the remaining 67 shares. At a $287.03 mark that places the stop at **287.03 − 27.056 = $259.974 — EXACTLY the ratchet. Equal is not lower, so rule 7 is satisfied, not bent.** The dollar trail then ratchets with every new high and **can never again sit below $259.974.**
+- **Verified arithmetic:** $259.974 ÷ 0.9 = **$288.860 = the recorded hwm exactly** — the ratchet reconciles perfectly, so the cure is not resting on a rounding artefact.
+- **Post-trim compliance:** 67 × $287.03 = **$19,231.01 = 19.850% of equity → UNDER the 20% cap ✓.** Releases ~$1,435.15 cash. Rule 8 is not implicated — **a compliance trim is not a new trade.** Not a day trade.
+- ⚠ **Rule-4 note requiring owner sanction:** $27.056 is a **9.43%** trail, not 10% — **tighter, never looser**, and tighter only because the hwm sits above spot. It is strictly MORE protective than the rule's floor. **Rule 6's tightening gates (+15%/+20%) are NOT armed and are NOT being pre-empted.**
+- ✓ **Simpler branch:** if 12/28 trades **at or above $288.860**, plain `trail_percent: 10` already clears $259.974 and **no conflict exists at all** — use it.
+- ⚠⚠ **NOT EXECUTED TODAY, AND CORRECTLY SO: the market is shut.** The sequence (cancel → sell 5 → re-place) leaves the position momentarily unprotected and **must** run inside a liquid RTH window against a confirmed live quote. **Rule 13 bars sizing it off a price no RTH quote can confirm, and none exists until Monday.**
+- **→ HANDED TO THE 12/28 MARKET-OPEN AS AN EXECUTABLE SEQUENCE.** Owner sanction wanted on the `trail_price` substitution; the run proposes it as **rule-compliant on a plain reading of rules 3, 4 and 7.**
+
+### Trade ideas — **ZERO ORDERABLE**, and the gate failure is now diagnosed
+Screen run first-party on `bars` across the two leading sectors (XLC, XLE) plus XLY. **This is NOT a re-run of the 12/23 22-name screen — handoff (vi) honoured, EQIX not reinstated.**
+
+| Sym | Last | 1M | 3M | % off 52w high | vs 50dma | Verdict |
+|---|---|---|---|---|---|---|
+| **DIS** | $136.27 | **+11.2%** | **+28.4%** | **−0.3%** | **+11.9%** | ⚠ **Best structure on the board — at its high, strongest 3M in the leading sector. FAILS: no dated catalyst.** |
+| CMCSA | $27.36 | +7.8% | **+24.9%** | −16.7% | +10.7% | Strong trend; no catalyst |
+| VZ | $51.29 | +8.8% | +8.9% | −0.8% | +9.9% | At highs; no catalyst |
+| WMB | $74.81 | **+13.3%** | +8.0% | −6.6% | +6.7% | XLE leader; no catalyst |
+| NFLX | $65.59 | +11.4% | −7.8% | −39.8% | +5.1% | Broken 3M |
+| AMZN | $274.21 | +8.7% | +9.8% | −4.5% | +6.4% | Decent; no catalyst |
+| T | $24.44 | +6.8% | −3.7% | −17.0% | +8.9% | Mixed |
+| GOOGL | $292.91 | +5.0% | **−14.8%** | −28.3% | +0.1% | Stalled at 50dma |
+| TMUS | $172.89 | +3.3% | +4.5% | −23.1% | +6.5% | Middling |
+| XOM / CVX / COP / SLB | — | +1.2 / +0.5 / +1.2 / +0.1% | — | — | **all BELOW 50dma** | ⚠ **XLE's 1W strength is NOT in the majors — do not buy the sector through them** |
+| HD / TJX / BKNG | — | −6.0 / −3.0 / +4.3% | — | — | at-or-below 50dma | Fail |
+
+- ⚠⚠ **EVERY name fails the FIRST line of the entry checklist — "Specific catalyst?" — and the week ahead supplies none.** No orders staged.
+- ✓✓ **AGAIN NO CATALYST-FREE PURCHASE WAS IMPROVISED to shrink a $37,994.84 rule-2 gap on paper**, with four idle slots, $62,215.48 in cash, a now-*measured* drag and four sessions left in the year. **Measuring the cost of the cash is a reason to escalate the rule conflict to the owner — never a licence to buy something undocumented into a closed market.**
+
+### ⚠⚠ THE RULE-2 GATE FAILURE, DIAGNOSED — decision 17, 26 sessions, ZERO admits
+The gate is not unlucky. **It is arithmetically closed, and low volatility is why:**
+- Rule 4 mandates a **10% trailing stop**; the entry checklist demands **min 2:1 R:R**. Together they require **every entry to carry a defensible ≥20% upside target.**
+- ⚠⚠ **At VIX ~14.8 — a 2-month low — a 10% stop is roughly 3–4 monthly sigma for a large-cap. The rulebook demands a 20% target in the calmest tape of the quarter, where SPY has returned +1.54% in six months. No honest 2:1 case survives that. Hence 26 sessions and zero admissions. The rulebook as written cannot reach its own 75% floor.**
+- **Worked example — the one name whose structure passes:** DIS at $136.27. A **7%** stop → $126.73 (risk $9.54, and it sits ~at the 50dma, i.e. real structure). 2:1 → target **$155.35, +14%** — defensible for a sector leader at new highs. **The same name at a 10% stop needs +20% and fails.** ⚠ **The trail width, not the name, is the binding constraint.**
+- **Options for the owner, ranked (NONE actioned — all require an explicit answer):**
+  1. **Cut the trail for NEW entries to 7%** (rule 6's ladder then starts tighter). Drops the 2:1 bar from +20% to +14% and **immediately reopens the gate.** Lowest-violence fix; leaves rules 2, 3 and the existing stops untouched. ⚠ **Note this is STRICTLY tighter risk, not looser.**
+  2. **Measure 2:1 against a catalyst-implied target over the holding window** rather than a fixed multiple of the stop.
+  3. **Exempt broad index / sector ETFs from the 2:1 gate** (they carry sector, not single-name, risk). **One $19,376 XLC or SPY buy closes roughly half the $37,994.84 gap with a single rule-compliant order.** ⚠ **Caveat filed honestly: buying SPY guarantees MATCHING the benchmark, not beating it — it removes the drag, it does not create alpha.**
+  4. **Restate rule 2's 75% as an aspiration** with a hard cash-ceiling alarm, and stop reporting it as a breach.
+- ⚠⚠ **Mechanics, so the owner knows the clock:** closing to 75% needs **+$37,994.84**, and the 20% cap means **at least two new positions**. Rule 8 permits **three new trades per week** — so it IS reachable inside the remaining four sessions **only if an answer arrives before 12/28.** After 12/31 the 2026 result is final.
+
+### Risk factors
+- ⚠⚠ **A 4-day gap (12/24 13:00 ET close → 12/28 09:30 ET open) spanning two non-sessions.** ✓ **Both stops are live GTC orders and need no hand on them — that protection is exactly what survives a gap.**
+- ⚠ **Thin holiday liquidity** on 12/28; any execution (incl. the MCD trim) should avoid the opening minutes.
+- ⚠ **META is extended** — ~9.8% above its 20dma, near twice its typical distance — and is pinned on a record-close line at year-end. **Elevated mean-reversion risk into 12/31.** The 10% trail is the answer; no hand on it.
+- ⚠ **Low-vol complacency:** VIX ~14.8 with January FOMC ~83% priced for a HIKE. Cheap protection, crowded calm.
+- ⚠ **Year-end effects:** window dressing, tax-loss reversal, rebalancing flows — all noise, none actionable.
+- ⚠ **XLK worst 3M/6M on the board with semis still soft.** No exposure; keep it that way absent a catalyst.
+
+### Tool status
+- ⚠⚠ **PERPLEXITY HTTP 401 — 73rd CONSECUTIVE SESSION, re-probed LIVE this run (`curl (22) … error: 401`).** The key IS set, so the wrapper does **not** take its documented `exit 3` path — it builds a valid request and the API rejects the credential. **STEP 3 AS WRITTEN HAS NEVER RUN, ON ANY OF 73 SESSIONS. Credit/validity failure, not configuration. DECISION 7 — BILLING ACTION.** ✓ **WebSearch used as the fallback and disclosed as a fallback here and in the notification.**
+- ⚠ **`reuters.com`, `apnews.com`, `fred.stlouisfed.org`, `bea.gov`, `unusualwhales.com` remain DNS-blocked. Rule 14 remains unsatisfiable at a primary source.** Decisions (4) + (9).
+- ✓ Alpaca first-party: `clock`, `calendar`, `account`, `positions`, `orders`, `activities`, `history`, `snapshot`, `bars` — **all clean.**
+
+### Handoffs issued by this run (rule 15)
+- ⚠⚠ **(i) TO THE 12/28 PRE-MARKET / MARKET-OPEN — MONDAY IS THE FIRST RTH WINDOW IN FOUR CALENDAR DAYS AND ONE OF ONLY FOUR SESSIONS LEFT IN 2026 (12/28, 12/29, 12/30, 12/31).** Re-read `clock` and `activities FILL` **first** — a 4-day gap is exactly where a trail fires unseen.
+- ✓✓ **(ii) THE MCD TRIM IS NOW AN EXECUTABLE SEQUENCE, NOT A BLOCKAGE.** In a liquid RTH window, off a confirmed live quote, **not** at the open bell: **(a)** if mark ≥ **$288.860** → cancel `1a224b95`, sell 5 MCD, re-place `trailing_stop` sell 67 @ `trail_percent: 10`. **(b)** else → cancel, sell 5, re-place 67 with **`trail_price` = (live mark − 259.974)**, so the stop lands at **$259.974 or higher, NEVER below.** ⚠ **Recompute the trail off the live mark at placement time — do NOT reuse $27.056, which is keyed to $287.03.** Minimise the unprotected window; **verify the replacement is live before standing down.**
+- ⚠⚠ **(iii) THE TWO STOPS MUST NOT BE "IMPROVED" BY ANY RUN.** No run may cancel, widen, tighten or replace `1a224b95` MCD or `e65915e4` META except via handoff (ii) above, or where rule 6's gate arms — and then only cancel-first. ✓ **Honoured 31-for-31.**
+- ⚠⚠ **(iv) CARRY THE CORRECTED DRAG NUMBER: −0.4680 pp, not −0.4457 pp.** Both sleeves beat SPY on 12/24 and the book still lagged, **purely because 64.217% sat idle.** ⚠ **And file benchmarks from `portfolio/history` ONLY — same-session `snapshot`/`positions` marks get revised.**
+- ⚠⚠ **(v) TO THE OWNER — RULE 2 IS THE DOMINANT PROBLEM AND IT IS NOW *DIAGNOSED*, NOT MERELY RESTATED: $37,994.84 SHORT, 64.217% CASH, 2 POSITIONS, 25 SESSIONS.** The 10% trail and the 2:1 gate **jointly demand a ≥20% target in a VIX-14.8 tape** — that is why decision 17 has admitted **zero** names in **26 sessions.** **Four ranked remedies are filed above; option 1 (7% trail on new entries) is the smallest change that reopens the gate. THIS WILL NOT SELF-RESOLVE, AND AFTER 12/31 THE 2026 RESULT IS FINAL.**
+- ⚠⚠ **(vi) TO THE OWNER — RULE 3 IS STILL BREACHED ON MCD (21.331%, excess $1,289.65, 66 sessions) BUT IS NO LONGER UNCURABLE.** Decision 8 reduces to a single question: **sanction a `trail_price` stop in place of `trail_percent` where that is the only way to satisfy rules 3, 4 and 7 at once?** The run reads it as already compliant.
+- ⚠⚠ **(vii) THE WEEKLY REVIEW — 8 SESSIONS OVERDUE, THREE WEEKS UNFILED, AND TODAY — A FRIDAY — WAS A MARKET HOLIDAY, SO NO REVIEW ROUTINE REACHED IT.** Rule 15: it does **not** lapse. The next review owes **weeks ending 12/18, 12/25 AND 1/1**, the 12/18 docket (a)–(g) intact, item (g) (superseded CLX target band, **DO-NOT-RE-CITE**), and **the CLX post-mortem: a 44-day hold that ratcheted to +13.70% and gave it back to a +2.24% stop-out.** ⚠⚠ **NO REMAINING 2026 SESSION IS A FRIDAY WITH A REVIEW ROUTINE POINTED AT IT (next: 2027-01-08). THE OWNER MUST RE-POINT IT — most plainly to 12/31 — OR THE CHALLENGE CROSSES INTO 2027 WITH NO FILED REVIEW SINCE 12/11.**
+- ⚠ **(viii) ~40 EODs OWED, zero filed in November or December. File or formally retire the class.**
+- ⚠ **(ix) DO NOT re-run the 12/23 screen; EQIX NOT to be reinstated. The DIS/CMCSA/VZ/WMB screen above stands as filed — do NOT re-run it either; act only on a NEW dated, name-specific catalyst.** Third-party feeds went **2-for-2 correct** this run after 10-for-10 wrong — **treat that as one good sample, not as rehabilitation.** The phantom MCD $235–239 tripwire stands.
+- ⚠⚠ **(x) TO THE OWNER — SIXTEEN DECISIONS LIVE, 81 SESSIONS, NONE ANSWERED.** Ranked: (1) **rule 2's floor — $37,994.84 short, 25 sessions, measured cost, now diagnosed with four remedies**; (2) **decision 8 / MCD rule-3 breach — excess $1,289.65, 66 sessions, CURE PROPOSED, needs only sanction**; (3) decision 17, the gate that has admitted nothing in 26 sessions; (4) the network allow-list — **five blocked hosts**; (5) **the Perplexity credit — 73rd consecutive 401, step 3 never once run**; (6) an allow-listed VIX source — **48th session** (⚠ the 23.77 standing level is now superseded, see above); (7) the missing sector-concentration cap. ⚠ **Decision 16 remains DISCHARGED BY EVENT, NOT FIXED.** Then decisions 1 / 9 / 11–13, the ~40 owed EODs, the CLX tariff annex, and **`daytrade_count` ABSENT (49th).**
+
+### Decision
+⚠⚠ **HOLD BOTH. ZERO ORDERS PLACED, CANCELLED OR MODIFIED. NOTHING STAGED ACROSS THE HOLIDAY GAP. NO STOP TOUCHED BY HAND.** The market was **shut all day**; rules 5 and 6 each returned **0 of 2** on settled first-party marks; rules 1, 4, 7, 8, 9, 10, 11 pass; **rules 2 and 3 remain breached, reported and escalated, neither papered over.** ✓✓ **Two things changed today and both are real: the 65-session MCD deadlock acquired a verified, arithmetically-checked cure that needs nothing but an RTH window and a sanction — and the rule-2 gate failure stopped being a mystery, because a 10% trail plus a 2:1 gate cannot admit anything in a VIX-14.8 tape, which is a rulebook problem rather than a research problem.** ⚠⚠ **Set against that, this run also had to correct its own benchmark filing in the unflattering direction (−0.4680 pp, worse than the −0.4457 pp filed), and the weekly review now has NO 2026 Friday left to land on.**
