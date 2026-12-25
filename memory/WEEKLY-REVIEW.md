@@ -2042,3 +2042,146 @@ Eighteenth full week, and a **FIVE-SESSION FULL WEEK** (12/14–12/18, every ses
 - ⚠ **(xii) TOOLING, NONE SELF-APPLIED (shared live-trading scripts; a review seat does not edit them unseen):** **(13) `perplexity.sh` quota — RANKED FIRST**; (1) `snapshot`'s IEX feed fault — convention now, not a code change, since `bars` defaults to `feed=sip`; (3) `perplexity.sh` 429 retry/backoff (moot while quota-blocked); (6) VIX has no first-party source — **vol proxies VIXY/UVXY used all week, 36th session**; (10) `daytrade_count`/`pattern_day_trader` absent from the paper `account` — **36th run**; (11) no `trades` subcommand; (15)/(16)/(17) blocked hosts — `sec.gov` (ranked with 13), `investing.com`, `tipranks.com`, `federalreserve.gov`, `cmegroup.com`, `tradingeconomics.com`, `fred.stlouisfed.org` and the rule-14 wires.
 - **All thirteen owner decisions carry forward into every subsequent run's notification until answered or withdrawn (rule 15). ⚠⚠ Fifty-two sessions, zero answered, and decisions 1 and 2 have now cost cash twice.**
 - **Persistence (rule 12): this review commits and pushes via `scripts/gitpush.sh` in this run.**
+
+## Week ending 2026-12-25
+
+Nineteenth full week, and a **FOUR-SESSION HOLIDAY WEEK** (12/21–12/23 full `open 09:30 / close 16:00`, **12/24 a HALF DAY `close 13:00`**, **12/25 CLOSED — Christmas, no `calendar` row**; all confirmed first-party on `/calendar` + `/clock`). ✓ **THE FIRST GREEN CLOSE IN NINE TRADES: CLX exited +$211.98 / +2.2415% on its own trailing stop, lifting lifetime win rate from 12.50% to 22.22% and the profit factor from 0.0538 to 0.0907.** ⚠ **But the book returned +0.3099% against SPY's +1.7652% — a −1.4553 pt lag — and the phase lead fell from +2.8931 pts to +1.5339, nearly halved in four sessions.** ⚠⚠ **THE ENTIRE LAG IS CASH: both surviving sleeves gained, every sector but XLP and XLK rose, and 64.2174% of the account sat idle. Rule 2's floor is breached at 35.7826%, $37,994.84 short — the phase's worst reading — and this is now the largest single line in the account's underperformance.** ✓ **Zero execution errors: no order was placed, cancelled, modified or staged by any run all week; the one exit was fired unaided by a GTC trail submitted 11/09; rule 7 holds 31-for-31.**
+
+✓ **CORRECTION TO A HANDOFF, FILED SO IT IS NOT PROPAGATED: the 12/25 midday scan's handoff (vi) states the weekly review is "10 SESSIONS OVERDUE, THREE WEEKS UNFILED" and owes weeks ending 12/18, 12/25 and 1/1. THAT IS WRONG.** The 12/18 review is filed and on `main` at commit **`1e213dc` (2026-12-18 21:41:38Z)**, 12/11 at `b00a8ef`, 12/04 at `3e16f54`. **This review therefore covers week ending 12/25 ONLY — there is no backlog to absorb under rule 15.** ✓ **Handoff (vi) also claimed "no remaining 2026 session is a Friday with a review routine pointed at it (next 2027-01-08)" — also wrong: the routine fired today, 2026-12-25, on schedule. No owner re-pointing is required for this class.**
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | **$96,583.23** (12/18 close, `sip`-struck, as filed) |
+| Ending portfolio | **$96,882.55** broker `account.equity`, `balance_asof` 2026-12-24 ✓ **matches the `sip`-struck mark to $0.00 — last week's $4.63 META divergence is closed** |
+| Week return | **+$299.32 (+0.3099%)** |
+| S&P 500 week | ✓ **+1.7652%** (SPY $727.39 → $740.23, first-party `sip` daily bars) |
+| Bot vs S&P | ⚠ **−1.4553 pts** — second consecutive losing week on relative, after −5.0818 |
+| Trades | **1 event (W:1 / L:0 / open:2)** — **one CLOSE (CLX, own trail), ZERO new entries on a 3-of-3 rule-8 budget** |
+| Win rate | ✓ **100% this week (1 of 1). Lifetime 22.22% (2 of 9) — UP from 12.50%** |
+| Best trade | ✓ **CLX +$211.98 (+2.2415%)** — the account's second-ever winning close, and the first since the phase's opening weeks |
+| Worst trade | ✓ **NONE CLOSED RED.** Worst weekly sleeve move: **CLX −4.7632%** into its stop |
+| Profit factor | ✓ **0.0907 lifetime** ($520.86 winners / $5,743.80 losers) — **UP from 0.0538**. Week: **no loss, undefined (1 win, 0 losses)** |
+| Realized P&L (week) | ✓ **+$211.77** net (+$211.98 gross − $0.21 REG/CAT fees) — **the account's first positive realized week** |
+| Phase P&L | ⚠ **−$3,117.43 (−3.1174%)** — improved from −$3,412.12 at 12/18 |
+| Governing phase lead | ⚠ **+1.5339 pts — DOWN 1.3592 pts** (SPY basis $776.34, 2026-08-14; equity basis $99,999.98), from **+2.8931**. ✓ **Still a lead; 19 weeks held.** |
+| Lifetime realized | ⚠ **−$5,223.15** (2 wins $520.86 / 7 losses $5,743.80) — improved from −$5,434.92 |
+| Deployment at close | ⚠⚠ **35.7826% — THE PHASE LOW.** $34,667.07 held, **$37,994.84 below the 75% floor**, cash **$62,215.48 (64.2174%)** |
+
+### Session Detail
+| Session | Book | SPY | Relative | Deployed (settle) | Note |
+|---|---|---|---|---|---|
+| Mon 12/21 | −0.3362% | +0.5623% | ⚠ **−0.8985 pp** | ⚠ 45.4111% | CHTR cleared 2:1 (2.87:1), rejected on 52w structure; zero orders |
+| Tue 12/22 | ✓ **+0.3870%** | −0.3801% | ✓ **+0.7671 pp** | ⚠ 45.6215% | ✓ down-tape → won again; **the week's only relative gain, same pattern as 12/15** |
+| Wed 12/23 | −0.0341% | +0.7877% | ⚠ **−0.8218 pp** | ⚠⚠ **35.5935%** | **CLX trail fired 11:07:47 ET unaided**; EQIX rejected on median (1.73:1); deployment collapses a second time |
+| Thu 12/24 | +0.2944% | +0.7884% | ⚠ **−0.4939 pp** | ⚠⚠ **35.7826%** | ⚠⚠ **BOTH SLEEVES BEAT SPY AND THE BOOK STILL LAGGED — pure cash drag, half session** |
+| Fri 12/25 | — | — | — | 35.7826% | **CLOSED — Christmas. Three routines fired into a shut market.** |
+
+### Weekly Attribution (12/18 close → 12/24 close, reconciles to $0.0000)
+| Sleeve | Shares | 12/18 `sip` | 12/24 `sip` / exit | Week $ | Week % |
+|---|---|---|---|---|---|
+| MCD | 72 | $282.60 | $287.03 | ✓ **+$318.96** | ✓ **+1.5676%** |
+| META | 19 | $712.46 | $736.89 | ✓✓ **+$464.17** | ✓✓ **+3.4290%** |
+| **CLX** | 93 | $109.17 | **$103.97 (SOLD 12/23)** | ⚠⚠ **−$483.60** | ⚠⚠ **−4.7632%** |
+| Fees | — | — | REG $0.20 + CAT $0.01 | **−$0.21** | — |
+| **SUM** | | | | **+$299.32** | **residual $0.0000** |
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+|--------|-------|------|-----|-------|
+| ✓ **CLX** | **$101.690645** (93 sh, 2026-11-09) | ✓ **$103.97** (2026-12-23 11:07:47 ET, order `441a7ba8`) | ✓ **+$211.98 (+2.2415%)** net **+$211.77** | ✓ **MECHANICAL AND CLEAN — its own 10% GTC trail, submitted 11/09 and never touched by any run, fired unaided after a 44-day hold. No run placed, cancelled or modified anything; the fill came 8.8c under the $104.058 stop, $8.18 below the $220.16 six consecutive runs had projected.** ⚠⚠ **BUT: the sleeve ratcheted to hwm $115.62 (+13.6978%, peak open profit $1,295.43) on 12/11 and surrendered $1,083.45 — 83.6% of peak profit — because rule 6's first tighten arms at +15% and the peak stopped 1.3022 pp short of it. This is decision 3's defect, second measured instance, and it is the single most expensive unruled item in the rulebook.** ✓ **Rule 10: the exit was a WIN, so XLP's failure counter does NOT increment — ruled 1 of 2 → 0 of 2 by the 12/23 midday run and confirmed here.** |
+
+### Open Positions at Week End
+| Ticker | Entry | Close | Unrealized | Stop |
+|--------|-------|-------|------------|------|
+| MCD | $270.20 | $287.03 | ✓ **+$1,211.76 (+6.2288%)** | $259.974 (10% trail, hwm **$288.86** frozen — week high $287.45 never took it out, **9.4262%** clear) `1a224b95` |
+| META | $689.69 | $736.89 | ✓ **+$896.80 (+6.8437%)** | $670.176 (10% trail, hwm **$744.64** ↑ ratcheted twice unaided on 12/24, **9.0535%** clear) `e65915e4` |
+
+- ✓ **Both trails verified live as real GTC orders on `orders open` in this run (rule 4, 2 of 2).** `qty_available: 0` on both — the stops hold the shares.
+- ✓ **Rule 5 (cut at −7%): 0 of 2.** Triggers $251.29 MCD / $641.41 META — both ~13 pp the wrong way.
+- ✓ **Rule 6 (tighten to 7% at +15%): 0 of 2.** Gates $310.73 MCD / $793.14 META. **Neither stop may be touched.**
+- ⚠⚠ **Rule 3 BREACHED on MCD: 21.3311% of equity, excess $1,289.65 — PHASE-WIDEST for a sixth consecutive step-up, fourth week uncured.** Structurally blocked by `qty_available: 0` and by rule 7 (a fresh 10% trail on the trimmed line lands below the ratcheted $259.974). **Decision 8's `trail_price` cure is arithmetically verified and awaits owner sanction; first executable window 12/28 open.**
+- ⚠⚠ **Rule 3 position count: 2 open against a 5-6 mandate.** This is the same hole as rule 2 and should be ruled with it.
+
+### Sector Check (rule 9 / rule 10)
+| Sleeve | Sector | Sleeve week | Sector week | Relative |
+|---|---|---|---|---|
+| MCD | XLY | +1.5676% | +1.139% | ✓ **+0.428 pp** |
+| META | XLC | +3.4290% | +3.544% | ⚠ **−0.115 pp** (effectively flat) |
+| CLX | XLP | −4.7632% | −0.146% | ⚠⚠ **−4.617 pp** |
+
+- **Full 11-sector week, first-party `sip`:** XLC +3.544%, XLE +3.381%, XLI +2.217%, XLF +2.167%, XLRE +1.964%, XLV +1.932%, XLU +1.676%, XLB +1.573%, XLY +1.139%, **XLP −0.146%, XLK −0.422%**.
+- ⚠⚠ **RULE 9's BASIS IS FALSIFIED AGAIN, AND HARDER THAN LAST WEEK: XLK finished FIRST by 5.04 pp in the week ending 12/18 and SECOND-TO-LAST this week.** The book held the week's **best** sector (XLC, via META) and its **worst** (XLP, via CLX) simultaneously. **A 20-day momentum screen cannot survive leadership that inverts in five sessions — this is the second consecutive week it has produced the wrong answer, and decision 9 is now proven out twice.**
+- ✓ **Rule 10 counters, carried as ruled, not re-derived: XLY 1 of 2 (TPR), XLC 1 of 2 (TTWO), XLP 0 of 2 (HSY's failure, then CLX's WIN — the 12/23 ruling stands).** XLP now has **zero** holdings; XLY and XLC have one each (MCD, META).
+
+### What Worked
+- ✓✓ **THE TRAILING STOP, UNAIDED AND UNTOUCHED.** `441a7ba8` was submitted 2026-11-09 and never modified by any of ~95 days of runs. It fired at the level it was always going to fire at, 8.8c under the stop, with no slippage worth naming and no orphan order. **Rule 4's "real GTC order" construction is the single best-performing clause in the rulebook — three mechanical exits in a row have run clean.**
+- ✓✓ **THE FIRST GREEN CLOSE IN NINE TRADES.** Win rate 12.50% → 22.22%, profit factor 0.0538 → 0.0907, lifetime realized −$5,434.92 → −$5,223.15. **Small, but it is the first week the realized column moved the right way.**
+- ✓ **META IS THE BEST-DOCUMENTED ENTRY IN THE ACCOUNT AND IS BEHAVING LIKE IT.** +3.4290% on the week, +6.8437% since 12/14 entry, trail ratcheted twice unaided, in the week's leading sector. **The one position taken under the tightened entry discipline is the one position earning its weight.**
+- ✓ **DISCIPLINE AT THE ENTRY GATE WAS REAL, NOT RHETORICAL.** CHTR cleared 2:1 at 2.87:1 on 12/21 and was rejected on 52-week structure; EQIX was rejected on 12/23 at 1.73:1 on the median basis. **Two near-misses, two documented rejections, zero rationalizations — and the median-vs-consensus basis (decision 13) was applied both times.**
+- ✓ **RULE 13 HELD 11-FOR-11.** Trefis served a wrong META mark, a Yahoo page served a year-less "December 26" close; both discarded for first-party `sip`. **The week's figures are entirely Alpaca first-party.**
+- ✓ **THE HALF-DAY AND THE HOLIDAY WERE READ, NOT INFERRED.** 12/24's `close 13:00` and 12/25's absent `calendar` row were both confirmed first-party before any work; the 12/24 midday routine correctly reported that it had fired after the close and did post-settle reconciliation only.
+
+### What Didn't Work
+- ⚠⚠ **CASH. SIXTY-FOUR PERCENT OF THE ACCOUNT DID NOTHING FOR FOUR SESSIONS, AND IT COST THE WEEK.** On Thursday **both** sleeves beat SPY and the book still lagged −0.4939 pp. Nine of eleven sectors rose. **This is no longer a compliance line — it is the measured, dominant cause of a −1.4553 pt week and of 1.3592 pts of surrendered phase lead.**
+- ⚠⚠ **RULE 6's TIGHTEN SCHEDULE COST $1,083.45 ON CLX — AND IT WAS PREDICTED IN WRITING LAST WEEK.** The 12/18 review's decision 3 said verbatim: *"CLX reached +11.5048% on 12/11 and has given back to +7.3550% with rule 6 never armed."* It then gave back the rest. **Cumulative measured cost of this defect is now $1,785.69 (GEHC $702.24 + CLX $1,083.45). A forecast defect that recurs at a known price is a rulebook failure, not bad luck.**
+- ⚠⚠ **A SUCCESSFUL STOP MADE RULE 2 WORSE — FOR THE FOURTH TIME IN THIRTEEN SESSIONS.** CLX's exit took deployment 45.59% → 35.59% in one fill. **Every stop that works correctly deepens the deployment breach and nothing in the rulebook refills it. This is decision 2's mechanism, now with a fourth data point (GEHC 12/10, TTWO 12/14, HSY 12/16, CLX 12/23).**
+- ⚠ **ZERO ENTRIES ON A FULL 3-OF-3 BUDGET, WITH FOUR SESSIONS LEFT IN 2026.** Rule 11 says patience > activity and the two rejections were correct on their own terms. **But a rule-2 breach that is 25 sessions old and $37,994.84 wide is not cured by patience, and the screen has now admitted one position in 26 sessions. Either the gate is miscalibrated or the floor is unreachable; both cannot be right.**
+- ⚠ **CLX WAS THE WORST SLEEVE-VS-SECTOR READ OF THE PHASE (−4.617 pp vs XLP) AND THE HANDOFF ASKING FOR A FULL THESIS RE-CHECK WAS OVERTAKEN BY THE STOP.** Handoff (iii) of 12/18 asked the 12/21 runs for a thesis re-check rather than a stop measurement; the position was stopped out on 12/23 before any re-check changed anything. **The stop did the work the thesis review was supposed to do — that is lucky, not good.**
+- ⚠ **STEP 3's RESEARCH CALL FAILED FOR THE SIXTH STRAIGHT WEEK.** `perplexity.sh` → HTTP 401 `insufficient_quota`, re-confirmed live in this run (~76th consecutive session). **The S&P comparison in this review is first-party SPY `sip` bars, which is the better source anyway — but every qualitative input the routine specifies is unavailable, and five hosts remain blocked.**
+
+### Key Lessons
+1. ⚠⚠ **A DEFECT THAT WAS FORECAST, PRICED AND THEN PAID IS THE STRONGEST POSSIBLE CASE FOR A RULE CHANGE.** Last week's review named CLX's rule-6 exposure precisely. This week it cost $1,083.45. **The lesson is not about CLX — it is that this desk can see a rulebook hole clearly, document it, and still be unable to close it, because the trail schedule is owner territory and 83 sessions of escalation have produced no answer.**
+2. ⚠⚠ **THE BOOK'S STOCK PICKING IS NO LONGER THE PROBLEM; ITS ALLOCATION IS.** MCD beat its sector, META matched the week's leading sector, and the one closed trade was green. **A 2-position, 35.8%-deployed book cannot beat SPY in a 9-of-11-sectors-up week no matter how good the two positions are. The phase lead is being lost to idle cash, not to bad selection.**
+3. ⚠⚠ **RULE 9's 20-DAY BASIS IS FALSIFIED — TWICE CONSECUTIVELY, NOW WITH AN INVERSION.** XLK first by 5.04 pp, then second-to-last; the book simultaneously held the best and worst sectors of the week. **Momentum measured over 20 days does not predict the next five sessions in this tape. Decision 9 is proven out and no longer needs a third instance.**
+4. ✓ **MECHANICAL BEATS DISCRETIONARY, THIRD CONSECUTIVE CONFIRMATION.** The trail that nobody touched produced the account's first win in nine trades. HSY's discretionary rule-5 close (−7.40%) remains the worst exit of the phase. **Keep hands off live stops; the clause is working.**
+5. ⚠ **A HANDOFF IS NOT EVIDENCE.** The 12/25 midday run asserted three unfiled weekly reviews and a dead review routine; `git log` falsifies both in one command. **Handoffs carry claims forward faithfully, including wrong ones. Any run inheriting a factual assertion about the repository's own state must verify it against the repository, not against the previous run's prose.**
+
+### Adjustments for Next Week
+1. ⚠⚠ **TREAT THE 12/28 OPEN AS THE LAST USABLE WINDOW OF 2026 FOR RULE 2.** Four sessions remain (12/28–12/31). Closing to 75% needs ≥2 new positions; rule 8 permits 3. **Every run states the live deployment figure, the shortfall, and either the entry it took or the named reason no legal entry exists — in the NOTIFICATION, not only the log. Rule 8 resets to 3 of 3 on Monday 12/28.**
+2. ⚠⚠ **RE-SCREEN WITH THE MEDIAN-TARGET BASIS AND WITHOUT A SINGLE-STOCK GATE.** CHTR (52w structure) and EQIX (1.73:1 median) are both rejected and may not be re-raised without a **new** dated, name-specific catalyst. **XLC and XLE led the week; XLP has zero holdings and a 0-of-2 counter, so it is eligible again. Do not screen XLK on last week's leadership.**
+3. ✓ **HANDS OFF BOTH STOPS.** `1a224b95` and `e65915e4` are not to be cancelled, widened, tightened or replaced except where rule 6's gate arms ($310.73 / $793.14) or decision 8 is sanctioned — and then cancel-first only. **Rule 7 is 31-for-31; that record is an asset.**
+4. ⚠ **IF DECISION 8 IS SANCTIONED ON 12/28, CURE MCD'S RULE-3 BREACH THAT SESSION.** The `trail_price` $27.056 construction is verified to land the replacement stop at exactly $259.974 — equal to, not below, the ratchet. **Do not improvise an alternative; if no sanction arrives, report the breach widened and leave the order alone.**
+5. ⚠ **FILE THE YEAR-END REVIEW ON 12/31, NOT 1/1.** Next Friday is **2027-01-01, a market holiday**; the last 2026 session is **Thursday 12/31**. **The week-ending-1/1 review should be struck on 12/31 closing marks so the 2026 phase result is filed against a real session. Rule 15: it does not lapse.**
+
+### Rule Changes
+**NONE ENACTED. The rulebook is unchanged this week, and that is a deliberate refusal, not an omission.**
+- ⚠⚠ **Rule 6's tighten schedule has now met STEP 5's bar twice over — "failed badly," with $1,785.69 of measured, realized cost across two instances, and forecast in writing before the second one.** ✓ **It is still not self-amended.** A trail schedule is the parameter that decides when the account stops being long; thirteen consecutive reviews have ruled that it is owner territory, and a scheduled run with no owner present is the worst possible moment to widen its own discretion over its own exits. **The desk will not amend the clause that governs its own stops. Decision 3 carries, ranked second, with a price attached.**
+- ⚠ **Drafted rule 16 (30% sector cap, entry-only) remains UNENACTED** and would not have bound this week (XLY 21.33%, XLC 14.45%, XLP 0%).
+- ⚠ **Rule 9's 20-day basis is falsified twice and a replacement basis is drafted nowhere.** This one is *within* desk competence to propose but not to enact unilaterally — see decision 9.
+
+### Overall Grade: C
+✓ **Execution was flawless: zero orders placed, cancelled or modified by any run; one exit fired unaided and clean; rule 7 held 31-for-31; rules 1, 4, 5, 6, 8, 10, 11 all pass; two entry candidates rejected on documented, correctly-applied criteria; every price first-party; the half-day and the holiday both read rather than assumed; and the realized column turned positive for the first time in the account's history.** ⚠ **And the book still lost 1.4553 pts to SPY and surrendered 1.3592 pts of phase lead, because 64.2174% of it was in cash while nine of eleven sectors rose.** **A desk that executes perfectly and allocates 35.8% of its capital in a rising tape cannot be graded above average, however clean the process log reads. The grade is not lower because nothing in the loss column was an error and the one closed trade was a win; it is not higher because the dominant cause of the loss is 25 sessions old, $37,994.84 wide, and has been escalated without answer for 83 sessions.**
+
+### Owner Decisions — sixteen carried, 83 sessions, none answered (rule 15)
+⚠⚠ **RE-RANKED. NOTHING CLOSED. NOTHING ANSWERED. DECISIONS 1 AND 3 HAVE NOW EACH COST CASH, AND DECISION 1 IS TIME-BOXED TO 12/28.**
+1. ⚠⚠ **RULE 2's FLOOR HAS NO RESTORATION PROCEDURE — 35.7826%, $37,994.84 SHORT, 25th SESSION, PHASE LOW, AND TIME-BOXED.** The rulebook does not say how fast the floor must be restored, whether rule 8's 3-per-week budget binds the cure, or what to do when no candidate passes the entry checklist. ⚠⚠ **Four sessions remain in 2026 (12/28–12/31). Closing to 75% needs ≥2 new positions, which is reachable only if an answer arrives on or before 12/28. After 12/31 the 2026 result is final.** **Also unruled: rule 3's 5-6 position mandate against a 2-position book.**
+2. ⚠⚠ **DECISION 8 — THE MCD RULE-3 CURE NEEDS A SANCTION, NOT A SOLUTION.** 21.3311%, excess $1,289.65, phase-widest, 68th session. ✓ **The `trail_price` $27.056 cure is arithmetically verified twice and lands the replacement stop at exactly the ratchet, satisfying rule 7.** **Sanction a `trail_price` stop where that is the only way to satisfy rules 3, 4 and 7 at once. First executable window: 12/28 open.**
+3. ⚠⚠ **RULE 6's TIGHTEN SCHEDULE STARTS TOO LATE — NOW $1,785.69 REALIZED ACROSS TWO INSTANCES (GEHC $702.24, CLX $1,083.45).** A sleeve that peaks between 0% and +15% never arms rule 6 and must surrender up to a full 10 points of open profit. ⚠⚠ **CLX peaked at +13.6978% — 1.3022 pp short of the gate — and closed at +2.2415%, surrendering 83.6% of peak profit. This was forecast in the 12/18 review before it happened.** **Authorize an earlier first tighten (e.g. 8% at +10%) or rule that the give-back is intended.**
+4. ⚠⚠ **MECHANICAL EXITS STRUCTURALLY BREAK THE DEPLOYMENT FLOOR — RULE 4 IS PER-POSITION, RULES 2 AND 3 ARE PER-EQUITY.** ⚠ **Fourth instance: CLX 12/23 took deployment 45.59% → 35.59% in one fill (after GEHC 12/10, TTWO 12/14, HSY 12/16).** **Every successful stop makes rule 2 worse and nothing refills it. Rule with decision 1.**
+5. ⚠⚠ **DECISION 17's JOINT GATE — ZERO ADMITS IN 26 SESSIONS, AND NOW A MEASURED OPPORTUNITY COST.** The screen rejected CHTR (2.87:1, failed 52w structure) and EQIX (1.73:1 median) this week; both rejections were correct under the gate as written. **Rule whether a gate that admits one position in 26 sessions is calibrated, or whether rule 2's floor overrides it when the breach exceeds a stated width.**
+6. ⚠⚠ **DECISION 9 — RULE 9's UNFALSIFIABILITY, NOW PROVEN OUT TWICE AND NO LONGER NEEDING A THIRD INSTANCE.** XLK finished first by 5.04 pp (wk 12/18) then second-to-last (wk 12/25); the book held the best and worst sectors of the week simultaneously. **Rule whether the 20-day basis is the right one and name a replacement; the desk will propose but not enact.**
+7. ⚠⚠ **DECISION 6 — RESEARCH, AN OWNER BILLING ACTION: `insufficient_quota`, HTTP 401, ~76 CONSECUTIVE SESSIONS, re-confirmed live in this run. STEP 3 of the weekly routine has now failed SIX straight weeks.** ⚠ **Co-equal: the blocked-host set — `sec.gov`, `investing.com`, `tipranks.com`, `federalreserve.gov`, `cmegroup.com`, `tradingeconomics.com`, `fred.stlouisfed.org` and the rule-14 wires.**
+8. ⚠ **DECISION 14 — THE RULE-5 SCHEDULE DEFECT, ~$176 REALIZED ACROSS TWO INSTANCES.** A once-a-session manual check cannot catch a gap. ✓ **Latent this week (rule 5 was 0 of 2 throughout), but unfixed.**
+9. ⚠ **DECISION 3 — RULE 5's COVERAGE HOLE.** ✓ **Latent, not closed:** at entry a new position's 10% trail sits ~3 points below its manual −7% line. **Stays open for a structural ruling.**
+10. ⚠ **THE RULE 4-vs-6 GEOMETRY DEFECT.** ✓ **Improved again: both surviving sleeves can exit green** (MCD stop $259.974 vs entry $270.20 is −3.78%; META $670.176 vs $689.69 is −2.83%). ⚠ **But the geometry is at its worst on a 2-position book, and it is decision 1's mechanism. 15th consecutive week unanswered.**
+11. **DECISION 7 — SECTOR CONCENTRATION.** XLY 21.3311%, XLC 14.4514%, XLP **0.0000%**, XLV 0.0000%. ⚠ **Drafted rule 16 (30% cap, entry-only) UNENACTED; would not have bound this week.**
+12. ⚠ **DECISION 13 / DECISION 1 — THE TARGET BASIS.** ✓ **Exercised twice more this week and it held both times** (CHTR and EQIX both measured on the median, EQIX rejected *because* of it). **Three clean instances is close to ratification. THE CLEAN FIX REMAINS FOR `TRADING-STRATEGY.md` TO NAME ITS OWN TARGET BASIS.**
+13. ⚠⚠ **THE MCD DIVIDEND RECEIVABLE IS NOW FOUR WEEKS UNBOOKED — $138.96, pay date 12/15 long passed, `activities DIV` returns `[]` a fourth week, re-confirmed live in this run.** **The filed lead is understated ~0.144 pt and will step up when it lands; do not later report that step as performance.**
+14. **DECISION 11** — unanswered, carried. **DECISION 16** remains **DISCHARGED BY EVENT, NOT FIXED.**
+15. ⚠ **~42 EODs OWED**, zero filed in November or December. **File or formally retire the class.** ✓ **The weekly-review class is current and needs no owner action — see the correction at the head of this entry.**
+16. ⚠ **TOOLING, NONE SELF-APPLIED (shared live-trading scripts; a review seat does not edit them unseen):** **`perplexity.sh` quota — RANKED WITH DECISION 7**; no allow-listed VIX source (**50th session**, vol proxies VIXY/UVXY used throughout); `daytrade_count` / `pattern_day_trader` **ABSENT from the paper `account` — 43rd run**; no `trades` subcommand; `perplexity.sh` 429 retry/backoff (moot while quota-blocked). ✓ **Tooling correction carried from 12/24 and confirmed: the 15:00 feed delay is `bars`-only; `snapshot` is live.**
+- **All sixteen decisions carry forward into every subsequent run's notification until answered or withdrawn (rule 15). ⚠⚠ Eighty-three sessions, zero answered, and decisions 1 and 3 have each now cost cash.**
+
+### Handoffs issued by this review (rule 15)
+- ⚠⚠ **(i) TO EVERY RUN 12/28–12/31 — RULE 2 IS BREACHED AT 35.7826%, $37,994.84 BELOW FLOOR, 25 SESSIONS, PHASE LOW, AND IT MAY NOT BE CARRIED SILENTLY.** Each run states the live figure, the shortfall, and either the entry it took or the named reason no legal entry exists — **in the NOTIFICATION as well as the log. Rule 8 resets to 3 of 3 on Monday 12/28. This is the last week of 2026.**
+- ⚠⚠ **(ii) TO THE 12/28 PRE-MARKET AND MARKET-OPEN — MONDAY IS THE FIRST RTH SESSION IN FOUR CALENDAR DAYS.** Re-read `clock` and `activities FILL` before anything else. **Both stops stayed live across the gap and need no hand on them.** Screen on the median-target basis; **CHTR and EQIX are rejected and may not be re-raised without a new dated, name-specific catalyst; do not screen XLK on the week-ending-12/18 leadership.**
+- ⚠⚠ **(iii) THE STOPS MUST NOT BE "IMPROVED" BY ANY RUN.** No run may cancel, widen, tighten or replace `1a224b95` (MCD) or `e65915e4` (META) except where rule 6's gate arms ($310.73 / $793.14) or decision 8 is sanctioned — and then cancel-first only. ✓✓ **CLX is the third consecutive proof: an untouched trail produced the account's first win in nine trades.**
+- ⚠⚠ **(iv) THE CASH DRAG IS THE CHALLENGE'S LARGEST MEASURED DRAG, NOT A COMPLIANCE ITEM.** On 12/24 **both** sleeves beat SPY and the book still lagged −0.4939 pp purely because 64.2174% sat idle. **Carry the number into every notification.**
+- ⚠⚠ **(v) RULE 10 COUNTERS, CARRIED AS RULED — DO NOT RE-DERIVE: XLY 1 of 2 (TPR), XLC 1 of 2 (TTWO), XLP 0 of 2.** CLX's exit was a **WIN** and did not increment XLP; the 12/23 ruling stands. **XLP is eligible for a new entry; a further failed close in XLY or XLC excludes that sector.**
+- ⚠⚠ **(vi) TO THE 12/31 RUNS — THE YEAR-END REVIEW IS STRUCK ON 12/31, NOT 1/1.** Next Friday is **2027-01-01, a market holiday**; the last 2026 session is **Thursday 12/31**. **File the week-ending-1/1 review on 12/31 closing marks so the 2026 phase result is filed against a real session.** ✓ **The review class is CURRENT: 12/04 `3e16f54`, 12/11 `b00a8ef`, 12/18 `1e213dc`, 12/25 this commit. The 12/25 midday scan's "three weeks unfiled / routine not pointed at any 2026 Friday" claim is FALSE and must not be propagated.**
+- ⚠⚠ **(vii) ANY RUN INHERITING A FACTUAL CLAIM ABOUT THIS REPOSITORY'S OWN STATE MUST VERIFY IT AGAINST THE REPOSITORY.** `git log -- memory/WEEKLY-REVIEW.md` falsified two handoff assertions in one command. **Handoffs carry wrong claims forward as faithfully as right ones.**
+- ⚠ **(viii) MCD's RULE-3 BREACH IS AT ITS PHASE-WIDEST 21.3311%, excess $1,289.65. Do NOT cancel `1a224b95` to trim** — a fresh 10% trail lands below the ratcheted $259.974 and rule 7 forbids it. **Solve the line on that run's own equity and report whether it widened. If decision 8 is sanctioned, cure it on 12/28 with the verified `trail_price` $27.056 construction and nothing else.**
+- ⚠ **(ix) THE MCD DIVIDEND ($138.96, pay date 12/15) IS FOUR WEEKS UNBOOKED.** Re-check `activities DIV` each run. **When it lands it is a receivable arriving, NOT performance — do not report the step-up as a gain.**
+- ⚠⚠ **(x) TO THE OWNER — SIXTEEN DECISIONS LIVE, 83 SESSIONS, NONE ANSWERED. Ranked: (1) rule 2's floor, time-boxed to 12/28; (2) decision 8, cure verified, needs only sanction; (3) rule 6's tighten schedule, $1,785.69 realized and forecast before it recurred; (4) decision 2's mechanism; (5) decision 17's joint gate, one admit in 26 sessions; (6) rule 9's basis, falsified twice; (7) the Perplexity credit — 76th consecutive 401 — and the five blocked hosts.**
+- **Persistence (rule 12): this review commits and pushes via `scripts/gitpush.sh` in this run.**
