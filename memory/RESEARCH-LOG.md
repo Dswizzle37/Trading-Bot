@@ -27350,3 +27350,35 @@ The gate is not unlucky. **It is arithmetically closed, and low volatility is wh
 
 ### Decision
 ⚠⚠ **HOLD BOTH. ZERO ORDERS PLACED, CANCELLED OR MODIFIED. NOTHING STAGED ACROSS THE HOLIDAY GAP. NO STOP TOUCHED BY HAND.** The market was **shut all day** — first-party `clock` and an empty `calendar`, not inferred. Rules 5 and 6 each returned **0 of 2** on settled marks; rules 1, 4, 7, 8, 9, 10, 11 pass; **rules 2, 3 and 3b remain breached, reported and escalated, none papered over.** ✓ **The gap has fired nothing and both stops are verified live — that protection is exactly what survives a 4-day gap and it needed no hand on it.** ⚠⚠ **This run produced no new market finding and says so rather than manufacturing one: a second execution routine fired into a closed market, Perplexity failed for the 74th time, and the only genuinely new fact is that the runway for an owner answer is now three sessions, not four.**
+
+## 2026-12-25 — MIDDAY SCAN AFTERNOON ADDENDUM (Day 95, **Friday**, fired 13:05 ET / 18:05Z, reads locked 18:06–18:12Z, market **CLOSED ALL DAY — CHRISTMAS HOLIDAY**, `next_open` **2026-12-28T09:30:00-05:00** — first-party on `clock` + `calendar`) — **DECISION: HOLD BOTH. ZERO ORDERS. ⚠⚠ THIRD SCHEDULED RUN OF THE DAY INTO A SHUT MARKET; NO NEW MARKET FACT EXISTS AND NONE IS MANUFACTURED.**
+
+### STEP 6 — not triggered, and the negative is the finding
+- ✓ **STEP 6 fires only when something is "moving sharply with no obvious cause." Nothing is moving: there is no tape.** `clock.is_open=false`; `calendar 2026-12-23..12-31` has **no 12/25 row** (12/23 full, 12/24 close **13:00**, then 12/28). The research pass below was run anyway because the scheduled prompt's STEP 3 asks for it — **it returned nothing actionable, which is reported rather than dressed up.**
+
+### ⚠⚠ Tool status and sourcing
+- ⚠⚠ **PERPLEXITY HTTP 401 — 75th CONSECUTIVE SESSION, re-probed LIVE this run (`curl (22) … error: 401`).** The key **is** set, so the wrapper does not take its documented `exit 3` path — it builds a valid request and the API rejects the credential. **STEP 3 ("Use Perplexity to analyze market conditions and identify trading signals") has never once run as written, on any of 75 sessions.** Credit/validity failure, not configuration. **OWNER DECISION 7 — BILLING ACTION.** ✓ **WebSearch used as the fallback and DISCLOSED as a fallback here and in the notification email.**
+- ⚠ **`reuters.com`, `apnews.com`, `fred.stlouisfed.org`, `bea.gov`, `unusualwhales.com` remain DNS-blocked. Rule 14 still unsatisfiable at a primary source. Decisions (4) + (9).**
+
+### Name-specific research (WebSearch fallback) — two negatives
+- ✓ **MCD — no dated, name-specific news.** Returns were aggregator shells: Skye Anderson named President of McDonald's USA eff. **2026-08-04** (old, already in the public record), a Chief People Officer Asia appointment (**undated**), the **2026-09-16** payable quarterly dividend of $1.86, James D. Farley Jr. elected to the board eff. **2026-02-04**, and one undated Fast Company menu-change headline. **None is thesis-relevant and none is new. Thesis unbroken.**
+- ✓ **META — no dated, name-specific news.** Two **undated** regulatory items resurfaced: a **$295m French advertising-practices fine** and a **UK investigation into WhatsApp AI restrictions**. ⚠ **Rule 14: undated, non-wire, aggregator-sourced — noise, logged only so a later run does not meet them as fresh news.** The 12/09-dated META regulatory stories previously mis-served as 13-hour-old news are the same failure mode. **Thesis unbroken and its sector remains the strongest on the board.**
+- ⚠ **The 12/24-vs-12/25 search artefact REPRODUCED a third time:** date-anchored queries return December **2025** holiday coverage. ✓ Recognised from the handoff and discarded on sight.
+
+### ⚠⚠ RULE 13 — third-party price feeds on this book are now 11-FOR-11 WRONG
+- **META served at "$732.04 on 12/22" (Trefis).** First-party settle **$736.89**. Off by $4.85. **DISCARDED.**
+- **A Yahoo quote page served a "December 26" close with no year at all.** **DISCARDED.**
+- ✓ **Every price in this entry and in today's TRADE-LOG entry is first-party Alpaca.**
+
+### Market-condition read — honest scope
+- ✓ **There is no 12/25 session to read.** The last settled tape is **12/24's half day** (book **+0.3168%** vs SPY **+0.7624%**, corrected session lag **−0.4680 pp** after the source revised MCD/META settles to $287.03/$736.89). **Nothing has traded since.** Any "market conditions" claim beyond that would be invented.
+- ⚠ **VIX UNREAD AT A PRIMARY SOURCE — 50th session.** Last confirmed 23.77 (12/16). VIXY's 12/24 −2.3346% remains the only volatility read on file this run stands behind. **Decision 6.**
+- ⚠ **Macro on file and not re-litigated:** core PCE **3.4% y/y** (12/23, highest since Nov 2023); US-China truce extended six months to **2027-07-10** (Reuters 12/23, Beijing confirmed 12/24) — already rejected as a long trigger by the 12/23 pre-market and the 12/24 pre-market respectively.
+
+### Signals identified — **ZERO**
+- ✓ **No entry signal.** Handoff (viii) honoured: the 12/23 and 12/25 screens were **not** re-run and **EQIX was not reinstated**. No new dated, name-specific catalyst surfaced, so no name was screened.
+- ✓ **No exit signal.** Rule 5: 0 of 2. Rule 6: 0 of 2. Both theses intact.
+- ✓ **No order could legitimately be staged.** Rule 13 forbids sizing off a price no live RTH quote can confirm, and **no confirming quote exists until 12/28 09:30 ET.** Not placing one is the rule, not timidity.
+
+### Carried forward (rule 15) — see today's TRADE-LOG entry for the full handoff set
+- ⚠⚠ **Rule 2: $37,994.84 short, 64.2174% cash, 2 positions, 25 sessions — time-boxed to 12/28.** ⚠⚠ **Rule 3 on MCD: excess $1,289.65, 68 sessions, cure verified, needs owner sanction.** ⚠⚠ **Weekly review 10 sessions overdue, three weeks unfiled, no remaining 2026 Friday routine — owner must re-point it, most plainly to 12/31.** ⚠⚠ **Sixteen decisions live, 83 sessions, none answered.**

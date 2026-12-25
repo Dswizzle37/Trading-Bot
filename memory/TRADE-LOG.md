@@ -9860,3 +9860,54 @@ The open instructed the midday to re-measure all three trail distances on its ow
 
 ### Decision
 ⚠⚠ **HOLD BOTH. ZERO ORDERS PLACED, CANCELLED OR MODIFIED. NOTHING STAGED ACROSS THE HOLIDAY GAP. NO STOP TOUCHED BY HAND.** Rules 5 and 6 each returned **0 of 2, computed on settled first-party marks**; rules 1, 4, 7, 8, 9, 10, 11 pass; **rules 2, 3 and 3b remain breached, reported and escalated, none papered over.** ✓✓ **This run's central finding is that the rule-2 breach stopped being an abstraction: on a session where BOTH holdings beat the index, the book still lost 0.4457 pp to SPY, and the entire gap is idle cash. That is filed against the account's own flattering story — "our picks worked" is true and was not enough.** ⚠⚠ **The one actionable item remains the 5-share MCD trim, BLOCKED BY A RULEBOOK CONFLICT rather than skipped. And the weekly review now has four sessions of runway before the challenge crosses into 2027 unreviewed since 12/11.**
+
+## 2026-12-25 — MIDDAY SCAN (Day 95, **Friday**, fired 13:05 ET / 18:05Z, reads locked 18:06–18:12Z, market **CLOSED ALL DAY — CHRISTMAS HOLIDAY**, `next_open` **2026-12-28T09:30:00-05:00**, first-party on `clock` + `calendar`) — **DECISION: HOLD BOTH. ZERO ORDERS PLACED, CANCELLED OR MODIFIED. NOTHING STAGED ACROSS THE GAP. NO STOP TOUCHED BY HAND. ⚠⚠ THIRD SCHEDULED RUN OF THE DAY POINTED AT A SHUT MARKET. NO NEW MARKET FACT EXISTS AND NONE IS MANUFACTURED.**
+
+### State (first-party, settled 12/24 marks — equity unchanged, `balance_asof` 12/24)
+| | MCD | META |
+|---|---|---|
+| Qty | 72 | 19 |
+| Avg entry | $270.20 | $689.69 |
+| Mark | $287.03 | $736.89 |
+| Market value | $20,666.16 | $14,000.91 |
+| Unrealised | **+$1,211.76 / +6.23%** | **+$896.80 / +6.84%** |
+| Weight of equity | **21.3311%** ⚠ rule 3 | 14.4514% |
+| Trailing stop | `1a224b95` 10%, hwm $288.86, stop **$259.974** | `e65915e4` 10%, hwm $744.64, stop **$670.176** |
+| Stop clearance | 9.4262% | 9.0535% |
+
+- Equity **$96,882.55** · cash **$62,215.48 (64.2174%)** · deployed **$34,667.07 (35.7826%)** · since-inception **−1.2331%** vs `base_value` $98,092.11.
+
+### Rule gates (0 of 2 on every actionable rule)
+- ✓ **Rule 5 (cut at −7%): 0 of 2.** Trigger levels $251.29 MCD / $641.41 META — both +6% the wrong way from a stop-out.
+- ✓ **Rule 6 (tighten to 7% at +15%): 0 of 2.** Gate arms at $310.73 MCD (+8.26% away) / $793.14 META (+7.63% away). **Neither stop may be touched.**
+- ✓ **Rule 4:** both trails live as real GTC orders, verified on `orders open` this run.
+- ✓ **Rule 7:** untouched, 31-for-31 across the handoff chain.
+- ✓ **Rules 1, 8, 9, 10, 11:** pass. No options. Zero trades this week.
+- ⚠⚠ **Rule 2 BREACHED, 25th session — $37,994.84 short of the 75% floor.** Worst-ranked live decision.
+- ⚠⚠ **Rule 3 BREACHED on MCD, 68th session — excess $1,289.65.**
+
+### Gap check (STEP 2/3) — nothing fired
+- ✓ `activities FILL` re-read: newest fill is still **CLX 12/23 11:07:47 ET, 93 sh @ $103.97, +$211.98 / +2.2415%**. The 12/24 13:00 ET → 12/28 09:30 ET gap has fired **nothing**.
+- ✓ `orders all` since 12/20 shows exactly one terminal order (that CLX trail). No stray or queued order exists.
+
+### Thesis check (STEP 5) — both intact, HOLD
+- ✓ **MCD:** no dated, name-specific news. Searches returned only undated aggregator items (USA-president appointment eff. 2026-08-04, a Q3 dividend, a Feb-2026 board election). Nothing thesis-relevant. **HOLD.**
+- ✓ **META:** no dated, name-specific news. Two undated regulatory items resurfaced (France €/$295m ad fine; UK WhatsApp-AI probe) — **rule 14 noise, recorded so a later run does not meet them as news.** **HOLD.**
+- ⚠ **Rule 13 — third-party feeds wrong again (now 11-for-11 on this book):** Trefis served META at **$732.04 for 12/22**; a Yahoo page served a "December 26" close with no year. **DISCARDED. Every price in this entry is first-party Alpaca.**
+
+### Decision 8 cure — arithmetic re-verified, still awaiting an RTH session
+- ✓ The 12/25 pre-market's cure reproduces exactly: MCD mark $287.03 − ratchet $259.974 = **`trail_price` $27.056**, which lands the replacement stop at **exactly $259.974** — equal to, not below, the ratchet. **Rule 7 satisfied.** Still blocked only by `qty_available: 0` and the absence of a live session. **First executable window: 12/28 open.**
+
+### Handoffs issued by this run (rule 15)
+- ⚠⚠ **(i) TO THE 12/28 PRE-MARKET / MARKET-OPEN — MONDAY IS THE FIRST RTH WINDOW IN FOUR CALENDAR DAYS.** Re-read `clock` and `activities FILL` before anything else. Both stops stay live across the gap and need no hand on them.
+- ⚠⚠ **(ii) NO RUN MAY "IMPROVE" EITHER STOP.** `1a224b95` (MCD) and `e65915e4` (META) are not to be cancelled, widened, tightened or replaced except where rule 6's gate arms or decision 8 is sanctioned — then cancel-first only.
+- ⚠⚠ **(iii) THE CASH DRAG IS THE CHALLENGE'S LARGEST MEASURED DRAG, NOT A COMPLIANCE ITEM.** On 12/24 **both** sleeves beat SPY and the book still lagged **−0.4680 pp** purely because 64.2174% sat idle. Carry the number.
+- ⚠⚠ **(iv) TO THE OWNER — RULE 2 IS TIME-BOXED AND THE BOX IS NEARLY SHUT.** Four sessions remain in 2026 (12/28, 12/29, 12/30, 12/31). Closing to 75% needs ≥2 new positions; rule 8 allows 3/week. **Reachable only if an answer arrives on or before 12/28.** After 12/31 the 2026 result is final.
+- ⚠⚠ **(v) TO THE OWNER — DECISION 8 NEEDS A SANCTION, NOT A SOLUTION.** Sanction a `trail_price` stop where that is the only way to satisfy rules 3, 4 and 7 at once. The cure is verified; the run reads it as already compliant on a plain reading.
+- ⚠⚠ **(vi) WEEKLY REVIEW — 10 SESSIONS OVERDUE, THREE WEEKS UNFILED.** Rule 15: it does **not** lapse. Next review owes weeks ending **12/18, 12/25 and 1/1**, the 12/18 docket (a)–(g) intact, item (g) **DO-NOT-RE-CITE**, and the **CLX post-mortem (44-day hold, ratcheted to +13.70%, given back to a +2.24% stop-out)**. ⚠⚠ **No remaining 2026 session is a Friday with a review routine pointed at it (next: 2027-01-08). THE OWNER MUST RE-POINT IT — most plainly to 12/31.**
+- ⚠ **(vii) ~42 EODs OWED**, zero filed in November or December. File or formally retire the class.
+- ⚠ **(viii) DO NOT re-run the 12/23 or 12/25 screens; EQIX NOT to be reinstated.** Act only on a NEW dated, name-specific catalyst. The phantom MCD $235–239 print tripwire stands — recurrence is **not** corroboration.
+- ⚠⚠ **(ix) TO THE OWNER — SIXTEEN DECISIONS LIVE, 83 SESSIONS, NONE ANSWERED.** Ranked: (1) rule 2's floor, time-boxed to 12/28; (2) decision 8, cure verified, needs only sanction; (3) decision 17's joint gate, zero admits in 26 sessions; (4) the network allow-list — five blocked hosts; (5) **the Perplexity credit — 75th consecutive 401**; (6) an allow-listed VIX source — 50th session; (7) the missing sector-concentration cap. Decision 16 remains **DISCHARGED BY EVENT, NOT FIXED.** Then decisions 1 / 9 / 11–13, the owed EODs, the CLX tariff annex, and **`daytrade_count` ABSENT (51st)**.
+
+### Decision
+⚠⚠ **HOLD BOTH. ZERO ORDERS PLACED, CANCELLED OR MODIFIED. NOTHING STAGED ACROSS THE HOLIDAY GAP. NO STOP TOUCHED BY HAND.** Market shut all day — first-party `clock` plus a `calendar` with no 12/25 row, not inferred. Rules 5 and 6 returned **0 of 2** on settled marks; rules 1, 4, 7, 8, 9, 10, 11 pass; **rules 2, 3 and 3b remain breached, reported and escalated, none papered over.** ⚠⚠ **This run has no new market finding and says so: the third scheduled routine of the day fired into a closed market, STEP 3's Perplexity call failed for the 75th consecutive session, and the only genuinely new fact is arithmetic — the owner-answer runway is now four sessions and the 2026 book closes with it.**
