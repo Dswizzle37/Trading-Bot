@@ -27609,3 +27609,39 @@ The gate is not unlucky. **It is arithmetically closed, and low volatility is wh
 - ✓✓ **The run's central finding is a correction against the pre-market's own risk framing, filed even though it makes the inherited story less dramatic: there is NO Cuban retaliation and US officials call the action limited with no further strikes planned — and it is recorded as context that fires NOTHING, because a de-escalation follow-up without its own wire and date is exactly what rule 14 was written for.**
 - ✓✓ **Second finding, measured not asserted: the book beat SPY by +0.4041 pp today purely on idle cash — the exact mirror of 12/24's −0.4680 pp. Both are the same fact about the same breach, and neither makes it correct.**
 - ⚠⚠ **The one actionable item — the 70-session MCD trim — was executable for the first time in four calendar days and is DEFERRED TO MIDDAY on handoff (i)'s two named conditions, both of which are met. That is the instruction followed, not caution improvised; the sequence is handed forward recomputed, with the runway stated.**
+
+---
+
+## 2026-12-28 — MIDDAY ADDENDUM (Day 98, **Monday**, fired 13:05 ET / 18:05Z, RTH reads 18:06–18:12Z, market **OPEN**, `next_close` 2026-12-28T16:00:00-05:00 — FULL DAY, first-party `clock`) — **DECISION: ⚠⚠ ACTION TAKEN. MCD TRIMMED 72 → 66 SH @ $289.1233 AVG, TRAIL RE-PLACED HIGHER, RULE 3 CLOSED AFTER 71 SESSIONS. ✓✓ THE RUN'S CENTRAL FINDING IS A CORRECTION *AGAINST THE INSTRUCTION IT INHERITED*: HANDOFF (i)'s "SELL 5" LEAVES MCD AT **20.0042% — STILL OVER BY $4.05** — AND ITS $259.974 FLOOR IS STALE BY $0.69 AGAINST A STOP THAT HAD RATCHETED TO $260.667, SO EXECUTING IT AS WRITTEN WOULD HAVE CURED RULE 3 BY BREAKING RULE 7. RECOMPUTING LIVE GAVE **6 SHARES** AND A FLOOR OF **$260.667**.**
+
+### What was executed
+- `cancel 1a224b95` → market sell **6 MCD** (filled 3@289.12 / 1@289.12 / 2@289.13, avg **$289.1233**, realised **+$113.54 / +7.0034%**) → `trailing_stop` sell **66** GTC `trail_price` **28.34** → **`f7e5c8d2`, stop $260.7929 → ratcheted $260.88**.
+- ✓✓ **Unprotected window 7 seconds (18:08:54 → 18:09:01).** Cancel-first was forced: `qty_available` was 0, all 72 sh pledged to the trail.
+- ✓✓ **The replacement stop is $0.213 ABOVE the stop it replaced. Rule 7 verified by read-back, not assumed.** The $261.00 target was set $0.333 above the live floor specifically to absorb an adverse tick during acceptance — Alpaca stamped `hwm` at $289.1329 vs the $289.34 used in the arithmetic, and the cushion did its job.
+- ⚠ **Rule 4 literal wording is not met** (a 9.80% dollar trail, not `trail_percent: 10`); it is tighter than 10% and never lower, so rules 4/6/7 hold in substance. **Decision 8 is now a sanction question, not a blocker.**
+
+### Research leg — ⚠ WebSearch FALLBACK, and it was POOR
+- ⚠⚠ **Perplexity HTTP 401, 78th consecutive session, re-probed live. STEP 3 OF THE SCHEDULED PROMPT HAS NEVER RUN AS WRITTEN. OWNER DECISION 7.**
+- ⚠⚠ **Two of three fallback queries returned unusable results** — May-2026 boilerplate from mirror domains for sector rotation, nothing after mid-December for MCD. **Only a date-quoted query surfaced same-day coverage.** The research leg is degraded, not merely substituted, and that is disclosed in the email.
+- ✓ **Same-day drivers confirmed third-party and corroborated independently by the first-party sector tape:** US strike on Cuba **plus proposed China AI-chip restrictions**; tech led lower, staples higher. Dow ~50,422 (−0.23%) at 10:49 ET, S&P 500 ~7,405 (−0.4%), Nasdaq −0.8%. ✓ **XLK last (−0.8417%) and XLP first (+0.4944%) on first-party data says the same thing without relying on the aggregators.**
+- ⚠ **NEW DATED ITEM — META: Amsterdam District Court interim order, 2026-12-24, restricting Meta's smart-glasses offering and data processing in the Netherlands; appeal stated; written compliance due 2027-01-17.** ⚠⚠ **NOT a thesis break — one country, one product line, no guidance touched, third-party not wire. FIRES NOTHING.** Filed so 12/29 inherits it as known.
+- ⚠ **VIX still not readable (CBOE, FRED DNS-blocked). 12/24 close 14.82 stands, now four sessions stale.**
+
+### ⚠⚠ Rule 13 — third-party prices wrong on BOTH holdings in one run
+- ⚠⚠ **MCD mis-served $309.71–$318.73 (MarketScreener) and $287.25 (Kalshi) against first-party $289.16. The high band is $20–30 wrong.** **NEW TRIPWIRE — and note this symbol is now mis-served in BOTH directions, the phantom $235–239 band below and $309–319 above.**
+- ⚠ **META "$736.89" served as a current level is this account's own 12/24 `lastday_price`. NEW TRIPWIRE**, sibling to the "$736.25 after-hours" one.
+- ⚠ **First-party internal disagreement disclosed, not resolved: `lastday_price` (MCD 287.03 / META 736.89) vs `prevDailyBar.c` (287.145 / 737.59). All day-changes here use `prevDailyBar`.**
+- ✓✓ **No order was sized off any third-party number. The trim used `latestTrade` / `latestQuote` only.**
+
+### Sector tape, live 18:10Z — handoff (iii) answered precisely
+| XLP +0.4944% | XLE +0.3142% | XLV +0.1267% | XLU +0.0458% | XLF −0.0981% | XLI −0.1562% | **SPY −0.3905%** | XLY −0.6215% | **XLC −0.6949%** | **XLK −0.8417%** |
+|---|---|---|---|---|---|---|---|---|---|
+- ⚠⚠ **HANDOFF (iii): the answer is NOT YET. XLC is negative but this is the SAME session the open measured, improved intraday from −1.0593% to −0.6949%. ONE session. The rule-10 counter does NOT move; META's rule-9 leg is NOT yet in question. The second consecutive negative close the handoff named would be 12/29.** **Not counted twice, not assumed either way.**
+- ⚠ MCD **+0.7018%** beats XLY by 1.32 pp. META **−1.0046%** trails XLC by 0.31 pp.
+- ✓ **Book +0.0265% vs SPY −0.3905% = +0.4170 pp.** ⚠⚠ **LUCK, NOT STRATEGY — 65.99% cash cannot fall. It inverts on the first up day, as on 12/24 (−0.4680 pp).**
+
+### State after the run
+- Equity **$96,908.20** · cash **$63,950.22 (65.99%)** · long market value **$32,957.98** · **deployed 34.0095%**
+- MCD **66 sh** @ $270.20, mark $289.16, **+7.0170% / +$1,251.36**, weight **19.6934%** ✓, stop **$260.88** (9.78% clear)
+- META **19 sh** @ $689.69, mark $730.18, **+5.8710% / +$769.31**, weight **14.3160%** ✓, stop **$670.176** (8.22% clear)
+- ⚠⚠ **RULE 2 SHORT $39,723.17 — 29th SESSION, DEADLINE PASSED, TWO SESSIONS LEFT (12/30, 12/31), 3 FREE TRADES, 3–4 FREE SLOTS, AND A GATE ONLY THE OWNER CAN REOPEN. With rule 3 closed, this is the entire remaining story.**

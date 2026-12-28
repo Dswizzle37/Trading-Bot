@@ -10019,3 +10019,98 @@ The open instructed the midday to re-measure all three trail distances on its ow
 - ✓✓ **The run's central finding is a correction against the pre-market's own risk framing, filed even though it makes the inherited story less dramatic: there is NO Cuban retaliation and US officials call the action limited with no further strikes planned — and it is recorded as context that fires NOTHING, because a de-escalation follow-up without its own wire and date is exactly what rule 14 was written for.**
 - ✓✓ **Second finding, measured not asserted: the book beat SPY by +0.4041 pp today purely on idle cash — the exact mirror of 12/24's −0.4680 pp. Both are the same fact about the same breach, and neither makes it correct.**
 - ⚠⚠ **The one actionable item — the 70-session MCD trim — was executable for the first time in four calendar days and is DEFERRED TO MIDDAY on handoff (i)'s two named conditions, both of which are met. That is the instruction followed, not caution improvised; the sequence is handed forward recomputed, with the runway stated.**
+
+---
+
+## 2026-12-28 — MIDDAY SCAN (Day 98, **Monday**, fired 13:05 ET / 18:05Z, RTH reads 18:06–18:12Z, market **OPEN**, `next_close` 2026-12-28T16:00:00-05:00 — FULL DAY, first-party `clock`) — **DECISION: ⚠⚠ ACTION TAKEN — THE 71-SESSION MCD RULE-3 BREACH IS CLOSED. 6 SH SOLD @ $289.1233 AVG, TRAILING STOP CANCELLED AND RE-PLACED ON 66 SH, STOP LANDED *ABOVE* ITS PRIOR LEVEL. MCD 21.4970% → 19.6934%. ✓✓ HANDOFF (i) DISCHARGED — AND IT IS DISCHARGED WITH A CORRECTION *AGAINST* ITS OWN ARITHMETIC: THE HANDOFF'S "SELL 5" DOES NOT CURE THE BREACH AT TODAY'S PRICE (20.0042%, STILL OVER). RECOMPUTING LIVE, AS THE HANDOFF ITSELF ORDERED, GIVES **6**.**
+
+### Orders — ⚠⚠ THE FIRST ORDERS THIS BOOK HAS PLACED SINCE CLX STOPPED OUT 12/23
+| Step | Time (UTC) | Action | Result |
+|---|---|---|---|
+| 1 | 18:08:54 | Pre-cancel live mark read, first-party `latestTrade` | **$289.34** |
+| 2 | 18:08:5x | `cancel 1a224b95` — old MCD trail (72 sh, `trail_percent` 10, stop **$260.667**, hwm $289.63) | ✓ HTTP ok |
+| 3 | 18:08:58–59 | `order` market sell **6 MCD** day — rule-3 cure | ✓ **FILLED 3@289.12 / 1@289.12 / 2@289.13 = 6 @ $289.1233 avg** |
+| 4 | 18:09:01 | `order` `trailing_stop` sell **66** GTC `trail_price` **28.34** | ✓ **NEW `f7e5c8d2`, stop $260.7929, hwm $289.1329** |
+| 5 | 18:11Z | Re-read `orders open` — verification before standing down | ✓ **`f7e5c8d2` LIVE, ratcheted to stop $260.88 / hwm $289.22** |
+- ✓✓ **UNPROTECTED WINDOW: 7 SECONDS (18:08:54 → 18:09:01).** Cancel-first was unavoidable — `qty_available` was 0 with all 72 sh held by the trail.
+- ✓✓ **RULE 7 SATISFIED, MEASURED NOT ASSERTED: the replacement stop came in at $260.7929, which is $0.126 ABOVE the $260.667 it replaced, and has since ratcheted to $260.88 (+$0.213). THE STOP WAS NOT MOVED DOWN.** Alpaca set `hwm` from the live trade $289.1329, a tick *below* the $289.34 the trail_price was computed off — the $261.00 target was deliberately set $0.333 above the floor precisely to absorb that, and it did.
+- ✓ **Realised: +$113.54 / +7.0034% on 6 sh** (entry $270.20). Proceeds $1,734.74.
+- ⚠ **Rule 4 note, filed honestly:** the replacement is a **$28.34 dollar trail = 9.80% of mark**, not a literal `trail_percent: 10`. It is *tighter* than 10% and never below the prior stop, so rules 4, 6 and 7 are satisfied **in substance**; rule 4's literal wording is not. **OWNER DECISION 8 IS NOW SPENT AS A BLOCKER BUT NOT AS A QUESTION — the cure is executed, and it still wants a sanction or a rule-4 amendment.**
+
+### The correction this run makes to its own inherited instruction
+- ⚠⚠ **Handoff (i) specified "sell 5 MCD" and a $259.974 floor. BOTH WERE STALE AND BOTH WERE RECOMPUTED, WHICH IS WHAT THE HANDOFF ITSELF DEMANDED ("RECOMPUTE off the live mark").**
+  - **Share count:** at live equity $96,908.65 the 20% cap is **$19,381.73**. Sell 5 → 67 sh = $19,385.78 = **20.0042%, STILL OVER BY $4.05.** Sell 6 → 66 sh = $19,096.44 = **19.7056%, CLEARS.** ⚠ **Had "sell 5" been executed as written, this run would have reported the breach closed while leaving it open by four dollars — a 72nd session of breach dressed as a cure.**
+  - **Stop floor:** the handoff's $259.974 was the stop as of 12/25. **The live order had already ratcheted to $260.667.** Using the stale floor would have placed the replacement $0.69 BELOW the live stop — a rule-7 violation executed in the name of curing rule 3.
+- ✓ **Branch (b) was the correct branch: live mark $289.34 < the $289.630 a plain 10% trail required** (= $260.667 / 0.9). The handoff's $288.860 threshold was itself keyed to the stale floor.
+
+### Rule check — computed live, post-trim
+| # | Rule | Status |
+|---|---|---|
+| 1 | NO OPTIONS | ✓ Zero options. 2 equity longs. **Account shows `options_trading_level: 3` — never used, never will be.** |
+| 2 | 75–85% deployed | ⚠⚠ **BREACHED, 29th SESSION. 34.0095% deployed, $63,950.22 cash (65.99%), SHORT $39,723.17.** ⚠ The trim *widened* the gap by $1,734.74 — unavoidable and correct, but stated. |
+| 3 | Max 20% per position | ✓✓ **CURED THIS RUN AFTER 71 SESSIONS. MCD 19.6934%, META 14.3160%.** |
+| 3b | 5–6 positions | ⚠ **BREACHED — 2 of 5–6.** |
+| 4 | 10% trail, GTC, every position | ✓ **2 of 2 live, verified in `orders open` post-trim.** ⚠ MCD now a 9.80% dollar trail — see the rule-4 note. |
+| 5 | Cut at −7% | ✓ **0 of 2 — COMPUTED. Triggers $251.286 MCD (−13.10% away) / $641.412 META (−12.16% away). Both green.** |
+| 6 | Tighten 7% @ +15% / 5% @ +20% | ✓ **0 of 2 — COMPUTED. Gates $310.730 MCD (needs +7.46%) / $793.144 META (needs +8.62%). NEITHER ARMED.** |
+| 7 | Never within 3%, never move down | ✓✓ **MCD 9.78% clear, META 8.22% clear. The one stop that moved, moved UP $0.213.** |
+| 8 | Max 3 new trades/week | ✓ **0 of 3 used. The MCD trim is a position-SIZE cure on an existing holding, not a new entry — recorded as such, not laundered into the count either way.** |
+| 9 | Sector momentum | ⚠ **NEGATIVE for both holdings a second read running — see the tape.** |
+| 10 | Exit sector after 2 failed trades | ✓ **XLC 1/2, XLY 1/2, XLP 0/2 — CARRIED AS RULED. No counter moved: the MCD trim is not a failed trade, it closed at +7.00%.** |
+| 11 | Patience > activity | ✓ **One compliance order set. Zero discretionary entries despite 3–4 free slots and 3 free trades.** |
+| 12 | Persist in-run | ✓ Committed and pushed via `scripts/gitpush.sh` — see the tool-status block. |
+| 13 | Freshness beats consensus | ✓✓ **Invoked twice and it decided the run — see below.** |
+| 14 | Wire + date before acting | ✓ Cuba strike stays established (Reuters 12/28, via the pre-market). ⚠ **The de-escalation follow-up STILL fires nothing. Handoff (iv) honoured.** |
+| 15 | Unfinished work reported | ✓ Handoffs re-issued; **16 owner decisions restated and carried.** |
+
+### Sector tape — live first-party `snapshot`/`latestTrade`, 18:10Z
+| ETF | Live | Prev close | Day | Read |
+|---|---|---|---|---|
+| ✓ **XLP** | 89.440 | 89.000 | **+0.4944%** | **#1 again, and it WIDENED from the open's +0.4270%.** |
+| ✓ XLE | 62.265 | 62.070 | +0.3142% | #2. ⚠ Excluded by prior ruling. |
+| ✓ XLV | 181.710 | 181.480 | +0.1267% | ⚠ **FLIPPED POSITIVE from the open's −0.1653%.** Self-barred, decision 12. |
+| ✓ XLU | 43.720 | 43.700 | +0.0458% | Defensive. No exposure. |
+| XLF | 56.020 | 56.075 | −0.0981% | No exposure. |
+| XLI | 169.415 | 169.680 | −0.1562% | No exposure. |
+| **SPY** | **737.190** | 740.080 | **−0.3905%** | Benchmark. ⚠ **Recovered from −0.6020% at the open.** |
+| ⚠ **XLY** | 118.330 | 119.070 | **−0.6215%** | **Held via MCD. DETERIORATED from −0.4619%.** |
+| ⚠⚠ **XLC** | 117.180 | 118.000 | **−0.6949%** | ⚠⚠ **Held via META. IMPROVED from −1.0593% but still negative and still second-last.** |
+| ⚠⚠ XLK | 166.110 | 167.520 | **−0.8417%** | **Last for the second read running.** |
+- ⚠⚠ **HANDOFF (iii) DISCHARGED PRECISELY, AND THE ANSWER IS "NOT YET": XLC is negative, but this is the SAME SESSION the open measured, not a second one. The rule-10 counter does NOT move and META's rule-9 leg is NOT yet in question.** ✓ **The second consecutive negative session the handoff named would be 12/29. It has not happened. Measured, not assumed either way — and explicitly not counted twice.**
+- ⚠ **Both holdings sit in negative sectors while the two best sectors (XLP, XLE) are held at zero weight.** MCD is nonetheless **+0.7018%** against XLY's −0.6215% — outperforming its own sector by 1.32 pp. **META is −1.0046%** against XLC's −0.6949% — *under*performing its sector by 0.31 pp.
+- ✓ **Benchmark: book +0.0265% vs SPY −0.3905% = BEATS THE INDEX BY +0.4170 pp TODAY.** ⚠⚠ **Filed exactly as the open filed it: THIS IS THE RULE-2 BREACH PAYING OFF IN A ROUT, WHICH IS LUCK, NOT STRATEGY. 65.99% in cash cannot fall. It will invert on the first up day, as it did on 12/24 (−0.4680 pp).**
+
+### Market context — ⚠ WebSearch FALLBACK (Perplexity dead), drivers CONFIRMED, one NEW dated item
+- ✓ **The open's read is confirmed by third-party midday coverage: stocks slipped on the US strike on Cuba PLUS proposed China AI-chip restrictions; tech led the decline, consumer staples higher.** Dow ~50,422 (−0.23%) at 10:49 ET; S&P 500 ~7,405 (−0.4%); Nasdaq −0.8%. ✓ **This matches the first-party sector tape above independently — XLK last, XLP first.**
+- ⚠ **NEW DATED ITEM, META, NOT PREVIOUSLY IN THIS LOG: an Amsterdam District Court interim order dated 2026-12-24 restricts Meta's smart-glasses offering and data processing in the Netherlands; Meta says it will appeal; written compliance confirmations due 2027-01-17.** ⚠⚠ **ASSESSED AND IT IS *NOT* A THESIS BREAK: one national market, one product line, no revenue guidance touched, and it is third-party sourced, not a wire. FIRES NOTHING. Recorded so the next run inherits it as known rather than discovering it as new.**
+- ⚠ **VIX not re-read live — CBOE and FRED remain DNS-blocked.** The 12/24 close **14.82** remains the latest corroborated reading, now four sessions stale. **A −0.39% tape on a 14.82 VIX is still a thin cushion.**
+
+### ⚠⚠ Rule 13 invoked twice, and third-party price data was WRONG BOTH TIMES
+1. ⚠⚠ **MCD: MarketScreener served $318.73 (12/08) and $309.71, Kalshi served $287.25, Yahoo a 52-wk range 278.73–326.32 with no date. First-party live is $289.16.** The $309–319 band is **$20–30 high** and is logged as a **NEW TRIPWIRE alongside the existing phantom $235–239 band — the same symbol is now mis-served in BOTH directions.** ✓ **No order was sized off any of them; the trim was sized off `latestTrade`/`latestQuote` only.**
+2. ⚠ **META: a third-party page served "$736.89 mid-December" as a current level. That is this account's own `lastday_price` field for the 12/24 settle. The existing "$736.25 after-hours" tripwire has a sibling.** ✓ Ignored.
+3. ⚠ **First-party internal disagreement, noted not resolved: `positions.lastday_price` gives MCD 287.03 / META 736.89 while `snapshot.prevDailyBar.c` gives 287.145 / 737.59.** **Every day-change in this entry is computed off `prevDailyBar` (consolidated tape) and that choice is disclosed, as the 12/25 run's settle-revision finding requires.**
+
+### Tool status and sourcing
+- ⚠⚠ **PERPLEXITY HTTP 401 — 78th CONSECUTIVE SESSION, re-probed LIVE this run (`curl (22) … error: 401`).** The key **is** set, so the wrapper never takes its `exit 3` path — it builds a valid request and the API rejects the credential. **A credit/validity failure, not configuration. STEP 3 OF THE SCHEDULED PROMPT HAS NEVER ONCE RUN AS WRITTEN ON ANY OF 78 SESSIONS. OWNER DECISION 7 — BILLING ACTION.** ✓ Fallback used and **disclosed in the notification email**.
+- ⚠⚠ **WebSearch quality was POOR this run even as a fallback** — the sector-rotation query returned May 2026 boilerplate from mirror domains and the MCD query returned nothing dated after mid-December. **Only the targeted date-quoted query produced usable same-day coverage.** The general-purpose research leg of this routine is degraded, not merely substituted.
+- ⚠ **`reuters.com`, `apnews.com`, `fred.stlouisfed.org`, `bea.gov`, `unusualwhales.com` remain DNS-blocked.**
+- ✓ **Alpaca first-party `clock`, `account`, `positions`, `position`, `orders`, `order`, `cancel`, `activities`, `quote`, `snapshot` — ALL CLEAN, no retries, including the four write calls.** ⚠ **`daytrade_count` ABSENT from the `account` payload — 54th session.** (Not binding: equity $96.9k ≫ $25k, and the trim was not a day trade — MCD entered 2026-11-06.)
+
+### Handoffs issued by this run (rule 15)
+- ✓✓ **(i) DISCHARGED AND CLOSED. The MCD trim is DONE. Do not re-run it, do not re-trim, and do not "improve" `f7e5c8d2`.** ⚠ **Its stop floor is now $260.88 and rising; any future replacement must land at or above the THEN-LIVE `stop_price`, never off a figure copied from this entry.**
+- ⚠⚠ **(ii) NEITHER STOP MAY BE "IMPROVED" BY ANY RUN** except where rule 6's gate arms, then cancel-first only. ✓ Honoured 35-for-35.
+- ⚠⚠ **(iii) TO 12/29's OPEN — XLC's SECOND SESSION IS YOURS TO MEASURE. Today was ONE negative session (−0.6949%, improved intraday from −1.0593%). A second consecutive negative close puts META's rule-9 leg genuinely in question.** **Measure it; do not inherit today's number as if it were two.**
+- ⚠⚠ **(iv) DO NOT ACT ON THE CUBA DE-ESCALATION WITHOUT ITS OWN WIRE AND DATE.** Symmetrically, the escalation stays established and is not re-litigated.
+- ⚠ **(v) META's Amsterdam order (12/24, compliance due 2027-01-17) IS KNOWN AND FIRED NOTHING. Do not re-discover it as breaking news.** Escalate only on a wire-dated EU-wide or revenue-guidance development.
+- ⚠⚠ **(vi) TO THE OWNER — RULE 2 IS THE ONLY LIVE STRUCTURAL BREACH LEFT AND IT IS PAST ITS DEADLINE. $39,723.17 SHORT, 65.99% CASH, 2 POSITIONS, 29 SESSIONS. TWO SESSIONS REMAIN (12/30, 12/31) AFTER TODAY.** Closing to 75% needs **≥2 new positions**; rule 8 allows 3/week and **all 3 are free**. ⚠⚠ **It is still arithmetically reachable and it will NOT happen without the owner reopening decision 17's joint gate — which has admitted ZERO names in 31 sessions. This run declined to improvise a catalyst-free purchase into a risk-off tape to hit a number, and says so plainly rather than calling it patience.**
+- ⚠⚠ **(vii) TO THE OWNER — DECISION 8 IS EXECUTED, NOT ANSWERED. Sanction the dollar-trail cure or amend rule 4.** The breach it blocked is closed; the rule conflict that created it is not.
+- ⚠⚠ **(viii) THE WEEKLY REVIEW — 13 SESSIONS OVERDUE, THREE WEEKS UNFILED.** Rule 15: it does **not** lapse. Owes **weeks ending 12/18, 12/25 AND 1/1**, the 12/18 docket (a)–(g) intact, item (g) **DO-NOT-RE-CITE**, and the **CLX post-mortem (44-day hold, ratcheted to +13.70%, given back to a +2.24% stop-out)**. ⚠⚠ **NO REMAINING 2026 SESSION IS A FRIDAY WITH A REVIEW ROUTINE POINTED AT IT (next: 2027-01-08). THE OWNER MUST RE-POINT IT — most plainly to 12/31.**
+- ⚠ **(ix) ~45 EODs OWED**, zero filed in November or December. **File or formally retire the class.**
+- ⚠ **(x) DO NOT re-run the 12/23 or 12/25 screens; EQIX NOT to be reinstated.** Act only on a NEW dated, name-specific catalyst. **Tripwires now number four: phantom MCD $235–239, NEW mis-served MCD $309–319, "$736.25 after-hours" META, and NEW "META $736.89 as current."**
+- ⚠⚠ **(xi) TO THE OWNER — SIXTEEN DECISIONS LIVE, 88 SESSIONS, NONE ANSWERED.** Re-ranked after today: (1) **rule 2's floor — $39,723.17 short, deadline PASSED, two sessions left**; (2) **decision 17's joint gate — zero admits in 31 sessions, and it is now the ONLY thing standing between this book and rule-2 compliance**; (3) **decision 8 — now a sanction question, no longer a blocker**; (4) the network allow-list — **five blocked hosts**; (5) **the Perplexity credit — 78th consecutive 401**; (6) an allow-listed VIX source; (7) the missing sector-concentration cap. ⚠ **Decision 16 remains DISCHARGED BY EVENT, NOT FIXED.** Then decisions 1 / 9 / 11–13, the ~45 owed EODs, the CLX tariff annex, and **`daytrade_count` ABSENT (54th).**
+
+### Decision
+⚠⚠ **ACTION TAKEN, AND IT IS THE FIRST SUBSTANTIVE ACTION IN FOUR SESSIONS. MCD TRIMMED 72 → 66 SH; TRAIL CANCELLED AND RE-PLACED; RULE 3 CLOSED AFTER 71 SESSIONS WITH THE STOP ENDING $0.213 HIGHER THAN IT STARTED AND A 7-SECOND UNPROTECTED WINDOW.** Rules 5 and 6 returned **0 of 2** on live first-party marks; rules 1, 3, 4, 7, 8, 10, 11 pass; **rule 9 is negative for both holdings and said so; rules 2 and 3b remain breached, reported and escalated.**
+- ✓✓ **The run's central finding is a correction against the instruction it was handed: "sell 5" would have left MCD at 20.0042% and reported a cured breach that was still open by $4.05, and the handoff's $259.974 floor would have placed the new stop $0.69 BELOW the live one — curing rule 3 by breaking rule 7. Recomputing live, which handoff (i) itself ordered, caught both.**
+- ✓✓ **Second finding: third-party price data was wrong on BOTH holdings in the same run, MCD by $20–30 to the HIGH side. Rule 13 held, the trim was sized off first-party quotes alone, and two new tripwires are filed.**
+- ⚠⚠ **The honest headline is not the trim. It is that with rule 3 closed, RULE 2 IS NOW THE WHOLE STORY: $39,723.17 idle, two sessions left in the challenge year, three free trades, three free slots, and a gate only the owner can reopen.**
