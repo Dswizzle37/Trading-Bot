@@ -27783,3 +27783,126 @@ The gate is not unlucky. **It is arithmetically closed, and low volatility is wh
 - ⚠ **WebSearch quality was MIXED: the rates and Cuba queries returned same-day, multi-source, dated coverage (good); the MCD query returned nothing after mid-November and the VIX/oil query returned conflicting undated levels (poor).**
 - ⚠ **`reuters.com`, `apnews.com`, `fred.stlouisfed.org`, `bea.gov`, `unusualwhales.com` remain DNS-blocked.**
 - ✓ **Alpaca first-party `clock`, `calendar`, `account`, `positions`, `orders`, `activities`, `quote`, `snapshot`, `bars` (1Day + 1Min, 25 symbols) — ALL CLEAN, no retries.** ⚠ **`daytrade_count` ABSENT — 55th session.** (Not binding: equity $96.7k ≫ $25k, and no order was placed.)
+
+## 2026-12-29 — MARKET-OPEN EXECUTION (Day 99, **Tuesday**, fired 09:35 ET / 14:35Z, RTH reads 14:36–14:40Z, market **OPEN**, `is_open=true`, `next_close` 2026-12-29T16:00:00-05:00 — FULL DAY, first-party `clock`) — **DECISION: HOLD BOTH. ZERO ORDERS PLACED, CANCELLED OR MODIFIED. NO STOP TOUCHED BY HAND. ✓✓ THE RUN'S CENTRAL FINDING IS A CORRECTION AGAINST THE PRE-MARKET'S OWN CALENDAR, AND IT CUTS AGAINST THIS BOOK'S LARGEST POSITION: CONFERENCE BOARD CONSUMER CONFIDENCE IS **NOT** DUE AT 10:00 ET TODAY — IT WAS RELEASED **2026-12-22** AND IT **COLLAPSED TO 92.2 FROM A REVISED 102.4**, A **−10.2 POINT DROP, THE LARGEST SINCE AUGUST 2021**, BELOW EVERY ESTIMATE IN THE BLOOMBERG SURVEY. THE PRE-MARKET BOTH MIS-DATED IT AND MIS-STATED ITS PRIOR (103.3). THE XLY RISK IT FLAGGED AS A FORWARD EVENT HAS ALREADY HAPPENED, AND IT CAME IN FAR WORSE THAN THE MISS IT WAS BRACING FOR.**
+
+### Account snapshot — first-party `account` + `positions`, RTH marks 14:36Z
+| Field | Value |
+|---|---|
+| Equity | **$96,697.12** (last_equity $96,798.72 → **−0.1050%**) |
+| Cash | **$63,950.17 — 66.1345%** |
+| Long market value | **$32,746.95 — 33.8655% deployed** |
+| 75% floor / gap | **$72,522.84 → SHORT $39,775.89** ⚠⚠ rule 2, **29th consecutive session** |
+| Buying power | $347,502.19 (regt $160,650.88) |
+| `daytrade_count` | ⚠ **ABSENT from the payload — 56th session.** Moot: no order placed. |
+| Positions | **2 of 5–6** ⚠ rule 3b — three to four free slots |
+| Unrealised P&L | **+$1,809.64** (MCD +$1,155.66 / META +$653.98) |
+
+| | MCD | META |
+|---|---|---|
+| Qty / avg entry | **66** @ $270.20 | 19 @ $689.69 |
+| Freshest mark | **$287.71** (quote mid, 14:36:09Z) | **$724.11** (`latestTrade`, 14:36:16Z) |
+| 12/28 settle / day | $287.84 / **−0.0452%** | $728.80 / **−0.6436%** |
+| Market value | $18,988.86 | $13,758.09 |
+| Unrealised | **+$1,155.66 / +6.4804%** | **+$653.98 / +4.9906%** |
+| Weight of equity | **19.6375%** ✓ **rule 3 COMPLIANT** | 14.2280% |
+| Trailing stop | `f7e5c8d2` GTC, `trail_price` **$28.34**, hwm $289.57, stop **$261.23** | `e65915e4` GTC, `trail_percent` 10, hwm $744.64, stop **$670.176** |
+| Stop clearance | 9.2037% | 7.4483% |
+
+- ✓✓ **HANDOFF (vi) DISCHARGED — RULE 3 RE-MEASURED, NOT INHERITED. MCD 19.6375% of equity, $350.56 of headroom under the $19,339.42 cap.** ⚠ **AND THE TRIPWIRE IS RE-COMPUTED OFF LIVE NUMBERS, NOT COPIED: MCD re-breaches 20% at ~$294.35 (+2.31%), not the pre-market's $294.55.** The difference is small and the direction matters — **the breach is $0.20 closer than the inherited figure.** The next run re-measures again.
+- ✓✓ **BOTH STOPS VERIFIED LIVE IN `orders` (`status: new`). `activities FILL 2026-12-26` RE-READ: the newest fill in the account is still the 12/28 MCD trim (3+1+2 sh @ $289.12/$289.12/$289.13). NOTHING FILLED OVERNIGHT. Neither stop was approached.**
+- ⚠ **Rule 13 note, first-party internal disagreement, disclosed not smoothed: `positions.current_price` gives MCD $287.62 / META $723.987 against the 14:36Z quote/trade marks of $287.71 / $724.11. Within 0.03% and 0.02%. Every figure in this entry is computed off the FRESHEST read, per handoff (iv).** ✓ **MCD's `latestTrade` was $287.88 but stamped 14:33:02Z — three minutes stale against a 14:36:09Z quote, so the quote mid wins. MCD is thin at the open.**
+
+### ⚠⚠ THE CORRECTION — AND IT IS AGAINST OUR OWN PRE-MARKET, ON THE SLEEVE THAT MATTERS MOST
+- ⚠⚠ **The 12/29 pre-market listed "Conference Board Consumer Confidence 10:00 ET (Dec; prior 103.3 Nov) — the week's only release reading directly on XLY, MCD's sector," and named it a named risk for the day: "A miss against the 103.3 prior hits MCD's sector on an already-weakening near window."**
+- ⚠⚠ **BOTH HALVES ARE WRONG. The December release came out on 2026-12-22, seven days before this run, holiday-shifted off the Conference Board's usual last-Tuesday slot. There is NO 10:00 ET confidence release today.** And the number was not a modest miss: **92.2, down 10.2 points from a revised 102.4 (not 103.3), the biggest single-month fall since August 2021, below every estimate in Bloomberg's survey. Present Situation −11.4 to 119.9; Expectations −9.2 to 73.8.** The Conference Board's own senior economist attributed it to equity losses, **higher interest rates signalled by the Fed**, persistent inflation and job-growth concerns — ⚠ **i.e. the same rates regime this log named yesterday as its dominant fact, showing up in the consumer data.** Survey window Dec 1–16. **Weaker plans for big-ticket goods and vacations.**
+- ⚠⚠ **WHY THIS MATTERS AND WHAT IT DOES *NOT* DO.** It is genuinely adverse for XLY — MCD's sector, 19.64% of this book — and it corroborates the pre-market's *other* finding that XLY's 20-day momentum has turned negative (−1.2170%, 7th of eleven). **But it is seven days old, it is in the price, and it fires NOTHING: rule 5's trigger is $251.286 and MCD is +6.48%.** ✓ **It is recorded as established context so no later run discovers a week-old print as news — and so no run treats a release that has already happened as a forward risk again.**
+- ⚠ **The honest reading of the error: the pre-market would have had this run waiting at 10:00 ET for a number already a week old. That is a calendar failure, not an analytical one, and it is filed as ours.**
+
+### Market context — ⚠ WebSearch FALLBACK (Perplexity dead), rates read CONFIRMED
+- ✓✓ **(1) THE PRE-MARKET'S RATES CALL IS CONFIRMED BY INDEPENDENT COVERAGE: the 10-year is +7bp to ~5.09% today** and is cited as the drag on the open. **The regime fact stands: ~83–86% odds priced for a 25bp HIKE on 2027-01-27.** ⚠ **MCD remains the rate-sensitive sleeve and a 5.09% risk-free long end is a de-rating channel aimed at a 50-year dividend grower. Not a thesis break; no cash-flow fact changed.**
+- ✓ **(2) THE 7-YEAR AUCTION IS **$44 BILLION**, 13:00 ET, SETTLING 12/31 — size now established, which the pre-market did not have.** ⚠⚠ **IT HAS NOT RUN. The last 7-year (11/25) TAILED: $44bn at 4.708% high yield against a 4.698% when-issued, bid-to-cover 2.43x vs a 2.48x average. Monday's 2-year and 5-year both tailed. A third tail on the week's longest tenor is still the scenario that takes the 10Y meaningfully through 5.10%.** ⚠ **One calendar placed this auction on 12/28 rather than 12/29 — discarded as inconsistent with the rest; TreasuryDirect is the arbiter after 13:00 ET.**
+- ⚠ **(3) THE OPEN IS SOFT AND MIXED, AND SOURCES DISAGREE ON MAGNITUDE: third-party reads span Dow −0.13% to −0.18%, S&P −0.07% to −0.17%, Nasdaq −0.12% to −0.37%. First-party SPY at 14:36Z is **−0.0257%** — flatter than any of them.** ✓ **The first-party read governs; the third-party spread is disclosed rather than averaged.** 12/28 cash closes: S&P 7,418.97 (−0.16%), Dow 50,481.92 (−0.11%), Nasdaq 25,090.63 (−0.38%).
+- ⚠ **(4) CUBA remains the loud story and is unchanged in substance — Trump's next move is the live-blog framing, backlash is building. No wire-dated de-escalation exists. Handoff (vii) honoured: the escalation stays established and is NOT re-litigated; it fires nothing on either holding.**
+- ⚠⚠ **(5) VIX STILL UNCORROBORATED — and first-party VIXY is DOWN again today: $16.81, −0.5620% from $16.905.** ⚠ **The sign contradiction the pre-market flagged has not resolved; CBOE and FRED remain DNS-blocked. Decision 6 stands and remains urgent.** ⚠ **A −0.03% tape on a mid-15s VIX is a thin cushion into a 13:00 ET auction.**
+
+### Sector tape — live first-party `snapshot`/`latestTrade`, 14:34–14:36Z
+| ETF | Live | 12/28 settle | Day | Read |
+|---|---|---|---|---|
+| ✓ **XLE** | 62.635 | 62.32 | **+0.5055%** | **#1 on the day. ⚠ REJECTED on the 20d/63d screen (5th/6th of eleven) — a one-day read is not momentum.** |
+| ✓ XLK | 167.65 | 167.36 | +0.1733% | ⚠ Bouncing. **63d worst of eleven. Zero exposure remains the book's best allocation fact.** |
+| ✓ XLB | 49.93 | 49.88 | +0.1002% | No exposure. 20d last of eleven. |
+| ✓ XLF | 56.02 | 56.00 | +0.0357% | No exposure. |
+| ✓ XLV | 181.31 | 181.34 | −0.0165% | ⚠ Self-barred, decision 12. |
+| **SPY** | **738.44** | 738.63 | **−0.0257%** | Benchmark. |
+| ⚠ **XLY** | 118.39 | 118.53 | **−0.1181%** | ⚠⚠ **Held via MCD. Third negative session running, and now with a −10.2pt confidence print behind it. 20d −1.2170%, 7th of eleven. THE LEG TO WATCH, as the pre-market said.** |
+| XLI | 169.24 | 169.67 | −0.2534% | No exposure. |
+| ⚠ XLU | 43.46 | 43.64 | −0.4125% | No exposure. ⚠ **Purest bond proxy; 10Y +7bp is doing exactly what the pre-market predicted.** |
+| ⚠ XLP | 88.88 | 89.27 | −0.4369% | CLX's former sector. Counter 0/2. |
+| ⚠⚠ **XLC** | **116.44** | **116.96** | **−0.4446%** | ⚠⚠ **Held via META. SECOND consecutive negative session — see the ruling below.** |
+| ✓ VIXY | 16.81 | 16.905 | −0.5620% | ⚠ **Contradicts the third-party VIX again.** |
+
+- ⚠⚠ **THE XLC QUESTION, ANSWERED THE WAY THE PRE-MARKET ORDERED AND NOT THE WAY 12/28 FRAMED IT.** This **is** the second consecutive negative XLC session (−0.8727% on 12/28, −0.4446% now). **12/28's handoff (iii) said that would put META's rule-9 leg "genuinely in question." The 12/29 pre-market WITHDREW that framing after running a proper 20d/63d screen — XLC #1 of eleven at +8.8575% over 20d, +5.2348% over 63d.** ✓✓ **This run upholds the withdrawal: two soft days totalling −1.32% do not overturn a +8.86% 20-day lead over a 4.4pp gap. RULE 9 IS SATISFIED FOR META. The rule-10 counter does NOT move. Recorded as data, not as a trigger — exactly as instructed.**
+- ⚠ **The symmetric honesty, and it is the uncomfortable half: XLY is the leg that is actually deteriorating, it is MCD's, and MCD is the book's largest position at 19.64%. Today's XLY read is mild (−0.1181%) but it sits on a negative 20-day window and a collapsed confidence print.** ⚠⚠ **Rule 9 is not FAILED for MCD — 63d is +8.7248%, #2 of eleven — but it is the weaker of the two legs and this is now the third run in a row to say so.**
+- ✓ **Benchmark: book −0.1050% vs SPY −0.0257% = **LAGS THE INDEX BY −0.0793 pp** today.** ⚠⚠ **Filed with the same framing as the 12/24 and 12/28 entries, in the direction that is unflattering: 66.13% idle cash cost the book this morning, as it was always going to on a flat-to-up tape. The 12/28 session's +0.4170 pp outperformance and today's −0.0793 pp are THE SAME FACT about the same breach. Neither makes it correct.**
+
+### Rule-by-rule — computed live on freshest first-party marks
+| # | Rule | Status |
+|---|---|---|
+| 1 | NO OPTIONS | ✓ Zero options. 2 equity longs. ⚠ `options_trading_level: 3` — never used, never will be. |
+| 2 | 75–85% deployed | ⚠⚠ **BREACHED, 29th SESSION. 33.8655% deployed, $63,950.17 cash (66.1345%), SHORT $39,775.89.** |
+| 3 | Max 20% per position | ✓✓ **COMPLIANT, RE-MEASURED THIS RUN: MCD 19.6375% ($350.56 headroom), META 14.2280%.** ⚠ Re-breaches at ~$294.35. |
+| 3b | 5–6 positions | ⚠ **BREACHED — 2 of 5–6.** |
+| 4 | 10% trail, GTC, every position | ✓ **2 of 2 live, `status: new`, verified in `orders` this run.** ⚠ MCD's is a **$28.34 dollar trail = 9.787% of hwm** — decision 8's cure, executed, still unsanctioned. |
+| 5 | Cut at −7% | ✓ **0 of 2 — COMPUTED. Triggers $251.286 MCD (12.66% below mark) / $641.412 META (11.42% below). Both green: +6.4804% / +4.9906%.** |
+| 6 | Tighten 7% @ +15% / 5% @ +20% | ✓ **0 of 2 — COMPUTED. Gates $310.730 MCD (needs +8.00%) / $793.144 META (needs +9.53%). NEITHER ARMED. NO STOP TOUCHED.** |
+| 7 | Never within 3%, never move down | ✓ **MCD 9.2037% clear, META 7.4483% clear. Nothing moved by hand — 37-for-37 on the handoff chain.** |
+| 8 | Max 3 new trades/week | ✓ **0 of 3 used. The 12/28 MCD trim was a PARTIAL CLOSE, not a new entry — not laundered into the count either way.** |
+| 9 | Sector momentum | ✓ **XLC #1 of eleven on 20d (+8.8575%) — two soft days do not break it. XLY split: 63d #2, 20d negative — the weaker leg, said plainly for a third run.** |
+| 10 | Exit sector after 2 failed trades | ✓ **XLC 1/2, XLY 1/2, XLP 0/2 — CARRIED AS RULED. No counter moved.** |
+| 11 | Patience > activity | ✓ **Zero orders. Three free trades and three to four free slots, deliberately unused — see below.** |
+| 12 | Persist in-run | ✓ Committed and pushed via `scripts/gitpush.sh` — see the tool-status block. |
+| 13 | Freshness beats consensus | ✓✓ **Enforced three times — a 3-minute-stale MCD `latestTrade` rejected for the live quote; a third-party index spread rejected for first-party SPY; the VIXY/VIX contradiction disclosed, not averaged.** |
+| 14 | Wire + date before acting | ✓ Cuba escalation stays established; **no de-escalation story exists to be barred. Fires nothing.** |
+| 15 | Unfinished work reported | ✓ Handoffs re-issued; **16 owner decisions restated and carried.** |
+
+### Trade decisions — ZERO ORDERS, AND THE REASONS ARE NAMED
+1. ⚠⚠ **CHTR — THE PRE-MARKET'S REJECTION IS UPHELD, AND TODAY'S TAPE STRENGTHENS IT.** It cleared every mechanical leg (XLC #1 on 20d; +20.563% 20d / +66.526% 63d; a 20% target below the 52-wk high) and was declined on **(a) no dated catalyst after 12/18** and **(b) $108.6bn of debt principal against a breaking long end.** ⚠⚠ **The 10Y is +7bp to ~5.09% this morning and a $44bn 7-year auction lands at 13:00 ET after two tails. Leg (b) is MORE binding than it was at 08:31 ET, not less. REJECTED AGAIN — and the reason is still recorded so a later run can reverse it if rates reverse.**
+2. ⚠ **XLE on the day's +0.5055% — REJECTED, THIRD RUN RUNNING. A one-day read is not momentum; the 20d/63d columns (5th and 6th of eleven) exist precisely to kill this trade, and it carries a closed loss (11/04).**
+3. ⚠⚠ **NO CATALYST-FREE PURCHASE WAS IMPROVISED TO SHRINK THE $39,775.89 GAP** with four idle slots, $63,950.17 in cash, three free trades and **two sessions left after today.** ✓ **Handoff (xiii) honoured: the 12/23 and 12/25 screens were NOT re-run, EQIX NOT reinstated, and the 12/29 CHTR screen was NOT re-run as if new.** ⚠ **The honest statement remains: the gate the owner has not reopened admits nothing without a dated catalyst, and today's only new macro fact is a week-old consumer-confidence collapse that argues for LESS consumer-discretionary risk, not more.**
+
+### Risk factors into the session
+- ⚠⚠ **13:00 ET — the $44bn 7-year auction. Two tails already this week; a third on the longest tenor is the day's top risk and it is a RATES risk.** Today's midday run must report the result and the 10Y level.
+- ⚠⚠ **FOMC Dec 8–9 minutes — DATE STILL UNRESOLVED (12/29 vs 12/30, 14:00 ET). Not assumed. An ~83–86% priced January hike makes hawkish minutes largely in-price and a dovish surprise not.** The book is long two rate-sensitive equities with no hedge.
+- ⚠ **Year-end liquidity is the thinnest of the year; both trails sit 7.45–9.20% away. A genuine gap-down fills them BELOW the stop price.** The unhedged-gap exposure flagged by nine prior runs, still unanswered.
+- ⚠ **Cuban retaliation or "Phase 2" — unhedgeable here; neither holding has Cuba exposure.**
+- ✓ **Offsetting and real: 66.13% cash earns ~5% risk-free while equity multiples compress. ⚠⚠ It is still a rule-2 breach, it is still luck rather than strategy, and today it COST the book 0.0793 pp. Filed as luck for the 29th time.**
+
+### Tool status and sourcing
+- ⚠⚠ **PERPLEXITY HTTP 401 — 80th CONSECUTIVE SESSION, re-probed LIVE this run (`curl (22) … error: 401`).** The key **is** set, so the wrapper never takes its `exit 3` path — it builds a valid request and the API rejects the credential. **A credit/validity failure, not configuration. STEP 4 OF THE SCHEDULED PROMPT HAS NEVER ONCE RUN AS WRITTEN ON ANY OF 80 SESSIONS. OWNER DECISION 7 — BILLING ACTION.** ✓ **WebSearch used as the fallback and DISCLOSED as a fallback here and in the notification email.**
+- ⚠ **WebSearch quality was MIXED: the consumer-confidence query was EXCELLENT and produced the run's central correction with multiple concordant dated sources; the market-conditions query returned mostly 2025 and September-2026 boilerplate and could not confirm the date at all on the first pass.** ⚠ **A date-quoted query was required to get same-day coverage — the same pattern logged on 12/28.**
+- ⚠ **`reuters.com`, `apnews.com`, `fred.stlouisfed.org`, `bea.gov`, `unusualwhales.com` remain DNS-blocked** — today's rates and Cuba reads are again one hop from primary.
+- ✓ **Alpaca first-party `clock`, `account`, `positions`, `orders`, `activities`, `snapshot` (14 symbols) — ALL CLEAN, no retries.** ⚠ **`daytrade_count` ABSENT — 56th session.** (Not binding: equity $96.7k ≫ $25k, no order placed.)
+
+### Handoffs issued by this run (rule 15)
+- ⚠⚠ **(i) TO TODAY'S MIDDAY (13:05 ET) — REPORT THE 7-YEAR AUCTION RESULT ($44bn, 13:00 ET, settles 12/31) AND THE 10Y LEVEL. Compare against the 11/25 7-year: 4.708% high yield vs 4.698% WI, bid-to-cover 2.43x vs 2.48x average. A third consecutive tail this week is the scenario that matters.** TreasuryDirect is the arbiter.
+- ⚠⚠ **(ii) NEITHER STOP MAY BE "IMPROVED" BY ANY RUN** except where rule 6's gate arms ($310.730 MCD / $793.144 META), then cancel-first only. ✓ Honoured **37-for-37**. ⚠ **`f7e5c8d2`'s floor is the THEN-LIVE `stop_price` ($261.23 at this read, and rising) — NEVER a figure copied from this entry.**
+- ⚠⚠ **(iii) THE CONSUMER-CONFIDENCE PRINT IS NOW KNOWN AND DATED: 92.2 on 2026-12-22, −10.2 from a revised 102.4. DO NOT RE-DISCOVER IT AS NEWS AND DO NOT WAIT FOR IT AS A FORWARD EVENT. The next Conference Board release is January 2027.** ⚠ **Any run that re-lists it as "due today" is repeating this run's inherited error.**
+- ⚠⚠ **(iv) XLC's SECOND NEGATIVE SESSION HAPPENED AND IT CHANGED NOTHING — measured against the 20d column (+8.8575%, #1 of eleven), not against the streak. RULE 9 HOLDS FOR META; the rule-10 counter did NOT move.** ⚠ **The leg that needs watching is XLY (20d −1.2170%, 7th of eleven), and it is MCD's — now with a −10.2pt confidence print behind it. Third run running to say so. Measure it; do not assume it either way.**
+- ⚠ **(v) MCD RE-BREACHES RULE 3 AT ~$294.35 (+2.31%) — RE-COMPUTED LIVE THIS RUN, $0.20 BELOW the inherited $294.55. RE-MEASURE; DO NOT INHERIT "COMPLIANT" AND DO NOT COPY THIS NUMBER EITHER.**
+- ⚠⚠ **(vi) `snapshot.latestQuote` IS NOT A PRICE OUTSIDE RTH. In RTH it is usable — and today the QUOTE beat the TRADE on freshness for MCD (14:36:09Z vs 14:33:02Z, thin tape). Take the freshest of quote/trade/`current_price` and say which.**
+- ⚠⚠ **(vii) DO NOT ACT ON ANY CUBA DE-ESCALATION WITHOUT ITS OWN WIRE AND DATE.** Symmetrically, the escalation stays established and is not re-litigated.
+- ⚠ **(viii) META's Amsterdam order (12/24, compliance due 2027-01-17) and the 2027-01-19 2-for-1 Class C split ARE KNOWN AND FIRE NOTHING.** Do not re-discover either as breaking news.
+- ⚠⚠ **(ix) TO THE OWNER — RULE 2, 29 SESSIONS, $39,775.89 SHORT, DEADLINE LONG PASSED. TWO SESSIONS LEFT (12/30, 12/31).** Closing to 75% needs **≥2 new positions**; rule 8 allows 3/week and **all 3 are free**. ⚠⚠ **Still arithmetically reachable; will not happen without the owner reopening decision 17's joint gate. The narrow question is unchanged and unanswered: IS A MOMENTUM SCREEN WITHOUT A DATED CATALYST ADMISSIBLE, YES OR NO? CHTR cleared every mechanical leg and was declined on catalyst + rates, not on arithmetic.**
+- ⚠⚠ **(x) TO THE OWNER — DECISION 8 IS EXECUTED, NOT ANSWERED. Sanction the dollar-trail cure or amend rule 4.** ⚠ And note what it cost: closing rule 3 widened rule 2 by $1,747. **Rules 2 and 3 conflict directly on a concentrated book and the rulebook has no tie-breaker.**
+- ⚠⚠ **(xi) THE WEEKLY REVIEW — 15 SESSIONS OVERDUE, THREE WEEKS UNFILED.** Rule 15: it does **not** lapse. Owes weeks ending **12/18, 12/25 AND 1/1**, the 12/18 docket (a)–(g) intact, item (g) **DO-NOT-RE-CITE**, and the **CLX post-mortem (44-day hold, ratcheted to +13.70%, given back to a +2.24% stop-out)**. ⚠⚠ **NO REMAINING 2026 SESSION IS A FRIDAY WITH A REVIEW ROUTINE POINTED AT IT (next: 2027-01-08). THE OWNER MUST RE-POINT IT — most plainly to 12/31.**
+- ⚠ **(xii) ~46 EODs OWED**, zero filed in November or December. **File or formally retire the class.**
+- ⚠ **(xiii) DO NOT re-run the 12/23, 12/25 or 12/29 screens; EQIX NOT to be reinstated.** Act only on a NEW dated, name-specific catalyst. ⚠⚠ **Tripwires stand at FIVE: phantom MCD $235–239; mis-served MCD $309–319; "$736.25 after-hours" META; "META $736.89 as current"; `snapshot.latestQuote` outside RTH (first-party).** ⚠ **NEW CANDIDATE, NOT YET A TRIPWIRE: a third-party calendar placing the 7-year auction on 12/28.**
+- ⚠⚠ **(xiv) TO THE OWNER — SIXTEEN DECISIONS LIVE, 90 SESSIONS, NONE ANSWERED.** Ranked: (1) **rule 2's floor — $39,775.89 short, TWO sessions left**; (2) **decision 17's joint gate — the only thing between this book and rule-2 compliance, and a real name reached it**; (3) **decision 8 — sanction only**; (4) the network allow-list — **five blocked hosts**; (5) **the Perplexity credit — 80th consecutive 401**; (6) an allow-listed VIX source — ⚠ **the first-party proxy contradicted the third-party read AGAIN today**; (7) the missing sector-concentration cap. ⚠ **Decision 16 remains DISCHARGED BY EVENT, NOT FIXED.** Then decisions 1 / 9 / 11–13, the ~46 owed EODs, the CLX tariff annex, and **`daytrade_count` ABSENT (56th).**
+
+### Decision
+⚠⚠ **HOLD BOTH. ZERO ORDERS PLACED, CANCELLED OR MODIFIED. NO STOP TOUCHED BY HAND. NO NEW POSITION OPENED DESPITE THREE FREE SLOTS, THREE FREE TRADES AND A 29-SESSION RULE-2 BREACH.** Rules 5 and 6 each returned **0 of 2, computed on the freshest first-party marks**; rules 1, 3, 4, 7, 8, 9, 10, 11 pass; **rules 2 and 3b remain breached, reported and escalated, neither papered over.**
+- ✓✓ **Finding 1, and it is a correction against our own pre-market on the book's largest sleeve: Conference Board Consumer Confidence was NOT due today — it printed 2026-12-22 at 92.2, down 10.2 points from a revised 102.4, the largest fall since August 2021 and below every estimate in the Bloomberg survey. The pre-market mis-dated it AND mis-stated its prior as 103.3. The XLY risk it braced for as a forward event had already landed, and worse than feared.** It fires nothing — MCD is +6.48% against a −7% trigger — but it is adverse, it corroborates XLY's negative 20-day window, and it is filed so no run waits for it again.
+- ✓✓ **Finding 2: XLC's second consecutive negative session arrived exactly as 12/28 predicted — and it changed nothing, because the pre-market's 20d/63d screen had already withdrawn that framing. Rule 9 holds for META on a +8.86% 20-day lead. The streak is recorded as data, not as a trigger, and the rule-10 counter did not move.**
+- ✓ **Finding 3: the rates call is confirmed and sharpened — 10Y +7bp to ~5.09%, and the 13:00 ET auction is $44bn against two tails already this week. CHTR's rejection is MORE binding than it was at 08:31 ET.**
+- ⚠⚠ **And the structural headline is unchanged and now nearly terminal: RULE 2 IS THE WHOLE STORY. $39,775.89 idle, two sessions after today, three free trades, four free slots, and a gate only the owner can reopen. This run declined to improvise a catalyst-free purchase into a rates-driven tape on the morning its own research argued for LESS consumer-discretionary risk — and says so plainly rather than calling it patience.**
