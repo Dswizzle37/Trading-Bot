@@ -27906,3 +27906,54 @@ The gate is not unlucky. **It is arithmetically closed, and low volatility is wh
 - ✓✓ **Finding 2: XLC's second consecutive negative session arrived exactly as 12/28 predicted — and it changed nothing, because the pre-market's 20d/63d screen had already withdrawn that framing. Rule 9 holds for META on a +8.86% 20-day lead. The streak is recorded as data, not as a trigger, and the rule-10 counter did not move.**
 - ✓ **Finding 3: the rates call is confirmed and sharpened — 10Y +7bp to ~5.09%, and the 13:00 ET auction is $44bn against two tails already this week. CHTR's rejection is MORE binding than it was at 08:31 ET.**
 - ⚠⚠ **And the structural headline is unchanged and now nearly terminal: RULE 2 IS THE WHOLE STORY. $39,775.89 idle, two sessions after today, three free trades, four free slots, and a gate only the owner can reopen. This run declined to improvise a catalyst-free purchase into a rates-driven tape on the morning its own research argued for LESS consumer-discretionary risk — and says so plainly rather than calling it patience.**
+
+---
+
+## 2026-12-29 — MIDDAY ADDENDUM (Day 99, **Tuesday**, fired 13:05 ET / 18:05Z, RTH reads 18:06–18:09Z, market **OPEN**, `is_open=true`, `next_close` 2026-12-29T16:00:00-05:00 — FULL DAY, first-party `clock`) — **DECISION: HOLD BOTH. ZERO ORDERS. ✓✓ CENTRAL FINDING IS A CORRECTION AGAINST THIS MORNING'S OWN SECTOR SCREEN: XLY DETERIORATED ON **BOTH** LEGS *INSIDE TODAY'S SESSION* — 20d **−1.7458%, 9th OF ELEVEN** (09:35 read: −1.2170%, 7th), 63d **#4, NOT #2**. MCD DIVERGED THE OTHER WAY. ⚠⚠ SECOND FINDING: HANDOFF (i) COULD NOT BE FULLY DISCHARGED BECAUSE `treasurydirect.gov` — THE ARBITER THE HANDOFF NAMED — IS DNS-BLOCKED. SIXTH BLOCKED HOST, NEW TO THIS LOG.**
+
+### Sector screen — computed live this run, 1Day `sip` closes, window ending 2026-12-29 intraday (13:06 ET)
+| ETF | 1d | 20d | rank | 63d | rank |
+|---|---|---|---|---|---|
+| **XLC** (META) | −0.7350% | **+6.2969%** | **1** | +4.1895% | 6 |
+| XLRE | −0.6197% | +2.7695% | 2 | +8.6115% | 3 |
+| XLK | −0.6095% | +2.7618% | 3 | **−14.4884%** | 11 |
+| XLE | **+1.2440%** | +1.3742% | 4 | +2.4943% | 8 |
+| XLI | −0.4008% | +1.2159% | 5 | −0.0887% | 10 |
+| XLU | −0.3438% | −0.1837% | 6 | **+9.4938%** | 1 |
+| XLV | −0.0221% | −1.0857% | 7 | +6.1969% | 5 |
+| XLF | −0.1250% | −1.6881% | 8 | +3.5179% | 7 |
+| **XLY** (MCD) | −0.2700% | **−1.7458%** | **9** | +8.2822% | 4 |
+| XLP | −0.3080% | −2.4065% | 10 | +8.7538% | 2 |
+| XLB | −0.0403% | −3.8389% | 11 | +1.5273% | 9 |
+
+- ⚠⚠ **XLY is the finding. This morning's entry logged it as "63d #2, 20d −1.2170% (7th)" — the weaker leg but holding. Measured at 13:06 ET, BOTH legs are worse: 20d −1.7458% (9th), 63d #4. The 63d cluster is tight (XLU 9.49 / XLP 8.75 / XLRE 8.61 / XLY 8.28 — 1.2pp apart), so the rank shift is partly window-roll; the 20d move from 7th to 9th is not.** ⚠ **Window stated explicitly so the next run can reproduce it rather than inherit it.**
+- ✓ **XLC HOLDS #1 on 20d at +6.2969%. Rule 9's META leg passes.** ⚠ **Note the morning read was +8.8575%; two negative sessions and the window roll account for the drop. #1 is #1.**
+- ✓✓ **MCD vs its own sector, last two sessions: MCD +0.2717%, +0.2858%. XLY −0.4201%, −0.2785%. The name is OUTPERFORMING the decaying sector on both days.** Rule 9 measures the sector; **the honest reading is that the sector exposure is decaying while this particular holding is not, and this book has no instrument to express that distinction.** (Decision — missing sector-concentration cap.)
+- **XLC consecutive sessions: 12/28 close −0.8727%, 12/29 −0.7265% INTRADAY (not yet a close at 13:06 ET).** ⚠ **The morning entry's "−0.6949%" for 12/28 was an intraday read; the CLOSE was −0.8727%. Filed as a correction.** Rule-10 counter unmoved at XLC 1/2.
+- **META off hwm $744.64 → −2.6832%. MCD off hwm $289.724 → −0.3811%.** Neither is near a stop.
+
+### Rates — handoff (i), PARTIALLY DISCHARGED
+- ⚠⚠ **`treasurydirect.gov` DNS-BLOCKED (`getaddrinfo ENOTFOUND`), probed live. SIXTH blocked host and NEW TO THIS LOG. It is the exact arbiter this morning's handoff (i) named, so the deliverable failed on infrastructure, not on analysis.**
+- ⚠ **$44bn 7-year auction, 13:00 ET bid deadline, settles 12/31 — CONFIRMED SCHEDULED by two independent sources. NO reachable source has published high yield, tail, bid-to-cover or indirect award.** This run read at 13:06–13:09 ET, minutes after the deadline. **HANDED FORWARD to the daily-summary run.**
+- ⚠ **10Y ~5.03–5.10%. SOURCES DISAGREE AND THE DISAGREEMENT IS DISCLOSED, NOT AVERAGED:** 5.06% at 11:03 ET (CNBC-sourced), 5.10% "+6bp" pre-auction, 5.029% "−0.2bp" on a third. **No figure treated as settled.** Context carried forward: the 10Y is tracking its first year-end finish above 5% since 2001.
+- ✓✓ **FIRST-PARTY RATES PROXY — this account's own data, no hop to primary: `TLT $79.34 −0.4392%` (trading at the LOW of its $79.27–79.50 day range at 13:08 ET), `IEF $90.495 −0.2370%`, `SHY $81.12 −0.0123%`. That ordering is a BEAR STEEPENING: short end anchored, long end sold through the auction window.** ⚠ **TLT's last six closes: 12/21 −0.448%, 12/22 −0.125%, 12/23 +0.013%, 12/24 −0.275%, 12/28 0.000%, 12/29 −0.420%. The long end has not had an up day in over a week.**
+- **Comparator preserved: 11/25 7-year cleared 4.708% high yield vs 4.698% WI = 1.0bp tail, bid-to-cover 2.43x vs 2.48x average.** ⚠ One aggregator serves that tail as 6.8bp — **do not use it**.
+
+### Name-level research
+- ⚠⚠ **MCD: NO dated news after November 2026 from any reachable source.** Thesis intact, nothing to check against. ⚠ **A $305 "January 2026" price serve surfaced again — the known $309–319 mis-served band, same tripwire, no new filing.** Analyst consensus served as "Buy", $298.70 target (undated — **not used for anything**).
+- ⚠⚠ **META: NO dated news after April 2026 from any reachable source. ⚠⚠ NEW TRIPWIRE — THREE AGGREGATORS SERVED META BELOW FIRST-PARTY AS A CURRENT PRICE: $691.15, $601.97 AND $577.22, against a first-party `latestTrade` of $724.66. The existing META tripwires are HIGH-side ($736.25 after-hours, $736.89 as current). THIS SYMBOL IS NOW MIS-SERVED IN BOTH DIRECTIONS — the same pattern already filed on MCD.** ✓ None used; rule 13 held.
+- ✓ **Thesis check (STEP 5): NEITHER THESIS BROKE INTRADAY.** No dated, name-specific development exists on either holding. No wire-dated de-escalation or escalation fired anything (rule 14).
+
+### Macro read
+- **Tape: risk-off and rates-led, not news-led.** SPY $735.85 vs prev close $738.63 = **−0.3764%**, trading below its $737.64 open with a $735.50–738.63 day range. Nasdaq reported −0.3/−0.4%, Dow −0.1%, Russell −0.2% at midday. **Breadth of the sector table confirms it: TEN of eleven sectors are negative on the day; XLE (+1.2440%) is the only green one.**
+- **Drivers, per the only query that produced same-day coverage: the long end (10Y 5%+), the $44bn 7-year auction, AI-complex nervousness, and the US strike on Cuba.** ⚠ **Cuba is ESTABLISHED ESCALATION, not new, and fires nothing (rule 14).**
+- ⚠ **XLK 63d is −14.4884%, dead last of eleven and by a 16pp margin to 10th. The AI-complex de-rating is not a one-day story and this book holds no XLK.**
+
+### Tool status and sourcing
+- ⚠⚠ **PERPLEXITY HTTP 401 — 81st CONSECUTIVE SESSION, re-probed LIVE (`curl (22) … error: 401`).** Key **is** set; the wrapper never takes its `exit 3` path — it builds a valid request and the API rejects the credential. **A credit/validity failure, not configuration. STEP 3 OF THE SCHEDULED PROMPT HAS NEVER ONCE RUN AS WRITTEN ON ANY OF 81 SESSIONS. OWNER DECISION 7 — BILLING ACTION.** ✓ WebSearch fallback used and **disclosed in the notification email**.
+- ⚠⚠ **WebSearch POOR on three of four queries this run: the generic market query returned Dec-21-2026 and Dec-2025 boilerplate and could not date itself; MCD returned nothing after November; META nothing after April. ONLY the date-quoted query produced same-day coverage — FOURTH CONSECUTIVE SESSION with this exact pattern. The general-purpose research leg of this routine is degraded, not merely substituted.**
+- ⚠⚠ **BLOCKED HOSTS NOW SIX: `reuters.com`, `apnews.com`, `fred.stlouisfed.org`, `bea.gov`, `unusualwhales.com`, and NEW — `treasurydirect.gov`.**
+- ✓ **Alpaca first-party `clock`, `account`, `positions`, `orders`, `activities`, `quote` (3), `snapshot` (6), `bars` (15) — ALL CLEAN, no retries.** ⚠ **`daytrade_count` ABSENT — 57th session** (not binding: equity $96.8k ≫ $25k, no order placed).
+
+### Handoffs
+**As filed in TRADE-LOG under this date — (i) the owed 7-year auction result to the daily-summary run; (ii) stops untouchable, 38-for-38; (iii) XLY to be re-measured at the close; (iv) XLC's second negative close to be confirmed; (v) Cuba needs a wire; (vi) three known non-events; (vii) rule 2 to the owner, two sessions left; (viii) decision 8 sanction; (ix) the weekly review, 16 sessions overdue and needing to be RE-POINTED to 12/31; (x) ~46 EODs; (xi) six tripwires; (xii) sixteen owner decisions, 91 sessions, none answered.**
