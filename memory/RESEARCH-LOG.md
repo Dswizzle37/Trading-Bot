@@ -28258,3 +28258,75 @@ The gate is not unlucky. **It is arithmetically closed, and low volatility is wh
 - ⚠⚠ **Finding 2 — rule 3 has a second approach path nobody had computed: a META DECLINE raises MCD's weight, and META's own trailing stop sits BELOW the level at which MCD breaches. If `e65915e4` fills, MCD is ~20.0117% on the same tick. Pre-computed, handed forward, and it exposes the real defect — a two-name book cannot hold a 20% cap stable, which is the same argument rule 2 has been making for 32 sessions.**
 - ⚠ **Finding 3 — decision 8's dollar trail is drifting monotonically tighter (9.787% → 9.7496% across four reads) because a fixed dollar amount is a shrinking percentage of a rising hwm. Safe direction, real drift, now measured.**
 - ⚠⚠ **And the structural headline, at the wire: RULE 2 IS THE WHOLE STORY. $39,776.96 idle, ONE session left, three free trades, three free slots, three positions required, ~13.71% each — and a gate only the owner can reopen. The run again declined to improvise a catalyst-free purchase into a tape that gets Fed minutes at 14:00 ET, and records that the time defence has now expired.**
+
+---
+
+## 2026-12-30 — MIDDAY ADDENDUM (Day 100, **Wednesday**, fired 13:05 ET / 18:05Z, RTH reads locked 18:06:14–18:07:03Z, market **OPEN**, `is_open=true`, `next_close` 2026-12-30T16:00:00-05:00 — FULL DAY, first-party `clock`) — **DECISION: HOLD BOTH. ZERO ORDERS. ✓✓ CENTRAL FINDING IS A CORRECTION AGAINST THE HANDOFF THIS RUN INHERITED, AND IT CUTS IN THE BOOK'S FAVOUR: A META STOP-OUT DOES **NOT** PUT MCD "INSTANTLY IN BREACH" — LIVE IT LANDS AT **19.9381%, COMPLIANT BY $59.29**, AND THE BREACH REQUIRES **MCD ≥ $290.4679** AT THE INSTANT OF THE FILL, $1.12 ABOVE WHERE MCD TRADES. THE INHERITED FIGURE STATED AS UNCONDITIONAL WHAT IS CONDITIONAL ON A PRICE. ⚠⚠ SECOND FINDING: **EIA CRUDE +5.0 mmbbl — THE BUILD WON, AND EVERY SURVEY CONSENSUS THIS LOG HAS CARRIED (−0.9 / −2.1 / +0.5) WAS WRONG ON SIGN.**
+
+### ✓✓ Finding 1 — the inherited rule-3 contingency, re-derived live, is conditional and currently false
+| Scenario | Equity | MCD mv | MCD weight | Rule 3 |
+|---|---|---|---|---|
+| Now (MCD $289.345 / META $703.88) | $96,420.66 | $19,096.77 | **19.8057%** | ✓ PASS, 1.00pp headroom |
+| Handoff (ii)'s claim (09:36 read) | — | — | "~20.0117%" | ⚠ asserted BREACH |
+| **Re-derived: META stop fills @ $670.176, MCD at $289.345** | **$95,780.28** | $19,096.77 | ✓ **19.9381%** | ✓ **PASS by $59.29** |
+| Same fill, MCD at **$290.4679** | $95,854.47 | $19,170.88 | **20.0000%** | ⚠ the true boundary |
+
+- ⚠⚠ **The handoff was right that the path exists and right to pre-compute it. It was wrong to state it without its price condition — and the condition is live, not academic: MCD traded $290.31 as recently as today's high, so the boundary is inside today's range.** The corrected form is handed forward.
+- ✓ **Rule 3's other approach path, re-measured for today, not inherited: MCD breaches on its own at $292.8935 (+1.2264%). The 09:36 run's $293.5907 is stale by $0.70; the 08:31 pre-market's $294.1976 by $1.30.** Both discarded per rule 13.
+
+### ✓✓ Finding 2 — handoff (v) discharged: the EIA build won, against three different consensuses
+| Source | Expectation / print (week ended 12/25) |
+|---|---|
+| API (12/29, private) | **+8.5 mmbbl build** |
+| WSJ survey, per 12/30 pre-market | −0.9 mmbbl draw |
+| Survey, per 12/30 market-open | −2.1 mmbbl draw |
+| Survey, per today's sources | +0.5 mmbbl build |
+| ⚠⚠ **EIA ACTUAL (12/30)** | ⚠⚠ **+5.0 mmbbl to 428.3M** (one outlet 428.5M; one calendar 4.960M) |
+
+- Gasoline **−0.46 mmbbl to 226.8M** against a **+3.3 mmbbl** expectation; distillates **+4.4 mmbbl to 119.4M** against +2.6; refinery runs **−225 kb/d**, utilisation **−0.9pp to 97.3%**; Cushing 25.4M (−39 kb); SPR 255.7M (−3.7 mmbbl). **WTI ~$76.89, −2.6%.**
+- ✓✓ **Reported as the handoff demanded — WHICH consensus it beat: all three, and the API alone had the direction.** ⚠ **It fires NOTHING: the book is flat energy. It is filed as a reason XLE stays rejected for a SEVENTH run, not as a new catalyst.** ⚠ **The deeper finding is about sourcing, not oil: a "consensus" this log quoted three incompatible ways across three runs of one day is not a consensus, and future runs should quote the survey WITH its publisher or not at all.**
+
+### ⚠ Finding 3 — META's slide is the market's, not the company's, and the sector leg is split by horizon
+- ⚠ **META −2.5232% to $703.88, sitting AT the session low** ($703.555 low / $703.65 minute close) after opening $720.67. **−5.4738% off its $744.64 hwm; the trade has round-tripped from +7.96% to +2.0574%.**
+- ✓✓ **Cause identified, and it is NOT name-specific: broad technology weakness on a report of slowing revenue growth at OpenAI.** ⚠ **Nothing dated 12/30 names META.** The EU preliminary findings on AI ad-scams surfaced again — **~4 weeks old, already on file, NOT re-filed** (rule 14: no wire, no new date).
+- **Sector screen, first-party `sip` bars, 20d / 5d, intraday 12/30 — NOT a close screen:**
+
+| Sector | 20d | 5d | | Sector | 20d | 5d |
+|---|---|---|---|---|---|---|
+| ⚠ **XLC** (META) | ✓ **+3.23% (#1)** | ⚠ **−1.51% (#11)** | | XLI | −1.31% | +0.81% |
+| XLRE | +2.15% (#2) | +0.58% | | XLU | −1.75% | +0.07% |
+| XLV | +0.20% | +1.46% | | XLF | −2.27% | +0.54% |
+| XLK | −0.13% | +0.35% | | XLP | −2.39% | +0.45% |
+| XLE | −0.55% | +2.10% | | ⚠ **XLY** (MCD) | ⚠ **−3.10% (#10)** | −0.36% |
+| SPY | −1.18% | +0.22% | | XLB | −4.56% (#11) | +0.93% |
+
+- ✓ **META's rule-9 leg HOLDS on the basis it was entered on — XLC is still #1 of eleven over 20 days, and by a full point over #2.** ⚠ **It is simultaneously LAST of eleven over 5 days. Both stated; neither averaged away.**
+- ⚠⚠ **MCD's leg is bottom-third for a fourth session (XLY −3.10%, 10th of eleven) while MCD itself is +7.09% — the weakness is the SECTOR, not the name, which is what rule 9 measures. Handoff (vii)'s condition is therefore MET, and its instruction is explicit: this goes to the OWNER as a sector-concentration question, NOT as a trade. No trim, no exit, no screen improvised from it.**
+- ⚠ **These are intraday reads. The CLOSE screen on XLY and XLC is still owed to the daily summary and is not discharged here.**
+
+### Macro, date-confirmed 12/30 (WebSearch fallback, date-quoted queries only)
+- **10Y 5.06–5.09%** — reports differ by timestamp (one: slipped 1bp to 5.06% after touching 5.09%; one: 5.07%; one: 5.08%, highest in ~4 weeks). ⚠ **DISCLOSED, NOT AVERAGED.** **~85% odds of a January 25bp hike (CNBC).**
+- ⚠⚠ **FOMC MINUTES 14:00 ET — THIS RUN FIRED AT 13:06 ET, 54 MINUTES AHEAD OF THEM, AND DID NOT PRE-TRADE THEM.** Pre-release reporting: median projection **two more 25bp hikes in 2027**, with **8 of 19 officials at three**.
+- **Tape: S&P 500 −0.4% to −0.6% (~7,347), Nasdaq 100 −0.3%, dollar firm and on track for its best year since 2024. SPY $730.33 first-party, −1.18% over 20d.**
+- **Energy: see Finding 2.**
+
+### Trades rejected, with reasons
+- ⚠⚠ **NO CATALYST-FREE PURCHASE WAS IMPROVISED** against a $39,845.00 rule-2 gap with three free trades, three free slots and $63,950.17 of cash — **on the second-to-last session of the challenge year, 54 minutes before FOMC minutes that handoff (iv) expressly forbids pre-trading.** The entry checklist's first line is "Specific catalyst?" and there is none.
+- ⚠⚠ **XLE — REJECTED, SEVENTH RUN, and today's EIA build STRENGTHENS the rejection: a 5.0 mmbbl surprise build with WTI at $76.89 is the opposite of a catalyst.** No new dated catalyst exists.
+- ⚠⚠ **CHTR — REJECTION UPHELD, SEVENTH RUN.** A 10Y at 5.06–5.09% remains the worst backdrop for $108.6bn of debt. No dated catalyst after 12/18.
+- ⚠ **XLC / XLU / XLRE — STILL BLOCKED, unchanged from the pre-market and the open.** XLC would stack ~28% of equity into one sector beside META with no sector cap; XLU/XLRE still contradict a hiking Fed whose minutes print in under an hour.
+- ⚠ **XLY — NOT a trade and explicitly not screened as one.** Bottom-third; routed to the owner per handoff (vii).
+
+### Tool status and sourcing
+- ⚠⚠ **PERPLEXITY HTTP 401 — 84th CONSECUTIVE SESSION, re-probed LIVE (`curl (22) … error: 401`).** The key IS set, so the wrapper never takes its `exit 3` path — it builds a valid request and the API rejects the credential. **A credit/validity failure, not configuration. OWNER DECISION 7 — BILLING ACTION.** ✓ WebSearch fallback used and **disclosed in the notification email**.
+- ✓ **WebSearch: date-quoted queries worked for a second session — all three returned same-day, multi-source 12/30 coverage, and the EIA leg produced the figure handoff (v) asked for.** ⚠ **The standing rule holds: date-quote every query; the generic leg is a liability.**
+- ⚠⚠ **TRIPWIRE — NEW, EIGHTH: META mis-served HIGH as 12/30 current.** A Robinhood page **dated 2026-12-30** gave a $719.24–$728.45 range; Yahoo gave $710.79 (−1.56%); a third outlet gave a "$712.79 Tuesday close" against the first-party 12/29 `prevDailyBar.c` of **$722.10** — all against a first-party **$703.88**. ⚠ **The prior META tripwires were LOW-side ($577–691) and mis-dated ($650.60 "previous close"); $710–728 served as current for the correct date is a new band. Eight tripwires now stand.**
+- ⚠⚠ **RULE 13 ENFORCED 3×, once against a FIRST-PARTY source inside RTH and it is the SAME failure the 09:36 run caught: MCD's `latestQuote` bid $286.00 / ask $289.35, 100×100, single-venue. Its mid ($287.675) UNDERSTATES MCD by $1.67 and would have manufactured false rule-3 headroom.** Rejected. **The mark rests on three-way first-party agreement: `latestTrade` $289.345 ≈ ask $289.35 ≈ `positions.current_price` $289.31.**
+- ⚠ **MCD liquidity, filed again: 22,898 shares on the DAY, 119 in the 18:01Z minute bar, no print for 5.5 minutes before the quote read.** ⚠ **First-party internal disagreement, filed not resolved: trail `hwm` $290.68 and `lastday_price` $290.14 vs a `sip` whole-day range of $288.935–$290.31 and `prevDailyBar.c` $290.01. Day-change computed off `prevDailyBar.c`; the choice is disclosed.**
+- ✓ **Alpaca `clock`, `account`, `positions`, `orders`, `snapshot` (2), `bars` (12 symbols × 90d) — ALL CLEAN, no retries.** ⚠ **`daytrade_count` ABSENT — 60th session** (not binding).
+
+### Handoffs
+- **Identical to the TRADE-LOG entry of this run, items (i)–(xv); the corrected contingency (ii) and the discharged (v) are the two that CHANGED this run. Not restated here to avoid two divergent copies — read them there.**
+
+### Decision
+⚠⚠ **HOLD BOTH. ZERO ORDERS. NO STOP TOUCHED. Rules 5 and 6 returned 0 of 2 each on named marks; rule 9 is SPLIT and says so; rule 2 remains breached at 33.6759% with ONE session left, $39,845.00 short, and THREE positions required at ~13.77% each. The gate that would admit them is decision 17's, and only the owner can open it — it expires with the challenge year.**
