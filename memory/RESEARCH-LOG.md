@@ -28483,3 +28483,29 @@ The gate is not unlucky. **It is arithmetically closed, and low volatility is wh
 - ⚠ **NO DATED VIX PRINT OBTAINABLE — again.** Search returned a 12/23 reading (16.71) and two **undated** figures (15.13, 21.60) that are **not used**. ⚠ **The gap is recorded rather than filled with a number.** → owner decision 6.
 - ✓ **Alpaca first-party `clock`, `calendar`, `account`, `positions`, `orders`, `history`, `snapshot` (3), `bars` (17 symbols: 12 sectors+SPY at 1Day, 5 at 1Min, plus 400-day and 52-week pulls) — ALL CLEAN, no retries, no 429s.**
 - **Macro, date-confirmed:** 10Y **~5.06%** (5.04–5.06% by timestamp, **disclosed not averaged**), 30Y ~5.50%; **January hike odds ~85%, unchanged on the minutes**; SPY futures **−0.36% to −0.50%** across four outlets (**range disclosed**); S&P 500 closed **−0.84%** on 12/30, fourth straight decline; **WTI ~$80 / Brent ~$88.80, +4–6%**; jobless claims **188K in line**; Chicago PMI **53.9 (miss)**.
+
+---
+
+## 2026-12-31 — MARKET-OPEN RESEARCH ADDENDUM (Day 101, **Thursday**, fired 09:35 ET / 14:35Z, reads 14:36:14–14:39Z, market **OPEN**, full 16:00 session) — **RESEARCH LEG ONLY; the full session entry, rule check and findings are filed in `memory/TRADE-LOG.md` under the same date. DECISION: HOLD BOTH, ZERO ORDERS.**
+
+### STEP 4 of the scheduled prompt — Perplexity
+- ⚠⚠ **HTTP 401, 86th CONSECUTIVE SESSION.** Re-probed live: `curl: (22) The requested URL returned error: 401`. `PERPLEXITY_API_KEY` **is** set, so `perplexity.sh`'s `exit 3` fallback path never fires — the wrapper builds a valid request and the API rejects the credential. **A credit/validity failure, not configuration.** → **OWNER DECISION 7, BILLING ACTION. The scheduled prompt's step 4 has never once run as written.**
+- ✓ **WebSearch fallback used for all four queries, and disclosed in the notification email.**
+
+### Queries run and what came back
+| # | Query | Result |
+|---|---|---|
+| 1 | US market open / S&P 500 / Nasdaq, 12/31/2026 | ⚠ **NO same-day content.** Results dominated by **December 31 2025** year-end copy (S&P 6,845.50, −0.74%) plus undated late-2026 figures that **do not reconcile with each other** (S&P quoted at both 7,433.8 and 7,393.40). **NONE USED.** |
+| 2 | Iran strikes 12/31/2026, wire-confirmed | ⚠⚠ **NO wire, NO same-day item.** Most recent dated wire content is **July 2026**. The 12/30–12/31 "Trump seriously weighing fresh strikes" reports (NYT/Axios) remain **a weighing, not an action.** → **rule 14 fires NOTHING; XLE stays rejected.** |
+| 3 | META news 12/31/2026 | ⚠ **NO same-day item.** Most recent dated: **UK CMA antitrust probe into Meta's Muse AI agent, 12/08/2026** (Reuters-sourced via third party). Added to the do-not-re-discover list. Nothing name-specific fires. |
+| 4 | MCD news 12/31/2026 | ⚠ **NO same-day item.** Most recent dated: **Nov 2026** (Uber partnership expansion to 14 markets, 11/09; Zacks dividend comparison, 11/10). ⚠ **Third-party MCD prices are irreconcilable — $305.69, $263.26, $239.31 across three pages. ALL DISCARDED in favour of first-party marks.** |
+
+- ⚠⚠ **RECORDED AS AN ABSENCE OF EVIDENCE, NOT AS EVIDENCE OF CALM: not one dated 12/31 third-party fact was obtained this run. Nothing third-party fired anything because nothing third-party was available — that is a sourcing gap, and it is filed as one rather than reported as a quiet tape.**
+- ⚠ **Rule 14's wire test still cannot be run first-party** — reuters.com / apnews.com / afp.com refused to this agent. → folded into **owner decision 4** (network allow-list).
+- ⚠ **No dated VIX print obtainable — again.** → **owner decision 6.** The gap is recorded rather than filled with a number.
+
+### First-party market data (the only sourcing that worked)
+- ✓ **`clock` / `calendar`: 12/31 is a FULL 16:00 ET session** (tripwire 9 — a third-party economic calendar's "1:00pm early close" for today is **WRONG**). **1/1 absent = holiday; next session 2027-01-04.**
+- **SPY $726.17** live (`latestTrade` 14:36:23Z) vs $729.58 prev close = **−0.47%**. Day range so far $726.10–$729.16.
+- **SPY since account inception (2026-08-14): $776.34 → $726.17 = −6.46%. Book −3.75%. Lead +2.71 pp** — ⚠ **earned mostly by holding cash rule 2 forbids, which is the cause and is not claimed as selection skill.**
+- ⚠⚠ **MCD's tape is the day's real finding: 684 shares in 13 prints, `latestTrade` 5m 49s stale INSIDE RTH, and a quote of $286.00/$302.39 — a 5.70% spread whose mid would have manufactured a false rule-3 breach at 20.0821%.** Full treatment in TRADE-LOG Findings 1–3.
