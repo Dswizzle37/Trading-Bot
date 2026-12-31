@@ -28509,3 +28509,45 @@ The gate is not unlucky. **It is arithmetically closed, and low volatility is wh
 - **SPY $726.17** live (`latestTrade` 14:36:23Z) vs $729.58 prev close = **−0.47%**. Day range so far $726.10–$729.16.
 - **SPY since account inception (2026-08-14): $776.34 → $726.17 = −6.46%. Book −3.75%. Lead +2.71 pp** — ⚠ **earned mostly by holding cash rule 2 forbids, which is the cause and is not claimed as selection skill.**
 - ⚠⚠ **MCD's tape is the day's real finding: 684 shares in 13 prints, `latestTrade` 5m 49s stale INSIDE RTH, and a quote of $286.00/$302.39 — a 5.70% spread whose mid would have manufactured a false rule-3 breach at 20.0821%.** Full treatment in TRADE-LOG Findings 1–3.
+
+---
+
+## 2026-12-31 — MIDDAY SCAN RESEARCH ADDENDUM (Day 101, **Thursday**, fired 13:05 ET / 18:05Z, reads 18:06–18:12Z, market **OPEN**, full 16:00 session) — **RESEARCH LEG ONLY; the full session entry, rule check and findings are filed in `memory/TRADE-LOG.md` under the same date. DECISION: HOLD BOTH, ZERO ORDERS.**
+
+### Tooling and sourcing
+- ⚠⚠ **PERPLEXITY HTTP 401 — 87th CONSECUTIVE SESSION, re-probed LIVE this run (`curl: (22) The requested URL returned error: 401`).** The key **is** set, so the wrapper's `exit 3` fallback never fires — it builds a valid request and the API rejects the credential. Diagnosed 11/24 as `insufficient_quota`. **A credit failure, not configuration. STEP 3 OF THE SCHEDULED PROMPT HAS NEVER ONCE RUN AS WRITTEN IN 87 SESSIONS. OWNER DECISION 7 — BILLING ACTION.** ✓ WebSearch fallback used and **disclosed in the notification email**.
+- ✓✓ **UNLIKE THE PRE-MARKET AND OPEN RUNS, WEBSEARCH RETURNED GENUINE SAME-DAY (12/31) CONTENT** on the session, META and MCD. Recorded as a change in tool behaviour, not as a change in the market.
+- ✓ **Alpaca first-party `clock`, `account`, `positions`, `orders` (2 reads), `snapshot` (MCD/META/SPY), `activities FILL`, `bars 1Day sip` (12 sector ETFs ×40, MCD ×273, SPY ×273) — ALL CLEAN, no retries, no 429s.** ⚠ **`daytrade_count` ABSENT — 63rd session** (not binding).
+
+### 20-day sector momentum — re-screened live, date-pinned `bars 1Day sip`, 2026-12-02 → 2026-12-31
+| Rank | Sector | 20d | Note |
+|---|---|---|---|
+| 1 | **XLC** | **+2.351%** | ⚠⚠ **THE ONLY GREEN SECTOR OF ELEVEN. META's sector leg INTACT.** |
+| 2 | XLRE | −0.069% | flat |
+| 3 | XLK | −1.140% | |
+| 4 | XLE | −1.776% | ⚠ **STILL REJECTED — tripwire, no wire-confirmed Iran action** |
+| — | *SPY* | *−2.548%* | *benchmark* |
+| 5 | XLV | −2.600% | |
+| 6 | XLI | −3.564% | |
+| 7 | XLF | −4.248% | |
+| 8 | **XLY** | **−4.359%** | ⚠⚠ **9th of eleven — MCD's sector leg BROKEN** |
+| 9 | XLU | −4.393% | |
+| 10 | XLP | −4.478% | |
+| 11 | XLB | −5.295% | worst |
+- ⚠⚠ **DECISION 17's JOINT GATE SELECTS DISJOINT SETS A 37th SESSION, AND TODAY THE GEOMETRY IS STARKEST: exactly ONE sector passes the momentum limb, the book is ALREADY in it, and it is in it via its WEAKEST name. Every other sector is red. There is no name that passes both limbs. NOTHING SCREENED, NOTHING STAGED, NOTHING BOUGHT.**
+
+### Name-level, same-day and dated
+- **MCD** — ✓✓ **FIRST-PARTY DATE CORRECTION AGAINST A PUBLISHED CLAIM: the golden cross (50d > 200d, first in over a year) is dated **2026-12-30**, NOT 12/31 as reported.** Computed on 273 `1Day sip` bars: gap **−0.776 (12/29) → +0.334 (12/30) → +1.333 (12/31 intraday)** — crossed on 12/30 and **widening**. ✓ Bernstein reiterated **Market Perform, $295 PT**. ✓ Dated-forward: a **late-night-hours + simplified-menu test at selected US franchises from early 2027**. ⚠ **CMO sold 1,774 shares 12/29.** ⚠ Baird $250 / JPMorgan $260 cuts remain **UNDATED — DO-NOT-RE-CITE as new.** ⚠ **MCD is −5.5% on the year and has recovered ~25% off the early-October ~$230 low.**
+- **META** — ⚠ **THROUGH THE $700 LEVEL AND POSTING A THIRD STRAIGHT DECLINE.** Cause already dated by this log and **NOT re-discovered**: AI chief **Alexandr Wang's leaked remarks and public apology (NYT-sourced, 12/30)**, which drove a −2.6% session on 12/30. ⚠ **NEW AND DATED: a federal judge REJECTED the GOOGL/META/TikTok request to block California's youth online-safety law.** ⚠ Carried: KeyBanc PT cut (12/30); UK CMA AI-agent probe (12/08); Amsterdam/Ray-Ban order (12/24, compliance 2027-01-17); **2027-01-19 2-for-1 Class C split**. ✓ **Sell-side targets remain bullish and above price; next earnings ≈2027-01-27 — no event risk inside the hold.** ⚠ **52-week high $779.82 (09/24) → −10.9% from it at this mark.**
+
+### Macro — same-day where marked, otherwise carried and date-confirmed, NOT re-queried
+- ⚠⚠ **SAME-DAY: nine of eleven S&P sectors lower; the index sitting near a LARGE OPTIONS POSITION around 7,245–7,250 where a break could force dealer hedging into a THIN year-end tape.** Drivers cited: **rising yields and renewed Iran headlines.**
+- ⚠⚠ **SAME-DAY: the 10Y is set to end 2026 ABOVE 5% FOR THE FIRST TIME SINCE 2001.** Carried: 10Y ~5.06%, 30Y ~5.50%; January hike odds ~85%.
+- ⚠ **A close below the November close of 7,344.73 makes December the FOURTH CONSECUTIVE LOSING MONTH.** The index fell on the final trading day in each of the **previous five years**.
+- ⚠⚠ **SPY's DEATH CROSS IS DEEPENING, FIRST-PARTY: 50d−200d = +0.545 (12/28) → −0.365 (12/29, the cross) → −1.405 (12/30) → **−2.631** (12/31 intraday).** ⚠ **The cross itself is dated 12/29 — DO NOT RESTATE IT AS NEWS.**
+- Carried, date-confirmed: S&P −0.8% on 12/30 to 7,331.44 (all eleven sectors red, fourth straight decline); FOMC minutes (12/30, hawkish, priced); Chicago PMI 53.9 (12/30); EIA crude +5.0 mmbbl (12/30); consumer confidence 92.2 (12/22); the Dec 8–9 hike; Hormuz tanker mines (12/30–12/31).
+- ⚠ **RULE 14 — Iran/oil remains NYT/Axios "seriously weighing," NO DECISION AND NO WIRE CARRYING AN ACTION. FIRES NOTHING. XLE STAYS REJECTED, and this cuts one way only.**
+- ⚠ **Handoff (viii) NOT DISCHARGED — the 188K jobless claims still rest on a single outlet. Fires nothing either way; the loop stays open.**
+
+### Trade ideas
+- **NONE. Zero names screened, zero staged, zero bought.** ⚠⚠ **With three free rule-8 trades, three free rule-3/rule-8 slots and $63,950.17 of cash against a 36-session rule-2 breach — and the reason is named rather than softened: NO NAME PASSES THE ENTRY CHECKLIST, the only sector passing momentum is one the book already holds, and curing an arithmetic rule at 13:0x ET on the last session of the year into a −1.30% tape resting on a dealer-hedging level is precisely what rules 11 and the entry checklist forbid. Logged and escalated to the owner, as in the 35 runs before it.**
