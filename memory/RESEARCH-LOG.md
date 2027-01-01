@@ -28685,3 +28685,25 @@ The gate is not unlucky. **It is arithmetically closed, and low volatility is wh
 - ✓✓ **The run's real product is the year-end close that 2026 never filed — and the honest part of it is the attribution: the +3.1718 pt lead over SPY is a CASH lead, and the book spent the year holding the two worst sectors of eleven while the best one (XLE, +40.3%) sat behind a tripwire.**
 - ✓✓ **Two first-party corrections, both against this log's own prior runs rather than against a third party: the death-cross FINAL is −2.5807 (not the midday's −2.631 intraday), and rule 3 is NOT reachable by a META decline alone — the stop fires $26.65 before it.**
 - ⚠⚠ **The item Monday inherits is narrow and numeric: MCD's rule-3 line is $4.29 away, and the cure for it is still an unanswered owner decision.**
+
+---
+
+## 2027-01-01 — MARKET-OPEN RESEARCH ADDENDUM (Day 102, **Friday — NEW YEAR'S DAY, MARKET CLOSED**, fired 09:35 ET / 14:35Z, reads 14:36–14:40Z, `is_open=false`, `next_open` **2027-01-04T09:30:00-05:00**; 1/1 absent from `/calendar`) — **RESEARCH LEG ONLY; the full entry, rule check, challenge-window result and handoffs are filed in `memory/TRADE-LOG.md` under the same date. DECISION: HOLD BOTH, ZERO ORDERS.**
+
+### Tooling and sourcing
+- ⚠ **Perplexity HTTP 401 — 89th CONSECUTIVE SESSION, re-probed live this run.** Step 4 of the scheduled prompt ("use Perplexity to analyze market conditions and generate trading signals") **has never run as written.** Owner decision 5.
+- ✓ **No WebSearch fallback run, and that is deliberate rather than a gap:** the 1/1 pre-market screened news, sectors and the 1/4–1/8 calendar **today**, and tripwire (iv) bars re-running its screens. A market-open run on a holiday that re-queried the same day's news would manufacture duplicate "findings" and risk re-discovering known items as breaking news. **Nothing is owed here; the research leg for 2027-01-01 is the pre-market's.**
+- ✓ **First-party only this run:** `clock`, `calendar 2026-12-30→2027-01-06`, `account`, `positions`, `orders open`, `history 1A 1D`, `bars SPY 1Day`.
+
+### What this run establishes that the pre-market did not
+- ✓✓ **BOTH GTC TRAILING STOPS SURVIVED THE YEAR BOUNDARY: `f7e5c8d2` (MCD, $262.34, hwm $290.68, expires 2027-03-25) and `e65915e4` (META, $670.176, hwm $744.64, expires 2027-03-12) are BOTH still `status: new`, untriggered, with `stop_price` and `hwm` unchanged.** GTC orders resting across a holiday and a calendar-year turn are exactly the thing that silently lapses; it did not happen.
+- ✓✓ **CHALLENGE-WINDOW RESULT, struck independently of the pre-market and reconciling to four decimals: account −3.6461% ($100,000 → $96,353.94) vs SPY −6.8179% ($776.34 8/14 close → $723.41 12/31 close) = LEAD +3.1718 pts.** Equity series: 98 points, 2026-08-14 → 2027-01-01, peak **$101,644.94 (11/11)**, trough **$95,676.88 (12/17)**.
+- ✓ **ARITHMETIC CORRECTION, against a line this run nearly filed itself: rule 3's MCD breach price is $292.8395, NOT $291.98.** The naive "20% × equity ÷ 66" understates the gate by $0.86 because equity rises with the position. Correct solve: `66p / (E − MV + 66p) = 0.20`. **Monday must re-derive this off a live quote regardless.**
+
+### Market context
+- ⚠⚠ **NOTHING NEW AND DATED. The market was shut all day; no print, settle or session exists for 2027-01-01.** Everything that could be said about the tape today was filed by the 1/1 pre-market (death cross four sessions deep, WTI $80.87 / Brent $90.33 on 12/31, VIX ≈17.69 disputed, 10Y ~5.20% disputed, the 1/4–1/8 calendar back-loaded onto Friday's December jobs report).
+- ⚠ **`balance_asof` is 2026-12-31 and both positions carry `change_today: 0` with `current_price == lastday_price`. Every mark in this run is a 12/31 close. No live mark exists and none was manufactured.**
+
+### Trade ideas
+- ⚠⚠ **NONE. ZERO SCREENED, ZERO STAGED, ZERO BOUGHT — and today it is not a judgement call: THE MARKET IS CLOSED.** Any order would queue unattended into Monday's open sized off a 12/31 close, which **rule 13 forbids on its face**.
+- ⚠⚠ **The standing reason, unchanged into the new year: THREE free rule-8 trades, THREE free rule-3 slots, $39,861.69 idle against rule 2's floor — and NO NAME PASSES THE ENTRY CHECKLIST. Decision 17's gate has admitted ZERO names in 39 sessions and only the owner can reopen it.**
