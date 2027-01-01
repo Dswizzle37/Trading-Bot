@@ -28707,3 +28707,26 @@ The gate is not unlucky. **It is arithmetically closed, and low volatility is wh
 ### Trade ideas
 - ⚠⚠ **NONE. ZERO SCREENED, ZERO STAGED, ZERO BOUGHT — and today it is not a judgement call: THE MARKET IS CLOSED.** Any order would queue unattended into Monday's open sized off a 12/31 close, which **rule 13 forbids on its face**.
 - ⚠⚠ **The standing reason, unchanged into the new year: THREE free rule-8 trades, THREE free rule-3 slots, $39,861.69 idle against rule 2's floor — and NO NAME PASSES THE ENTRY CHECKLIST. Decision 17's gate has admitted ZERO names in 39 sessions and only the owner can reopen it.**
+
+---
+
+## 2027-01-01 — MIDDAY SCAN RESEARCH ADDENDUM (Day 102, **Friday — NEW YEAR'S DAY, MARKET CLOSED**, fired 13:06 ET / 18:06Z, reads 18:06–18:10Z, `is_open=false`, `next_open` **2027-01-04T09:30:00-05:00**; 1/1 absent from `/calendar`) — **RESEARCH LEG ONLY; the full entry, rule check and handoffs are filed in `memory/TRADE-LOG.md` under the same date. DECISION: HOLD BOTH, ZERO ORDERS.**
+
+### Tooling and sourcing
+- ⚠ **Perplexity HTTP 401 — 90th CONSECUTIVE SESSION, re-probed live this run** (`curl: (22) The requested URL returned error: 401`). Step 3 of the scheduled prompt ("use Perplexity to analyze market conditions and identify trading signals") **has never run as written in 90 sessions.** Owner decision 5 — `console.perplexity.ai/project/billing`.
+- ✓ **No WebSearch fallback run, and it is deliberate rather than a gap.** The 1/1 pre-market screened news, sectors and the 1/4–1/8 calendar **this morning**, and tripwire (iv) bars re-running its screens. This is the **third scheduled run of the day into a shut market**; a midday that re-queried the same day's news would manufacture duplicate "findings" and risk re-discovering known items as breaking news. **Nothing is owed here — the research leg for 2027-01-01 is the pre-market's.** Precedent: the 12/25 midday, which took the same position on the same facts.
+- ✓ **First-party only this run:** `clock`, `calendar 2026-12-30→2027-01-05`, `account`, `positions`, `orders open`, `orders closed`, `activities FILL after=2026-12-30`, and an independent re-solve of every rule threshold.
+
+### What this run establishes that the earlier two runs did not
+- ✓✓ **AN EMPTY EXECUTION LEDGER. `activities FILL after=2026-12-30` → `[]`.** The 09:35 market-open run verified both trails still carry `status: new`; that is a statement about an order object. This is a statement about the **account**: nothing executed at all across the holiday and the calendar-year boundary. It independently excludes the fill-and-replace case that an order-state read alone cannot. **Last fill of any kind on this account remains the 12/28 MCD trim (`1a8d3098`, 6 sh @ $289.1233).**
+- ✓ **Neither stop ratcheted over the holiday, confirmed by `updated_at`:** `f7e5c8d2` 2026-12-30T14:36:04Z, `e65915e4` 2026-12-24T14:44:41Z. Expected with no tape to ratchet against, but verified rather than assumed.
+- ✓ **Every rule threshold re-solved from the raw account fields rather than inherited, and all reconcile to the 1/1 market-open to 4dp:** deployed 33.6299%; 75% floor $72,265.46, short **$39,861.68**; MCD 19.7649% of equity with a rule-3 breach price of **$292.8395** (+1.4866%); stop gaps 9.0833% / 4.6868%; MCD's dollar trail **9.7496% of hwm** vs a true-10% **$261.6120**; rule-6 gates $310.7300 / $324.2400 / $793.1435; rule-5 lines $251.2860 / $641.4117.
+
+### Market context
+- ⚠⚠ **NOTHING NEW AND DATED. The market was shut all day; no print, settle or session exists for 2027-01-01.** Everything sayable about the tape today was filed by the 1/1 pre-market (SPY death cross four sessions deep, WTI $80.87 / Brent $90.33 on 12/31, VIX ≈17.69 disputed, 10Y ~5.20% disputed, the 1/4–1/8 calendar back-loaded onto Friday's December jobs report).
+- ⚠ **`balance_asof` is 2026-12-31 and both positions carry `change_today: 0` with `current_price == lastday_price` — at 18:06Z exactly as at 14:36Z.** Every mark in this run is a 12/31 close. No live mark exists and none was manufactured.
+- ⚠ **Step 6's intraday-research trigger ("something moving sharply with no obvious cause") CANNOT ARM today.** There is no intraday. Recorded so no future run reads the absent addendum as an omission.
+
+### Trade ideas
+- ⚠⚠ **NONE. ZERO SCREENED, ZERO STAGED, ZERO BOUGHT — and today it is not a judgement call: THE MARKET IS CLOSED.**
+- ⚠⚠ **RULE 8's WEEK CLOSED TODAY WITH 0 OF 3 TRADES USED.** Three free slots, $39,861.68 idle against rule 2's floor, and **no name passes the entry checklist** — decision 17's gate has admitted ZERO names in 39 sessions and only the owner can reopen it. A fresh allowance of 3 arrives **Monday 1/4**, which is the first structurally unblocked opportunity to address rule 2.

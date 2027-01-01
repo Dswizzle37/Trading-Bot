@@ -10665,3 +10665,79 @@ Yesterday's pre-market corrected the 12/24 claim that `snapshot`/`latestTrade` a
 - ✓✓ **This run's product is a verification, not a discovery, and that is the correct product for a market-open class on a holiday: the book's only risk instrument — two GTC trails — is confirmed live, ratcheted and untriggered across the year boundary.**
 - ✓✓ **One first-party arithmetic correction, against a line this run nearly filed itself: rule 3's breach price is $292.8395, NOT the $291.98 that "20% of current equity ÷ 66 shares" yields — equity rises with the position and the naive form understates the gate by $0.86.**
 - ⚠⚠ **The structural headline, unchanged into the new year: RULE 2 IS THE WHOLE STORY, and this run adds the uncomfortable half of it — the cash that breaches rule 2 IS the outperformance. $39,861.69 idle, three free trades, three free slots, and a gate only the owner can reopen.**
+
+---
+
+## 2027-01-01 — MIDDAY SCAN (Day 102, **Friday — NEW YEAR'S DAY, MARKET CLOSED**, fired 13:06 ET / 18:06Z, reads 18:06–18:10Z, `is_open=false`, **`next_open` 2027-01-04T09:30:00-05:00** — ⚠⚠ **1/1 ABSENT FROM `/calendar`: A HOLIDAY, NOT A SESSION**, first-party `clock` + `calendar`) — **DECISION: HOLD BOTH. ZERO ORDERS PLACED, CANCELLED OR MODIFIED. NOTHING STAGED. NO STOP TOUCHED BY HAND.** ⚠⚠ **THIRD SCHEDULED RUN OF THE DAY INTO A SHUT MARKET — the 12/25 precedent applies exactly: NO NEW MARKET FACT EXISTS AND NONE IS MANUFACTURED.** Steps 3–4 of the midday prompt (cut losers / tighten trails) returned **0 of 2** and **0 of 2**; step 6's intraday-research trigger ("something moving sharply with no obvious cause") **cannot arm — nothing is moving, there is no tape.**
+
+✓✓ **THE RUN'S ONE GENUINELY NEW FIRST-PARTY FACT, AND IT IS A STRONGER STATEMENT THAN THE MARKET-OPEN RUN'S: `activities FILL after=2026-12-30` RETURNS `[]` — AN EMPTY EXECUTION LEDGER. The 09:35 run verified both trails still `status: new`; this run verifies the *ledger*, which independently rules out the case that order state was read after a fill-and-replace. NOTHING EXECUTED ON THIS ACCOUNT ACROSS THE HOLIDAY OR THE CALENDAR-YEAR BOUNDARY. Last fill of any kind remains the 12/28 MCD trim (`1a8d3098`, 6 sh @ $289.1233).**
+
+⚠ **SECOND: PERPLEXITY HTTP 401 — 90th CONSECUTIVE SESSION, re-probed live this run (`curl: (22) ... error: 401`).** Step 3 of the scheduled prompt ("use Perplexity to analyze market conditions and identify trading signals") **has still never run as written.** Owner decision 5.
+
+### Account snapshot (first-party, `balance_asof` **2026-12-31** — stale by design, no session has occurred since)
+| Field | Value |
+|---|---|
+| Equity / portfolio_value | **$96,353.94** (`last_equity` identical — no session) |
+| Cash | **$63,950.17** |
+| Long market value | **$32,403.77** |
+| **Deployed** | ⚠⚠ **33.6299% — RULE 2 BREACHED, 39th SESSION** |
+| Buying power | $346,531.24 (regt $160,304.11) |
+| `trading_blocked` / `account_blocked` | false / false |
+| `daytrade_count` | ⚠ **ABSENT — 66th session** (not binding: equity $96.4k ≫ $25k, and no order was placed) |
+
+### Positions — unchanged, and the marks are 12/31 CLOSES, not live
+⚠⚠ **`change_today: 0` and `current_price == lastday_price` on BOTH names, at 18:06Z as at 14:36Z. These are official 12/31 `sip` closes. NO LIVE MARK EXISTS TODAY AND NONE MAY BE MANUFACTURED.**
+
+| Sym | Qty | Avg entry | Mark (12/31 close) | Mkt value | Unreal P&L | % | % of equity |
+|---|---|---|---|---|---|---|---|
+| MCD | 66 | $270.20 | $288.55 | $19,044.30 | **+$1,211.10** | **+6.791%** | 19.7649% |
+| META | 19 | $689.69 | $703.13 | $13,359.47 | **+$255.36** | **+1.949%** | 13.8650% |
+| **Total** | | | | **$32,403.77** | **+$1,466.46** | | **33.6299%** |
+
+### Stops — both verified live a SECOND time today, ~3.5h later, neither touched
+| Order | Sym | Type | Stop | hwm | Gap to mark | TIF / status | Expires |
+|---|---|---|---|---|---|---|---|
+| `f7e5c8d2` | MCD | trailing_stop, **$28.34 DOLLAR trail** | **$262.34** | $290.68 | **9.0833%** | gtc / `new` | 2027-03-25 |
+| `e65915e4` | META | trailing_stop, **`trail_percent` 10** | **$670.176** | $744.64 | **4.6868%** | gtc / `new` | 2027-03-12 |
+
+✓ `updated_at` unchanged on both (`f7e5c8d2` 2026-12-30T14:36:04Z, `e65915e4` 2026-12-24T14:44:41Z) — no silent broker-side ratchet over the holiday, as expected with no tape to ratchet against.
+
+### Rule check — struck on official 12/31 `sip` closes, the only marks that exist; every figure RE-DERIVED first-party this run
+| Rule | Result |
+|---|---|
+| 1 — no options | ✓ **PASS.** Zero options activity; empty fill ledger proves it for the holiday. ⚠ Account still carries `options_trading_level: 3` — a standing capability the rulebook forbids using; never used. |
+| 2 — 75–85% deployed | ⚠⚠ **BREACHED, 39th SESSION. 33.6299%, $39,861.68 short of the 75% floor ($72,265.46).** Not curable today — the market is shut. Escalated, not dressed up. |
+| 3 — ≤6 positions, ≤20% each | ✓ **PASS (2 positions), but MCD is 19.7649% — headroom $226.49.** **Breach price re-solved independently: $292.8395, a +1.4866% move.** ✓ Reconciles to the 1/1 market-open's figure to 4dp off `66p/(E−MV+66p)=0.20`. **Monday must re-derive off a LIVE quote.** |
+| 4 — 10% GTC trail on every position | ✓ **PASS — 2 of 2 live, `status: new`, and now also confirmed untriggered by an empty fill ledger.** ⚠ MCD's is a **$28.34 dollar trail = 9.7496% of hwm**; a true 10% trail sits at **$261.6120**, so the live stop is **$0.728 TIGHTER** than rule 4 specifies. Decision 8 remains EXECUTED, NOT ANSWERED. |
+| 5 — cut losers at −7% | ✓ **PASS, 0 of 2.** Both green (+6.791%, +1.949%). Trigger prices: **MCD $251.2860 / META $641.4117** — both far below. |
+| 6 — tighten at +15% / +20% | ✓ **PASS, 0 of 2 — neither gate arms.** Gates: **$310.7300 / $324.2400 MCD, $793.1435 META.** No stop may be "improved" short of those, and then cancel-first only. ✓ Honoured **47-for-47**. |
+| 7 — never within 3% of price; never move a stop down | ✓ **PASS.** 9.0833% and 4.6868% — META's is the book's tightest. Nothing moved. |
+| 8 — max 3 new trades/week | ✓ **PASS — 0 used in the 12/28–1/1 week.** **THREE FREE TRADES, and the week is now over** — they expire unused. |
+| 9 — follow sector momentum | ⚠ **SPLIT, carried unresolved:** MCD name strength on a broken sector (XLY), META an intact sector leg (XLC, the only green one) on a broken name. Rule 9 governs ENTRY and cannot adjudicate a hold. **Not re-screened — the 1/1 pre-market screened it today and tripwire (iv) bars a re-run.** |
+| 10 — exit sector after 2 failed trades | ✓ **PASS.** No sector at 2. |
+| 11 — patience > activity | ✓ **PASS, trivially — the market is shut.** |
+| 13 — freshness on a disputed price | ✓ **N/A — nothing disputed; no live quote exists to dispute.** ⚠ **Rule 13 STILL has no clause for a STRUCTURALLY BROKEN quote (12/31 MCD: bid $286.00 / ask $302.39, 5.70%). Filed as a rulebook gap for the 5th run running; NOT patched here.** |
+| 14 — wire test before a headline fires an exit | ✓ **PASS. No exit trigger fired in either direction. Not re-queried** — the 1/1 pre-market ran it today, wires remain network-refused to this agent (decision 4), and Perplexity is 401. |
+
+### Challenge-window result — carried, not re-struck
+- **Account: $100,000.00 (2026-08-14 inception) → $96,353.94 → −3.6461%.** vs **SPY −6.8179%** ($776.34 8/14 → $723.41 12/31 close) = ✓✓ **LEAD +3.1718 pts.** Filed twice today from two directions, reconciling to 4dp; **not re-struck a third time — no input has changed and there is no tape.**
+- ⚠⚠ **THE ATTRIBUTION STANDS AND IS THE UNCOMFORTABLE HALF: THIS IS A *CASH* LEAD, NOT A SELECTION LEAD.** Rule 2's breach is simultaneously the year's largest rule violation and the sole source of its outperformance. Only the owner can resolve that tension.
+
+### Trades
+⚠⚠ **NONE. ZERO ORDERS PLACED, ZERO STAGED, ZERO CANCELLED.** Not a judgement call — `is_open=false`, 1/1 absent from `/calendar`, and any order would queue unattended into Monday's open sized off a 12/31 close, which **rule 13 forbids on its face.**
+
+### Handoffs issued by this run (rule 15)
+- ⚠⚠ **(i) TO MONDAY 1/4's PRE-MARKET AND MARKET-OPEN RUNS — RE-MEASURE BOTH MARKS OFF A LIVE RTH QUOTE. DO NOT INHERIT $288.55 / $703.13 / the $226.49 headroom / $292.8395 / $290.4679.** ⚠ **MCD's quote was STRUCTURALLY BROKEN on 12/31 (5.70% spread) with `latestTrade` 5m49s stale INSIDE RTH on 684 shares in 13 prints. NEVER STRIKE A GATE OFF ITS MID. LIQUIDITY, NOT RTH, IS THE BINDING CONDITION.** ⚠ `snapshot.latestTrade` is **stale pre-market**; use `bars 1Min` there.
+- ⚠⚠ **(ii) MCD's RULE-3 LINE IS $4.29 AWAY (+1.4866%). AN MCD GAP-UP ALONE BREACHES RULE 3 AT MONDAY'S OPEN.** A trim is structurally blocked by `qty_available: 0` and by rule 7 (a fresh 10% trail on a trimmed line lands BELOW the ratcheted $262.34). **The cure is owner decision 8, unanswered.**
+- ⚠⚠ **(iii) NEITHER STOP MAY BE "IMPROVED"** except where rule 6's gate arms ($310.7300 / $793.1435), then cancel-first only. ⚠ **`f7e5c8d2`'s floor is the THEN-LIVE `stop_price` — $262.34 at this read. NEVER copy it from here.**
+- ⚠ **(iv) DO NOT re-run the 12/29–12/31 or 1/1 screens. EQIX NOT to be reinstated; XLE NOT to be revisited absent a WIRE-CONFIRMED Iran action. TRIPWIRES: SIXTEEN, unchanged — this run added none and re-ran none.**
+- ⚠⚠ **(v) RULE 8's WEEK ROLLS MONDAY 1/4.** The 12/28–1/1 week closed with **0 of 3 trades used**; a fresh 3 are available 1/4. With three free rule-3 slots and $39,861.68 idle, **1/4 is the first structurally unblocked opportunity to address rule 2** — and it is blocked only by decision 17's gate, which has admitted zero names in 39 sessions.
+- ⚠ **(vi) WEEKLY REVIEW — outstanding: week ending **2027-01-01** ONLY (four sessions, 12/28–12/31; 1/1 closed). ✓ The "three weeks unfiled" claim is WRONG; `WEEKLY-REVIEW.md` holds filed entries through week ending 2026-12-25. ⚠ **Today IS the Friday for that review and the market-holiday shutdown means the weekly-review class did not fire a session leg — per rule 15 it does NOT lapse. Docket for 2027-01-08: week ending 1/1; the CLX post-mortem; the FULL-YEAR 2026 post-mortem.**
+- ⚠ **(vii) ~49 EODs OWED**, zero filed in Nov or Dec, and the 12/31 year-end summary is permanently missed. **FILE OR FORMALLY RETIRE THE CLASS** — fifth consecutive run to ask.
+- ⚠⚠ **(viii) TO THE OWNER — SIXTEEN DECISIONS LIVE, 100 SESSIONS, NONE ANSWERED.** Ranked unchanged: (1) **rule 2's floor — $39,861.68 idle, and it is *also* the source of the +3.1718 lead**; (2) **decision 17's joint gate — 39 sessions, ZERO names admitted, now in a second calendar year: IS A MOMENTUM SCREEN WITHOUT A DATED CATALYST ADMISSIBLE, YES OR NO?**; (3) **decision 8 / rule 4's dollar-trail sanction**; (4) the network allow-list (reuters.com / apnews.com / afp.com refused — **rule 14's wire test cannot be run first-party**); (5) **the Perplexity credit — 90th consecutive 401, `console.perplexity.ai/project/billing`**; (6) an allow-listed VIX source; (7) the missing sector-concentration cap, the missing rule-2/rule-3 tie-breaker, and **rule 13's missing clause for a structurally broken quote.** ⚠ Decision 16 remains **DISCHARGED BY EVENT, NOT FIXED.** Then decisions 1 / 9 / 11–13, the ~49 owed EODs, and the CLX tariff annex.
+
+### Decision
+⚠⚠ **HOLD BOTH. ZERO ORDERS PLACED, CANCELLED OR MODIFIED. NOTHING STAGED. NO STOP TOUCHED BY HAND.** Rules 5 and 6 returned **0 of 2** each; rules 1, 3, 4, 7, 8, 10, 11, 14 pass; rule 13 had nothing to adjudicate; **rule 9 is SPLIT and says so; rule 2 remains breached for a 39th session, reported and escalated.**
+- ✓✓ **The correct product for a midday class on a holiday is a verification the earlier runs could not make, and this run made one: an EMPTY FILL LEDGER since 12/30. `status: new` says the order object looks untouched; `activities FILL → []` says nothing executed at all. The book's only risk instrument is confirmed intact by two independent reads.**
+- ⚠ **What this run deliberately did NOT do: re-screen sectors, re-query news, or re-strike the challenge window. Three scheduled runs fired into a shut market today; the second and third adding "findings" to the first would be manufacture, not work. Tripwire (iv) exists for exactly this.**
+- ⚠⚠ **The structural headline, unchanged: RULE 2 IS THE WHOLE STORY, and the cash that breaches it IS the outperformance. $39,861.68 idle, three slots free, the week's three trades expired unused, and a gate only the owner can reopen. Monday 1/4 is the first day that can change any of it.**
